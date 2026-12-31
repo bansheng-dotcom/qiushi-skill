@@ -290,7 +290,7 @@ version: 2.9.0
 
 ## 八、原文检索与引用纪律
 
-原文库**在技能外**独立存放（默认 `../求是原文库`，可用环境变量 `QIUSHI_CORPUS` 指定），检索、复核都用脚本：
+原文库**在技能外**独立存放：放在 GitHub 仓库 `bansheng-dotcom/qiushi-skill` 的 `求是原文库/` 目录（<https://github.com/bansheng-dotcom/qiushi-skill/tree/main/求是原文库>）。脚本首次检索时自动稀疏克隆到本地缓存（`~/.cache/求是原文库`），之后直接读缓存；`QIUSHI_CORPUS_UPDATE=1` 可拉取最新，`QIUSHI_CORPUS` 可指向本地副本（`QIUSHI_CORPUS_REPO=off` 强制只用本地）。检索、复核都用脚本：
 
 ```bash
 python scripts/corpus.py                                           # 打印语料目录
@@ -313,7 +313,7 @@ python scripts/corpus_search.py --validate                         # 校验索�
 | 版本边界 | 静火版 1–7 卷为非官方汇编，文字与通行官方版有差异；补编含 1957 年后非官方文本。正式引用请对照纸本；涉及晚期争议内容须标注来源与争议，不作行动建议 |
 
 **卷次/篇目速查与库外文本清单**：`references/routing/原文库地图.md`（哪些文本在库里、哪些只能转述，一目了然）；库外引文的转引位置与标注模板见 `references/routing/库外引文清单.md`。
-详见 `modules/终身参谋-思想库.md`（引用层级、黑名单、核验方法）与 `..\求是原文库\README.md`。
+详见 `modules/终身参谋-思想库.md`（引用层级、黑名单、核验方法）与 `求是原文库/README.md`。
 
 ---
 

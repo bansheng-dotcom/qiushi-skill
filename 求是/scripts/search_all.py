@@ -78,7 +78,11 @@ def _collect_docs(scope_arg):
             lines = open(fp, encoding="utf-8", errors="ignore").read().splitlines()
         except OSError:
             continue
-        short = os.path.relpath(fp, os.path.dirname(os.path.dirname(os.path.abspath(AS.__file__))))
+        try:
+            short = os.path.relpath(fp, os.path.dirname(os.path.dirname(os.path.abspath(AS.__file__))))
+        except ValueError:
+            # 语料在别的盘（如远端缓存），无法算相对路径时直接用绝对路径
+            short = fp
         for i, line in enumerate(lines, 1):
             t = line.strip()
             if len(t) < 12:

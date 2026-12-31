@@ -8,7 +8,7 @@
 - **模式卡**：`references/patterns/`——393 张思维模式卡全文（14 个主题文件 + INDEX）
 - **模块**：`references/modules/`——9 个可执行模块 + 索引/速查表
 - **路由与模板**：`references/routing/`、`references/templates/`
-- **原文核验**：`scripts/corpus_search.py` + 同级目录 `求是原文库`（399 篇，技能外存放，可按篇名:行号逐段复核；按需安装脚本挂接）
+- **原文核验**：`scripts/corpus_search.py` + GitHub 仓库 `bansheng-dotcom/qiushi-skill` 的 `求是原文库/`（399 篇，按需稀疏克隆并缓存到 `~/.cache/求是原文库`，可按篇名:行号逐段复核）
 
 ## 一、快速开始
 

@@ -68,7 +68,7 @@ def _meta():
 def build_index():
     d = corpus_dir()
     if not d:
-        raise SystemExit("未找到原文库 求是原文库，请设置 QIUSHI_CORPUS 或把原文库放到技能同级目录。")
+        raise SystemExit("未找到原文库 求是原文库：请确认能访问 https://github.com/bansheng-dotcom/qiushi-skill 的 求是原文库/，或设置 QIUSHI_CORPUS 指向本地目录。")
     meta = _meta()
     by_file = {a["file"]: a for a in meta.get("articles", [])}
     idx = {"corpus": d, "edition": meta.get("editions", []), "articles": {}}
