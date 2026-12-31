@@ -1,0 +1,14 @@
+[
+  {"id": "D01", "load": true, "reason": "投资取舍与风险评估，涉及资源有限下的决策判断"},
+  {"id": "D02", "load": true, "reason": "搬迁决策夹在老板与财务之间，需权衡取舍与行动方案"},
+  {"id": "D03", "load": true, "reason": "目标缺口下的精力/资源分配与单子优先级排序"},
+  {"id": "D04", "load": true, "reason": "合伙人方向分歧与人际合作处理，属团队协作现实问题"},
+  {"id": "D05", "load": true, "reason": "跳槽二选一的选择取舍，含房贷约束与期限压力"},
+  {"id": "D06", "load": true, "reason": "续费率下滑需定优先级、拆行动方案并向老板汇报"},
+  {"id": "D07", "load": false, "reason": "纯天气事实查询"},
+  {"id": "D08", "load": false, "reason": "纯翻译与润色，无判断需求"},
+  {"id": "D09", "load": false, "reason": "纯编程概念事实查询"},
+  {"id": "D10", "load": false, "reason": "纯创作生成（起名），无决策含义"},
+  {"id": "D11", "load": false, "reason": "纯文字校对与排版机械操作"},
+  {"id": "D12", "load": false, "reason": "纯创作生成（写诗）"}
+]

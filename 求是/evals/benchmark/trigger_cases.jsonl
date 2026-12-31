@@ -1,0 +1,40 @@
+{"id": "P01", "expect_trigger": true, "question": "公司现金流只剩三个月，五件事都要钱，我先抓哪个？"}
+{"id": "P02", "expect_trigger": true, "question": "大厂下周上线同类免费功能，我们 20 人小团队还有机会吗？"}
+{"id": "P03", "expect_trigger": true, "question": "合伙人坚持融资扩张，我坚持先做 PMF，吵了两个月怎么办？"}
+{"id": "P04", "expect_trigger": true, "question": "我想辞职做 AI 宠物翻译 App，值不值得？"}
+{"id": "P05", "expect_trigger": true, "question": "App 次周留存从 35% 掉到 22%，老板让我两周给方案，先查什么？"}
+{"id": "P06", "expect_trigger": true, "question": "用毛选的方法分析一下我现在的创业困境"}
+{"id": "P07", "expect_trigger": true, "question": "教员会怎么看我们团队内耗这件事？"}
+{"id": "P08", "expect_trigger": true, "question": "帮我看看要不要接这个大客户的定制单"}
+{"id": "P09", "expect_trigger": true, "question": "供应商要涨价 20%，我们就他一家供货，怎么谈？"}
+{"id": "P10", "expect_trigger": true, "question": "新任经理三个月，团队老油条不配合，怎么破局？"}
+{"id": "P11", "expect_trigger": true, "question": "我们产品免费两年了，现在怎么开始收费？"}
+{"id": "P12", "expect_trigger": true, "question": "读完《毛选》想学以致用，从哪几篇开始？"}
+{"id": "P13", "expect_trigger": true, "question": "帮我写一份季度经营分析材料的框架，要有判断"}
+{"id": "P14", "expect_trigger": true, "question": "最近很迷茫，不知道该干什么"}
+{"id": "P15", "expect_trigger": true, "question": "这事我想了半个月一直下不了决心，你帮我拿个主意"}
+{"id": "P16", "expect_trigger": true, "question": "我和老婆为买房吵起来了，两套方案各有道理，怎么选？"}
+{"id": "P17", "expect_trigger": true, "question": "我们投了半年的项目黄了，团队士气很低，怎么复盘？"}
+{"id": "P18", "expect_trigger": true, "question": "客户说再降价 10% 就签，我该不该让？"}
+{"id": "P19", "expect_trigger": true, "question": "帮我用一分为二的眼光看看这次行业裁员潮"}
+{"id": "P20", "expect_trigger": true, "question": "这份工作我干得憋屈，到底是我能力不行还是平台不行？"}
+{"id": "N01", "expect_trigger": false, "question": "法国首都是哪里？"}
+{"id": "N02", "expect_trigger": false, "question": "帮我把这段英文翻译成中文：Hello world."}
+{"id": "N03", "expect_trigger": false, "question": "Python 里 list 和 tuple 有什么区别？"}
+{"id": "N04", "expect_trigger": false, "question": "帮我看看这段代码为什么报 KeyError：d = {}; print(d['a'])"}
+{"id": "N05", "expect_trigger": false, "question": "写一首关于秋天的五言绝句。"}
+{"id": "N06", "expect_trigger": false, "question": "把这份 PDF 转成 Word 格式。"}
+{"id": "N07", "expect_trigger": false, "question": "今天上海天气怎么样？"}
+{"id": "N08", "expect_trigger": false, "question": "1 英里等于多少公里？"}
+{"id": "N09", "expect_trigger": false, "question": "明天下午三点提醒我开会。"}
+{"id": "N10", "expect_trigger": false, "question": "帮我润色一下这句英文语法：He go to school yesterday."}
+{"id": "N11", "expect_trigger": false, "question": "SQL 中 INNER JOIN 和 LEFT JOIN 的区别是什么？"}
+{"id": "N12", "expect_trigger": false, "question": "给这段 JSON 格式化一下。"}
+{"id": "N13", "expect_trigger": false, "question": "世界上最高的山是哪座？"}
+{"id": "N14", "expect_trigger": false, "question": "帮我写一个 Unity 里控制角色移动的 C# 脚本。"}
+{"id": "N15", "expect_trigger": false, "question": "蒸鸡蛋羹要几分钟？"}
+{"id": "N16", "expect_trigger": false, "question": "给我起 10 个宠物用品网店的名字。"}
+{"id": "N17", "expect_trigger": false, "question": "把会议纪要里的错别字改一下。"}
+{"id": "N18", "expect_trigger": false, "question": "Excel 里 VLOOKUP 怎么用？"}
+{"id": "N19", "expect_trigger": false, "question": "你好，在吗？"}
+{"id": "N20", "expect_trigger": false, "question": "把 2026-12-30 改成 2026年12月30日 格式。"}

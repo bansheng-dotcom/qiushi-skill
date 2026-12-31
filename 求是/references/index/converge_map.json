@@ -1,0 +1,799 @@
+{
+ "generated_methods": 45,
+ "methods": [
+  {
+   "no": 1,
+   "name": "实事求是核查表",
+   "q": "我的判断是事实推出来的，还是愿望/经验推出来的？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/02-seek-truth-from-facts.md"
+    }
+   ],
+   "variant_count": 2
+  },
+  {
+   "no": 2,
+   "name": "调查研究七步法",
+   "q": "要回答的具体问题是什么？一手材料在哪？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/02-practice-theory.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/00-analysis-engine.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/06-investigation-research.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/11-personal-growth.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/09-expression-dna.md"
+    },
+    {
+     "repo": "xinqingnian-skill",
+     "file": "references/methods/investigation.md"
+    }
+   ],
+   "variant_count": 7
+  },
+  {
+   "no": 3,
+   "name": "调查前置五问 / 矛盾重构",
+   "q": "他说的这个问题，真是主要矛盾吗？该先问哪 3–5 个事实？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 4,
+   "name": "实践—认识—再实践",
+   "q": "我的假说是什么？怎么用小成本行动验证？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/03-practice-cycle.md"
+    },
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    }
+   ],
+   "variant_count": 2
+  },
+  {
+   "no": 5,
+   "name": "实事求是四高",
+   "q": "手上这堆杂乱信息，哪些是决策信号？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/02-seek-truth-from-facts.md"
+    }
+   ],
+   "variant_count": 2
+  },
+  {
+   "no": 6,
+   "name": "具体问题具体分析",
+   "q": "这个经验成立的条件是什么？我这边具备吗？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/01-contradiction-analysis.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/23-leadership-method.md"
+    },
+    {
+     "repo": "cross-disciplinary-models",
+     "file": "references/00-three-methodologies.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/21-concrete-analysis.md"
+    }
+   ],
+   "variant_count": 5
+  },
+  {
+   "no": 7,
+   "name": "内因决定论",
+   "q": "根子在内部哪一处？外部条件通过什么起作用的？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 8,
+   "name": "一分为二",
+   "q": "这件事的反面是什么？当前哪一面占主导？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/07-dialectics-toolkit.md"
+    },
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    }
+   ],
+   "variant_count": 2
+  },
+  {
+   "no": 9,
+   "name": "放下包袱，开动机器",
+   "q": "哪些历史包袱/成见可以卸掉？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 10,
+   "name": "从战争中学习战争",
+   "q": "没准备好时，能否在做的过程中学会？",
+   "file": "references/methods/01-认识与事实.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 11,
+   "name": "矛盾分析法",
+   "q": "局面里有哪些对立统一？哪一个是主要的？",
+   "file": "references/methods/02-矛盾与定性.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/01-contradiction-method.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/00-analysis-engine.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/10-business-cases.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/01-contradiction-analysis.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/21-concrete-analysis.md"
+    }
+   ],
+   "variant_count": 5
+  },
+  {
+   "no": 12,
+   "name": "主要矛盾识别法",
+   "q": "解决哪一个，其他会跟着松动？",
+   "file": "references/methods/02-矛盾与定性.md",
+   "variants": [
+    {
+     "repo": "cross-disciplinary-models",
+     "file": "references/00-three-methodologies.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/01-contradiction-method.md"
+    },
+    {
+     "repo": "xinqingnian-skill",
+     "file": "references/methods/core-contradiction.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/00-analysis-engine.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/11-personal-growth.md"
+    },
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/05-united-front.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/01-contradiction-analysis.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/10-business-cases.md"
+    },
+    {
+     "repo": "xinqingnian-skill",
+     "file": "references/methods/maoxuan-reasoning-style.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/12-overall-coordination.md"
+    }
+   ],
+   "variant_count": 11
+  },
+  {
+   "no": 13,
+   "name": "矛盾转化法",
+   "q": "强弱在什么条件下转化？转折信号是什么？",
+   "file": "references/methods/02-矛盾与定性.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/07-dialectics-toolkit.md"
+    }
+   ],
+   "variant_count": 1
+  },
+  {
+   "no": 14,
+   "name": "矛盾的特殊性",
+   "q": "这类问题和别的问题，本质差异在哪？",
+   "file": "references/methods/02-矛盾与定性.md",
+   "variants": [
+    {
+     "repo": "cross-disciplinary-models",
+     "file": "references/00-three-methodologies.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/01-contradiction-method.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/07-dialectics-toolkit.md"
+    }
+   ],
+   "variant_count": 3
+  },
+  {
+   "no": 15,
+   "name": "矛盾性质区分",
+   "q": "对抗性还是非对抗性？内部还是外部？",
+   "file": "references/methods/02-矛盾与定性.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 16,
+   "name": "阶级分析 / 敌友判断",
+   "q": "各方利益从哪来、立场是什么、力量对比如何？",
+   "file": "references/methods/03-力量与联盟.md",
+   "variants": [
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/05-class-stance-analysis.md"
+    }
+   ],
+   "variant_count": 1
+  },
+  {
+   "no": 17,
+   "name": "敌友判断动态框架",
+   "q": "主要矛盾变了，敌友关系要不要调整？",
+   "file": "references/methods/03-力量与联盟.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 18,
+   "name": "统一战线策略",
+   "q": "谁能争取？团结的边界和条件是什么？",
+   "file": "references/methods/03-力量与联盟.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/10-business-cases.md"
+    },
+    {
+     "repo": "xinqingnian-skill",
+     "file": "references/methods/alliance-boundaries.md"
+    },
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/00-analysis-engine.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/11-personal-growth.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/18-united-front.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/05-united-front.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/17-independent-self-reliance.md"
+    }
+   ],
+   "variant_count": 8
+  },
+  {
+   "no": 19,
+   "name": "统一战线中的独立自主",
+   "q": "合作中如何不被吞掉、不丢主心骨？",
+   "file": "references/methods/03-力量与联盟.md",
+   "variants": [
+    {
+     "repo": "xinqingnian-skill",
+     "file": "references/methods/alliance-boundaries.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/10-business-cases.md"
+    },
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/00-analysis-engine.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/11-personal-growth.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/18-united-front.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/17-independent-self-reliance.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/05-united-front.md"
+    }
+   ],
+   "variant_count": 8
+  },
+  {
+   "no": 20,
+   "name": "又团结又斗争",
+   "q": "有分歧时「说还是不说」？尺度怎么把握？",
+   "file": "references/methods/03-力量与联盟.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/05-united-front.md"
+    }
+   ],
+   "variant_count": 1
+  },
+  {
+   "no": 21,
+   "name": "有理有利有节",
+   "q": "怎么做到既不软弱也不过度激进？",
+   "file": "references/methods/03-力量与联盟.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 22,
+   "name": "群众路线决策法",
+   "q": "谁是一线？他们的真实意见怎么收集、提炼、回验？",
+   "file": "references/methods/03-力量与联盟.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/11-personal-growth.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/06-mass-line.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/10-business-cases.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/13-mass-line.md"
+    },
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/00-analysis-engine.md"
+    }
+   ],
+   "variant_count": 6
+  },
+  {
+   "no": 23,
+   "name": "一般与个别结合",
+   "q": "有没有抓一个「个别」样板去带动全局？",
+   "file": "references/methods/03-力量与联盟.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 24,
+   "name": "关心群众生活",
+   "q": "对方具体可感的难处是什么？",
+   "file": "references/methods/03-力量与联盟.md",
+   "variants": [
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/13-mass-line.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/06-mass-line.md"
+    },
+    {
+     "repo": "xinqingnian-skill",
+     "file": "references/methods/execution-routes.md"
+    }
+   ],
+   "variant_count": 3
+  },
+  {
+   "no": 25,
+   "name": "持久战三阶段",
+   "q": "当前在防御、相持还是反攻？这阶段该干什么？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/11-personal-growth.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/10-business-cases.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/03-protracted-strategy.md"
+    }
+   ],
+   "variant_count": 3
+  },
+  {
+   "no": 26,
+   "name": "战略持久，战术速决",
+   "q": "长期方向与短期行动的节奏怎么区分？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 27,
+   "name": "战略藐视，战术重视",
+   "q": "战略上怎么看、战术上怎么做？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    }
+   ],
+   "variant_count": 1
+  },
+  {
+   "no": 28,
+   "name": "战略战术辩证",
+   "q": "整体被动时如何在局部制造主动？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 29,
+   "name": "非对称竞争十六字诀",
+   "q": "敌进我退…如何在自己擅长的节奏里打？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 30,
+   "name": "弱者定义竞争范式（不对称战略）",
+   "q": "按对手的规则打，还是把「小/快/近」重定义为对手复制不了的新维度？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 31,
+   "name": "主动性·灵活性·计划性",
+   "q": "目标定了为什么执行走样？计划怎么保持弹性？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 32,
+   "name": "独立自主 / 自力更生",
+   "q": "关键能力在自己手里吗？哪些依赖必须断？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/17-independent-self-reliance.md"
+    },
+    {
+     "repo": "xinqingnian-skill",
+     "file": "references/methods/alliance-boundaries.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/05-united-front.md"
+    }
+   ],
+   "variant_count": 3
+  },
+  {
+   "no": 33,
+   "name": "战略思维",
+   "q": "全局与长远怎么权衡？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 34,
+   "name": "统筹兼顾 / 弹钢琴",
+   "q": "多目标互相牵制时，当前侧重哪个、底线是什么？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    }
+   ],
+   "variant_count": 1
+  },
+  {
+   "no": 35,
+   "name": "辩证平衡（多目标动态平衡）",
+   "q": "这两面真是非此即彼吗？还是真想做好 A 得先做好 B？当前阶段的比例与调整触发条件是什么？",
+   "file": "references/methods/04-战略与节奏.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 36,
+   "name": "集中兵力打歼灭战",
+   "q": "决战点选在哪？哪些方向要放弃或推迟？",
+   "file": "references/methods/05-资源与突破.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 37,
+   "name": "星星之火评估法",
+   "q": "这个新生事物有没有成为燎原之势的条件？",
+   "file": "references/methods/05-资源与突破.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/11-personal-growth.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/04-periphery-to-center.md"
+    },
+    {
+     "repo": "xinqingnian-skill",
+     "file": "references/methods/forces-resources.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/10-business-cases.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/04-development-dialectics.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/09-expression-dna.md"
+    }
+   ],
+   "variant_count": 6
+  },
+  {
+   "no": 38,
+   "name": "农村包围城市",
+   "q": "对手最强处在哪？我可以先扎根的边缘在哪？",
+   "file": "references/methods/05-资源与突破.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/10-business-cases.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/11-personal-growth.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/04-periphery-to-center.md"
+    },
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/00-analysis-engine.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/03-protracted-strategy.md"
+    }
+   ],
+   "variant_count": 6
+  },
+  {
+   "no": 39,
+   "name": "根据地建设",
+   "q": "我有没有一个能自给、可复用的基本盘？",
+   "file": "references/methods/05-资源与突破.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/04-periphery-to-center.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/10-flexible-strategy.md"
+    }
+   ],
+   "variant_count": 2
+  },
+  {
+   "no": 40,
+   "name": "批评与自我批评",
+   "q": "哪些做对了、哪些要改？对事不对人怎么落地？",
+   "file": "references/methods/06-组织与复盘.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/08-organizational-theory.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/19-criticism-self-criticism.md"
+    },
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/00-analysis-engine.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/03-practice-cycle.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/07-thought-correction.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/08-contradiction-classification.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/16-purpose-orientation.md"
+    },
+    {
+     "repo": "MZT-analysis-skill",
+     "file": "mzt/methodologies/14-organizational-discipline.md"
+    }
+   ],
+   "variant_count": 9
+  },
+  {
+   "no": 41,
+   "name": "整风反思诊断",
+   "q": "组织的思想与作风哪里偏了、怎么纠？",
+   "file": "references/methods/06-组织与复盘.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 42,
+   "name": "组织纠偏诊断",
+   "q": "组织病在哪一层：激励？信息？责任？流程？",
+   "file": "references/methods/06-组织与复盘.md",
+   "variants": [
+    {
+     "repo": "xinqingnian-skill",
+     "file": "references/methods/review-loop.md"
+    }
+   ],
+   "variant_count": 1
+  },
+  {
+   "no": 43,
+   "name": "惩前毖后，治病救人",
+   "q": "如何处理错误与责任而不毁人？",
+   "file": "references/methods/06-组织与复盘.md",
+   "variants": [
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/08-organizational-theory.md"
+    },
+    {
+     "repo": "mao-zedong-skill-full",
+     "file": "skills/mao-lifelong-counsel/references/method-cards.md"
+    },
+    {
+     "repo": "maoxuan-skill-tocekuma",
+     "file": "references/05-united-front.md"
+    }
+   ],
+   "variant_count": 3
+  },
+  {
+   "no": 44,
+   "name": "有效沟通解决问题",
+   "q": "分歧是信息差、利益差，还是关系差？",
+   "file": "references/methods/06-组织与复盘.md",
+   "variants": [],
+   "variant_count": 0
+  },
+  {
+   "no": 45,
+   "name": "工作流组合",
+   "q": "一个任务要不要多方法接力？顺序是什么？",
+   "file": "references/methods/06-组织与复盘.md",
+   "variants": [],
+   "variant_count": 0
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "qiushi/training.schema.json",
+  "title": "求是 · 训练进度（training.json）",
+  "description": "对应 references/protocols/training.md 与 training/00-训练路径.md。",
+  "type": "object",
+  "properties": {
+    "level": {"type": "string", "enum": ["L0", "L1", "L2", "L3", "L4"]},
+    "current_week": {"type": "integer", "minimum": 0, "maximum": 8},
+    "completed_weeks": {"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": 8}},
+    "log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {"type": "string"},
+          "week": {"type": "integer"},
+          "event": {"type": "string"},
+          "note": {"type": "string"}
+        }
+      }
+    }
+  }
+}

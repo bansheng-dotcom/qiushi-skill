@@ -1,0 +1,147 @@
+{
+ "generated": "2026-12-31",
+ "protocols": {
+  "anti-decay": {
+   "file": "protocols/anti-decay.md",
+   "title": "反形式主义自检（七条纪律）",
+   "priority": 80,
+   "load_when": "写标准及以上篇幅前 / 输出长文前",
+   "triggers": [
+    "（输出前自检，默认）"
+   ]
+  },
+  "continuity": {
+   "file": "protocols/continuity.md",
+   "title": "连续性档案",
+   "priority": 96,
+   "load_when": "跨会话指导 / 用户说「接着上次」/ 复盘 / 要基于用户本人情况给建议",
+   "triggers": [
+    "接着上次",
+    "我的档案",
+    "复盘",
+    "进度",
+    "之前说过",
+    "你还记得吗"
+   ]
+  },
+  "converge": {
+   "file": "protocols/converge.md",
+   "title": "求同存异（多版本裁决）",
+   "priority": 86,
+   "load_when": "同一问题在不同版本里有多种写法（A1/A2/A1+）时 / 用户问「用哪个版本」/ 需要取某家说法时",
+   "triggers": [
+    "用哪个版本",
+    "用哪一版",
+    "A1还是A2",
+    "求同存异",
+    "各家怎么说",
+    "哪个说法对",
+    "版本冲突"
+   ]
+  },
+  "feedback": {
+   "file": "protocols/feedback.md",
+   "title": "反馈与决策日志",
+   "priority": 70,
+   "load_when": "用户带着上次建议的结果回来 / 要做复盘 / 提交反馈",
+   "triggers": [
+    "上次那个建议",
+    "结果出来了",
+    "复盘一下",
+    "我照做了"
+   ]
+  },
+  "gate-scan": {
+   "file": "protocols/gate-scan.md",
+   "title": "红线扫描（PASS / SOFT / STOP）",
+   "priority": 99,
+   "load_when": "涉及他人、利益冲突、权力不对等、敏感话题、或用户要求敏感动作时",
+   "triggers": [
+    "（输出前，默认扫描）"
+   ]
+  },
+  "output-modes": {
+   "file": "protocols/output-modes.md",
+   "title": "输出档位",
+   "priority": 85,
+   "load_when": "决定用哪种输出形式前（每条回复）",
+   "triggers": [
+    "（默认）"
+   ]
+  },
+  "precheck": {
+   "file": "protocols/precheck.md",
+   "title": "前置校验（信息门）",
+   "priority": 92,
+   "load_when": "进入七步引擎之前，判断信息是否够、是否高风险",
+   "triggers": [
+    "（每条输入，默认前置）"
+   ]
+  },
+  "routing": {
+   "file": "protocols/routing.md",
+   "title": "问题路由",
+   "priority": 95,
+   "load_when": "每条用户输入结束后、决定用哪些文件前",
+   "triggers": [
+    "（每条输入，默认生效）"
+   ]
+  },
+  "session-boot": {
+   "file": "protocols/session-boot.md",
+   "title": "开机与首次使用",
+   "priority": 90,
+   "load_when": "新会话第一条 / 用户问「怎么用」「能做什么」/ 用户说第一次用",
+   "triggers": [
+    "怎么用",
+    "使用说明",
+    "你能做什么",
+    "在吗",
+    "你好",
+    "第一次用"
+   ]
+  },
+  "stop": {
+   "file": "protocols/stop.md",
+   "title": "止损与退出",
+   "priority": 80,
+   "load_when": "用户问要不要停 / 要不要撤 / 要不要放弃 / 涉及止损线",
+   "triggers": [
+    "止损",
+    "要不要停",
+    "要不要撤",
+    "退出",
+    "放弃",
+    "收手"
+   ]
+  },
+  "training": {
+   "file": "protocols/training.md",
+   "title": "方法论训练",
+   "priority": 78,
+   "load_when": "用户说要系统练方法论 / 问怎么提升判断力 / 要训练计划",
+   "triggers": [
+    "我是新手",
+    "带我练",
+    "训练",
+    "我该怎么提升",
+    "学方法",
+    "练判断"
+   ]
+  },
+  "verdict": {
+   "file": "protocols/verdict.md",
+   "title": "判决四档",
+   "priority": 88,
+   "load_when": "用户问可行性 / 该不该 / 要不要 / 值不值得",
+   "triggers": [
+    "能不能成",
+    "该不该做",
+    "要不要上",
+    "可行吗",
+    "值得吗",
+    "有没有戏"
+   ]
+  }
+ }
+}

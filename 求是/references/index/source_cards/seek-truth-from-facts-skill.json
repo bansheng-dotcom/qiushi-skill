@@ -1,0 +1,172 @@
+{
+ "name": "seek-truth-from-facts-skill",
+ "positioning": "六步实事求是分析，给可行性明确裁决",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "评估想法或计划是否可行",
+   "要找主要矛盾并给判断",
+   "要求客观分析别迎合"
+  ],
+  "explicit": [
+   "实事求是",
+   "客观分析",
+   "可行性评估",
+   "主要矛盾",
+   "行动路径",
+   "别迎合我"
+  ],
+  "negative": [
+   "只要情绪安慰或鼓励",
+   "闲聊或纯知识问答",
+   "未定可行性先要执行细节",
+   "纯写作或代码代写"
+  ]
+ },
+ "dims": {
+  "D1": 3,
+  "D2": 4,
+  "D5": 3,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md:3-8 description 只列 Use for 用途与用途词，无触发词表、无负例",
+  "D2": "7 个原子中 5 个 L3（四档裁决、悬置先入、主次判别、路径模板、禁模糊措辞）",
+  "D5": "只覆盖可行性评估、主要矛盾、行动路径、趋势窗口，无关系/团队/学习场景",
+  "D6": "SKILL.md:48-50 禁止行为四条+第2步信息不足先澄清+路径禁止事项"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "帮我把这个计划客观分析一遍",
+   "input": "想法、计划或问题情境",
+   "deliverable": "六步分析结论",
+   "criterion": "依次走解放→实事→主要矛盾→与时俱进→判断→路径六步，缺步即不合格",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:30-42"
+  },
+  {
+   "key": "A02",
+   "question": "这事到底能不能做",
+   "input": "已澄清的方案与约束",
+   "deliverable": "可行/有条件/暂不可行/不可行裁决",
+   "criterion": "必须落到四档之一，条件可行须列前提，不可行须写违背的约束",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:40-40"
+  },
+  {
+   "key": "A03",
+   "question": "我很想做，帮我看看行不行",
+   "input": "带倾向性的用户表述",
+   "deliverable": "悬置预设后的判断",
+   "criterion": "指出用户表述里预设答案之处，结论不因用户热情或坚持而软化",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:32-32"
+  },
+  {
+   "key": "A04",
+   "question": "这么多问题先抓哪一个",
+   "input": "并列问题与矛盾清单",
+   "deliverable": "主要矛盾判定+主导方面+特殊性",
+   "criterion": "列矛盾→问因果→排序，指出解决后其余松动者并给排序理由",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "references/contradiction-theory.md:35-48"
+  },
+  {
+   "key": "A05",
+   "question": "已判可行，下一步怎么走",
+   "input": "已判可行的方案",
+   "deliverable": "分阶段含验证节点与调整触发的路径",
+   "criterion": "每阶段含具体动作、资源时间、成功checkpoint、风险应对及调整触发",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "references/practice-theory.md:113-134"
+  },
+  {
+   "key": "A06",
+   "question": "别打太极，直接给结论",
+   "input": "分析结论",
+   "deliverable": "直接坦诚的裁决与障碍表述",
+   "criterion": "用不可行/核心障碍是X而非面临挑战/有机遇，不出现也许可能",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:48-50"
+  },
+  {
+   "key": "A07",
+   "question": "信息不够还能不能分析",
+   "input": "缺关键前提的问题描述",
+   "deliverable": "澄清提问清单",
+   "criterion": "关键前提缺失时先提问澄清，不在模糊前提上展开分析",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:34-34"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "无显式触发词与不触发清单",
+   "severity": "中",
+   "evidence": "SKILL.md:3-8 description 仅列用途"
+  },
+  {
+   "gap": "参考文件全为英文，中文场景易漏读",
+   "severity": "低",
+   "evidence": "references/contradiction-theory.md:1-16；practice-theory.md:1-16"
+  },
+  {
+   "gap": "无评测题或验收样例，裁决质量不可验",
+   "severity": "高",
+   "evidence": "仓库仅 SKILL.md 与两个 references，无测试或样例文件"
+  },
+  {
+   "gap": "未覆盖沟通、关系、团队等多方场景",
+   "severity": "中",
+   "evidence": "SKILL.md:30-42 六步只针对方案可行性"
+  },
+  {
+   "gap": "输出规范只有四段顺序，无字段模板",
+   "severity": "低",
+   "evidence": "SKILL.md:44-46 输出规范"
+  }
+ ],
+ "code": "ST",
+ "measured": {
+  "files": 37,
+  "kb": 66.2,
+  "entry_skill_lines": 96,
+  "entry_skill_kb": 5.1,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.1589,
+   "knowledge": 0.9087,
+   "full": 1.0,
+   "assets": 0.3746,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.206,
+   "sk_in_routeknow": 0.999
+  },
+  "sk_in_route": 0.206,
+  "sk_in_routeknow": 0.999,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

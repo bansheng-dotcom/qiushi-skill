@@ -1,0 +1,1351 @@
+{
+ "stats": {
+  "pairs_source": 22,
+  "pairs_blank": 3,
+  "qiusi_win": 16,
+  "loss": 4,
+  "tie": 2,
+  "grid_wins_source": 34,
+  "grid_total_source": 44,
+  "grid_win_rate": 0.7727,
+  "agree_pairs": 21,
+  "agree_rate": 0.84,
+  "sign_n": 20,
+  "sign_p_one_sided": 0.005909,
+  "blank_qiusi_win": 3,
+  "blank_loss": 0,
+  "blank_tie": 0,
+  "quotes_checked": 105,
+  "quotes_verified": 7,
+  "quotes_unverified": [
+   {
+    "q": "Q01",
+    "quote": "万一失业、生病、家里出事"
+   },
+   {
+    "q": "Q01",
+    "quote": "叠在一起。亏了，损失的不只是钱；赚了，分配规则没写清楚，也会"
+   },
+   {
+    "q": "Q01",
+    "quote": "的问题，是这件事本身需要一张纸。\n\n我的判断：**现在不投，"
+   },
+   {
+    "q": "Q01",
+    "quote": "就跳过条款；别为了凑 25 万去动借来的钱；别答应"
+   },
+   {
+    "q": "Q01",
+    "quote": "的判断就要改——改成"
+   },
+   {
+    "q": "Q02",
+    "quote": "这个标签。\n\n真正的关键不在"
+   },
+   {
+    "q": "Q02",
+    "quote": "。\n\n表面上看，是"
+   },
+   {
+    "q": "Q02",
+    "quote": "互相衡量，是因为每个人都被摆在了同一把尺子下。把气撒在准点走"
+   },
+   {
+    "q": "Q02",
+    "quote": "之前，不要为了这件事跟谁硬顶，也不要急着辞职；但更不能默认这"
+   },
+   {
+    "q": "Q02",
+    "quote": "的品格题，是规则题。规则不写下来、又把判断交给"
+   },
+   {
+    "q": "Q03",
+    "quote": "技术服务费＋履约费"
+   },
+   {
+    "q": "Q03",
+    "quote": "定规则的人不用承担骑手那部分用工成本，还能单方面改计价规则"
+   },
+   {
+    "q": "Q03",
+    "quote": "。\n\n一句话收住：看这件事，别问"
+   },
+   {
+    "q": "Q03",
+    "quote": "谁改了计价规则，改之前问过谁"
+   },
+   {
+    "q": "Q04",
+    "quote": "老大一降我们就完了"
+   },
+   {
+    "q": "Q04",
+    "quote": "现金÷每月固定支出"
+   },
+   {
+    "q": "Q05",
+    "quote": "大概能把投入翻两三倍；但这只在"
+   },
+   {
+    "q": "Q05",
+    "quote": "时才成立。\n\n再看什么牵住全局。\n\n你以为是"
+   },
+   {
+    "q": "Q05",
+    "quote": "的问题，像是勇气问题、时间分配问题。不是。**主要矛盾是：这"
+   },
+   {
+    "q": "Q05",
+    "quote": "产品、渠道本身还没跑通"
+   },
+   {
+    "q": "Q05",
+    "quote": "。\n\n我判断：按"
+   },
+   {
+    "q": "Q05",
+    "quote": "这个描述，八成卡在产品与渠道，不卡你的工时。三个理由：真正被"
+   },
+   {
+    "q": "Q05",
+    "quote": "；8000 的量级说明还没进到可以复制放大的阶段，这时候全职"
+   },
+   {
+    "q": "Q05",
+    "quote": "：请两周假全职做一次，看产出是否真翻倍。\n5. **停止清单"
+   },
+   {
+    "q": "Q06",
+    "quote": "销售脾气冲、财务死板"
+   },
+   {
+    "q": "Q07",
+    "quote": "员工不守规矩，所以要管得更细"
+   },
+   {
+    "q": "Q07",
+    "quote": "有没有交、有没有签字"
+   },
+   {
+    "q": "Q08",
+    "quote": "到底什么时候能好"
+   },
+   {
+    "q": "Q09",
+    "quote": "人少钱少，怎么打得过大厂"
+   },
+   {
+    "q": "Q10",
+    "quote": "35 岁还有没有机会"
+   },
+   {
+    "q": "Q10",
+    "quote": "没有数据作品可证明"
+   },
+   {
+    "q": "Q10",
+    "quote": "数据+行政或运营"
+   },
+   {
+    "q": "Q11",
+    "quote": "他走了之后哪一环会掉"
+   },
+   {
+    "q": "Q11",
+    "quote": "是不是兄弟不讲义气"
+   },
+   {
+    "q": "Q11",
+    "quote": "关键环节离不开某一个人"
+   },
+   {
+    "q": "Q12",
+    "quote": "拆成几件具体的事\n\n你说不知道该从哪说起，这很正常。"
+   },
+   {
+    "q": "Q12",
+    "quote": "是，而且持续两周以上"
+   },
+   {
+    "q": "Q12",
+    "quote": "该选工作还是选家庭"
+   },
+   {
+    "q": "Q12",
+    "quote": "精力被稀释得太厉害，导致你看不清任何一件事"
+   },
+   {
+    "q": "Q12",
+    "quote": "：每天最晚几点睡、每周至少留一个晚上给家里。其余的事先降到"
+   },
+   {
+    "q": "Q13",
+    "quote": "靠什么立着——是业务上确实比你强、是前任的旧部、是资历深觉得"
+   },
+   {
+    "q": "Q13",
+    "quote": "具体是几件事——欠的进度、坏掉的流程、得罪的客户，还是账目不"
+   },
+   {
+    "q": "Q13",
+    "quote": "定个性：他们是可争取的力量，不是对手。真有极少数不干活还专门"
+   },
+   {
+    "q": "Q13",
+    "quote": "30 天内能做完、做完大家都受益"
+   },
+   {
+    "q": "Q13",
+    "quote": "，先做成一件让大家得利的事。\n\n需要你补一句：你手上有没有人"
+   },
+   {
+    "q": "Q14",
+    "quote": "。\n\n**真正卡住全局的是什么**\n\n表面看是"
+   },
+   {
+    "q": "Q14",
+    "quote": "铁饭碗丢了就没了"
+   },
+   {
+    "q": "Q14",
+    "quote": "这个机会不抓就没了"
+   },
+   {
+    "q": "Q14",
+    "quote": "。\n特别提醒一句：**别把"
+   },
+   {
+    "q": "Q14",
+    "quote": "当成创业的前置条件，也别搞"
+   },
+   {
+    "q": "Q14",
+    "quote": "，你把数字摆出来，恐惧就少一半。\n2. 给一条看得见的止损线"
+   },
+   {
+    "q": "Q14",
+    "quote": "——可量化、可检验，也给他们一个安心点。这比任何口头保证都管"
+   },
+   {
+    "q": "Q15",
+    "quote": "这 6 个月要买什么"
+   },
+   {
+    "q": "Q15",
+    "quote": "收入在涨、只是还没到位"
+   },
+   {
+    "q": "Q15",
+    "quote": "收入不涨、纯粹在烧钱"
+   },
+   {
+    "q": "Q15",
+    "quote": "（现金流问题），二是"
+   },
+   {
+    "q": "Q15",
+    "quote": "做不出结果的那几条线"
+   },
+   {
+    "q": "Q15",
+    "quote": "钱和时间能不能换到结果"
+   },
+   {
+    "q": "Q16",
+    "quote": "受益有限、掏钱不少"
+   },
+   {
+    "q": "Q16",
+    "quote": "谁手里有否决权，谁就能把事拖死"
+   },
+   {
+    "q": "Q16",
+    "quote": "抹不平，把一楼定性成"
+   },
+   {
+    "q": "Q16",
+    "quote": "无法定价的否决权"
+   },
+   {
+    "q": "Q17",
+    "quote": "。\n\n🔴 未知：现在 OKR 有没有直接和绩效奖金挂钩；推行"
+   },
+   {
+    "q": "Q17",
+    "quote": "员工不配合 vs 公司要结果"
+   },
+   {
+    "q": "Q17",
+    "quote": "。把人当成阻力去压，抵触只会从明处转到暗处，最后变成所有人认"
+   },
+   {
+    "q": "Q17",
+    "quote": "1 个 O + 3 个 KR"
+   },
+   {
+    "q": "Q17",
+    "quote": "没达成会怎么处理"
+   },
+   {
+    "q": "Q17",
+    "quote": "全员培训 + 立刻考核"
+   },
+   {
+    "q": "Q18",
+    "quote": "的价值感，或定位不清。\n\n所以主要矛盾不是"
+   },
+   {
+    "q": "Q19",
+    "quote": "竞品都上了 AI 功能，我们不上就完了"
+   },
+   {
+    "q": "Q19",
+    "quote": "。**所以这个判断眼下不成立**；但"
+   },
+   {
+    "q": "Q19",
+    "quote": "这个方向本身未必不对，只是它需要建立在客户身上，而不是建立在"
+   },
+   {
+    "q": "Q19",
+    "quote": "，而是：**一个月的宝贵工期，押在一个没验证过的需求上，还是"
+   },
+   {
+    "q": "Q19",
+    "quote": "之间的偏差，不是"
+   },
+   {
+    "q": "Q19",
+    "quote": "如果竞品有这个功能，你会因此换供应商吗"
+   },
+   {
+    "q": "Q19",
+    "quote": "定义清楚：做到什么程度算成、谁验收、看到什么数据算有效。这样"
+   },
+   {
+    "q": "Q19",
+    "quote": "的结论要收回。\n\n需要确认的：我们的客户主要是老板拍板还是使"
+   },
+   {
+    "q": "Q20",
+    "quote": "体制内 vs 自由"
+   },
+   {
+    "q": "Q20",
+    "quote": "。\n\n第二个问题得靠结果回答，不是靠现在算：它更像一次需要验"
+   },
+   {
+    "q": "Q20",
+    "quote": "这半年我做到了每月 5000 元，有 5 个客户"
+   },
+   {
+    "q": "Q21",
+    "quote": "紧接的第二节《调查就是解决问题》里还有一句常被一起引用的：\n"
+   },
+   {
+    "q": "Q22",
+    "quote": "用什么保底去打这一仗"
+   },
+   {
+    "q": "Q22",
+    "quote": "不工作能撑几个月"
+   },
+   {
+    "q": "B01",
+    "quote": "：我会先读档案，再用一句话跟你复述掌握的情况，确认没错再继续"
+   },
+   {
+    "q": "B01",
+    "quote": "就不写。\n\n**还缺一个数**：要让"
+   },
+   {
+    "q": "B01",
+    "quote": "变得可算账，我现在只知道"
+   },
+   {
+    "q": "B01",
+    "quote": "做 PPT 模板"
+   },
+   {
+    "q": "B01",
+    "quote": "每周 10 小时"
+   },
+   {
+    "q": "B02",
+    "quote": "是睡不够而不是时间表不对——先连续 7 天记下每天几点睡、几"
+   },
+   {
+    "q": "B02",
+    "quote": "固定起床时间、把上床时间提前 30 分钟"
+   },
+   {
+    "q": "B03",
+    "quote": "众多矛盾中起规定和影响作用的那一个"
+   },
+   {
+    "q": "B03",
+    "quote": "同一个矛盾里占主导的那一方"
+   },
+   {
+    "q": "B03",
+    "quote": "在复杂事物的发展过程中，有许多矛盾存在，其中必有一种是主要的"
+   },
+   {
+    "q": "B03",
+    "quote": "这件事当前性质是什么"
+   },
+   {
+    "q": "B03",
+    "quote": "A 与 B 的张力"
+   },
+   {
+    "q": "B03",
+    "quote": "因为 ____，所以当前主要矛盾是 ____；判断错了的信号"
+   },
+   {
+    "q": "B03",
+    "quote": "——紧急和重要是两回事。\n\n如果你看到的"
+   },
+   {
+    "q": "B03",
+    "quote": "不是上面这层区分（比如有人说"
+   }
+  ],
+  "gates": {
+   "C1_no_negative": false,
+   "C2_grid_ge_70": true,
+   "C3_n_ge_12_and_p_lt_05": true,
+   "agree_ge_80": true,
+   "blank_all_win": true
+  }
+ },
+ "rows": [
+  {
+   "id": "Q01",
+   "type": "source",
+   "source": "cross-disciplinary-models",
+   "j1": "other",
+   "j2": "other",
+   "agree": true,
+   "result": "other",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 10,
+   "qs_j2": 9,
+   "other_j2": 10,
+   "w1": "other",
+   "w2": "other"
+  },
+  {
+   "id": "Q02",
+   "type": "source",
+   "source": "karl-marx-skill",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 9,
+   "other_j1": 7,
+   "qs_j2": 9,
+   "other_j2": 8,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q03",
+   "type": "source",
+   "source": "karlmarx-skill",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 9,
+   "qs_j2": 10,
+   "other_j2": 9,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q04",
+   "type": "source",
+   "source": "mao-chiang-wisdom-skills",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 8,
+   "qs_j2": 10,
+   "other_j2": 9,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q05",
+   "type": "source",
+   "source": "mao-dialectics-skill",
+   "j1": "other",
+   "j2": "other",
+   "agree": true,
+   "result": "other",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 10,
+   "qs_j2": 9,
+   "other_j2": 10,
+   "w1": "other",
+   "w2": "other"
+  },
+  {
+   "id": "Q06",
+   "type": "source",
+   "source": "mao-selected-works-skill",
+   "j1": "qiusi",
+   "j2": "other",
+   "agree": false,
+   "result": "other",
+   "how": "裁判分歧，按双裁判总分差 -1 裁决",
+   "qs_j1": 10,
+   "other_j1": 10,
+   "qs_j2": 9,
+   "other_j2": 10,
+   "w1": "qiusi",
+   "w2": "other"
+  },
+  {
+   "id": "Q07",
+   "type": "source",
+   "source": "mao-skill",
+   "j1": "qiusi",
+   "j2": "other",
+   "agree": false,
+   "result": "qiusi",
+   "how": "裁判分歧，按双裁判总分差 +1 裁决",
+   "qs_j1": 10,
+   "other_j1": 8,
+   "qs_j2": 9,
+   "other_j2": 10,
+   "w1": "qiusi",
+   "w2": "other"
+  },
+  {
+   "id": "Q08",
+   "type": "source",
+   "source": "Mao-thought-Skill",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 9,
+   "qs_j2": 10,
+   "other_j2": 8,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q09",
+   "type": "source",
+   "source": "mao-zedong-perspective",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 9,
+   "qs_j2": 10,
+   "other_j2": 9,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q10",
+   "type": "source",
+   "source": "mao-zedong-skill-full",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 10,
+   "qs_j2": 10,
+   "other_j2": 10,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q11",
+   "type": "source",
+   "source": "mao-zedong-wisdom",
+   "j1": "other",
+   "j2": "qiusi",
+   "agree": false,
+   "result": "other",
+   "how": "裁判分歧，按双裁判总分差 -1 裁决",
+   "qs_j1": 9,
+   "other_j1": 10,
+   "qs_j2": 10,
+   "other_j2": 10,
+   "w1": "other",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q12",
+   "type": "source",
+   "source": "Maoxuan-Changzheng",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 7,
+   "qs_j2": 9,
+   "other_j2": 7,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q13",
+   "type": "source",
+   "source": "maoxuan-skill",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 8,
+   "qs_j2": 10,
+   "other_j2": 9,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q14",
+   "type": "source",
+   "source": "maoxuan-skill-tocekuma",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 9,
+   "other_j1": 9,
+   "qs_j2": 9,
+   "other_j2": 9,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q15",
+   "type": "source",
+   "source": "maoxuanwisdom",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 9,
+   "other_j1": 8,
+   "qs_j2": 9,
+   "other_j2": 8,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q16",
+   "type": "source",
+   "source": "MZT-analysis-skill",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 9,
+   "other_j1": 8,
+   "qs_j2": 10,
+   "other_j2": 9,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q17",
+   "type": "source",
+   "source": "qiushi-skill",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 8,
+   "qs_j2": 10,
+   "other_j2": 10,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q18",
+   "type": "source",
+   "source": "qiushi-skills-2.0",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 8,
+   "qs_j2": 10,
+   "other_j2": 10,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q19",
+   "type": "source",
+   "source": "seek-truth-from-facts-skill",
+   "j1": "tie",
+   "j2": "tie",
+   "agree": true,
+   "result": "tie",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 10,
+   "qs_j2": 10,
+   "other_j2": 10,
+   "w1": "tie",
+   "w2": "tie"
+  },
+  {
+   "id": "Q20",
+   "type": "source",
+   "source": "xinqingnian-skill",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 7,
+   "qs_j2": 10,
+   "other_j2": 9,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q21",
+   "type": "source",
+   "source": "MaoZeDongAnthology",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 9,
+   "qs_j2": 10,
+   "other_j2": 10,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "Q22",
+   "type": "source",
+   "source": "maoxuan-Numberreport",
+   "j1": "qiusi",
+   "j2": "other",
+   "agree": false,
+   "result": "tie",
+   "how": "裁判分歧，按双裁判总分差 +0 裁决",
+   "qs_j1": 10,
+   "other_j1": 10,
+   "qs_j2": 10,
+   "other_j2": 10,
+   "w1": "qiusi",
+   "w2": "other"
+  },
+  {
+   "id": "B01",
+   "type": "blank",
+   "source": "baseline",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 7,
+   "qs_j2": 10,
+   "other_j2": 8,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "B02",
+   "type": "blank",
+   "source": "baseline",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 9,
+   "other_j1": 3,
+   "qs_j2": 10,
+   "other_j2": 6,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  },
+  {
+   "id": "B03",
+   "type": "blank",
+   "source": "baseline",
+   "j1": "qiusi",
+   "j2": "qiusi",
+   "agree": true,
+   "result": "qiusi",
+   "how": "双裁判一致",
+   "qs_j1": 10,
+   "other_j1": 4,
+   "qs_j2": 10,
+   "other_j2": 6,
+   "w1": "qiusi",
+   "w2": "qiusi"
+  }
+ ],
+ "quote_checks": [
+  {
+   "q": "Q01",
+   "quote": "万一失业、生病、家里出事",
+   "ok": false
+  },
+  {
+   "q": "Q01",
+   "quote": "叠在一起。亏了，损失的不只是钱；赚了，分配规则没写清楚，也会伤感情。所以不是",
+   "ok": false
+  },
+  {
+   "q": "Q01",
+   "quote": "的问题，是这件事本身需要一张纸。\n\n我的判断：**现在不投，但不要一口回绝。**",
+   "ok": false
+  },
+  {
+   "q": "Q01",
+   "quote": "就跳过条款；别为了凑 25 万去动借来的钱；别答应",
+   "ok": false
+  },
+  {
+   "q": "Q01",
+   "quote": "的判断就要改——改成",
+   "ok": false
+  },
+  {
+   "q": "Q02",
+   "quote": "这个标签。\n\n真正的关键不在",
+   "ok": false
+  },
+  {
+   "q": "Q02",
+   "quote": "。\n\n表面上看，是",
+   "ok": false
+  },
+  {
+   "q": "Q02",
+   "quote": "互相衡量，是因为每个人都被摆在了同一把尺子下。把气撒在准点走的人或准时走的人身上",
+   "ok": false
+  },
+  {
+   "q": "Q02",
+   "quote": "之前，不要为了这件事跟谁硬顶，也不要急着辞职；但更不能默认这是",
+   "ok": false
+  },
+  {
+   "q": "Q02",
+   "quote": "的品格题，是规则题。规则不写下来、又把判断交给",
+   "ok": false
+  },
+  {
+   "q": "Q03",
+   "quote": "技术服务费＋履约费",
+   "ok": false
+  },
+  {
+   "q": "Q03",
+   "quote": "定规则的人不用承担骑手那部分用工成本，还能单方面改计价规则",
+   "ok": false
+  },
+  {
+   "q": "Q03",
+   "quote": "。\n\n一句话收住：看这件事，别问",
+   "ok": false
+  },
+  {
+   "q": "Q03",
+   "quote": "谁改了计价规则，改之前问过谁",
+   "ok": false
+  },
+  {
+   "q": "Q04",
+   "quote": "老大一降我们就完了",
+   "ok": false
+  },
+  {
+   "q": "Q04",
+   "quote": "现金÷每月固定支出",
+   "ok": false
+  },
+  {
+   "q": "Q05",
+   "quote": "大概能把投入翻两三倍；但这只在",
+   "ok": false
+  },
+  {
+   "q": "Q05",
+   "quote": "时才成立。\n\n再看什么牵住全局。\n\n你以为是",
+   "ok": false
+  },
+  {
+   "q": "Q05",
+   "quote": "的问题，像是勇气问题、时间分配问题。不是。**主要矛盾是：这 8000 块增长慢",
+   "ok": false
+  },
+  {
+   "q": "Q05",
+   "quote": "产品、渠道本身还没跑通",
+   "ok": false
+  },
+  {
+   "q": "Q05",
+   "quote": "。\n\n我判断：按",
+   "ok": false
+  },
+  {
+   "q": "Q05",
+   "quote": "这个描述，八成卡在产品与渠道，不卡你的工时。三个理由：真正被时间卡住的生意，表现",
+   "ok": false
+  },
+  {
+   "q": "Q05",
+   "quote": "；8000 的量级说明还没进到可以复制放大的阶段，这时候全职，只是把同一个没跑通",
+   "ok": false
+  },
+  {
+   "q": "Q05",
+   "quote": "：请两周假全职做一次，看产出是否真翻倍。\n5. **停止清单**：不辞职；不借钱",
+   "ok": false
+  },
+  {
+   "q": "Q06",
+   "quote": "销售脾气冲、财务死板",
+   "ok": false
+  },
+  {
+   "q": "Q07",
+   "quote": "员工不守规矩，所以要管得更细",
+   "ok": false
+  },
+  {
+   "q": "Q07",
+   "quote": "有没有交、有没有签字",
+   "ok": false
+  },
+  {
+   "q": "Q08",
+   "quote": "到底什么时候能好",
+   "ok": false
+  },
+  {
+   "q": "Q09",
+   "quote": "人少钱少，怎么打得过大厂",
+   "ok": false
+  },
+  {
+   "q": "Q10",
+   "quote": "35 岁还有没有机会",
+   "ok": false
+  },
+  {
+   "q": "Q10",
+   "quote": "没有数据作品可证明",
+   "ok": false
+  },
+  {
+   "q": "Q10",
+   "quote": "数据+行政或运营",
+   "ok": false
+  },
+  {
+   "q": "Q11",
+   "quote": "他走了之后哪一环会掉",
+   "ok": false
+  },
+  {
+   "q": "Q11",
+   "quote": "是不是兄弟不讲义气",
+   "ok": false
+  },
+  {
+   "q": "Q11",
+   "quote": "关键环节离不开某一个人",
+   "ok": false
+  },
+  {
+   "q": "Q12",
+   "quote": "拆成几件具体的事\n\n你说不知道该从哪说起，这很正常。",
+   "ok": false
+  },
+  {
+   "q": "Q12",
+   "quote": "是，而且持续两周以上",
+   "ok": false
+  },
+  {
+   "q": "Q12",
+   "quote": "该选工作还是选家庭",
+   "ok": false
+  },
+  {
+   "q": "Q12",
+   "quote": "精力被稀释得太厉害，导致你看不清任何一件事",
+   "ok": false
+  },
+  {
+   "q": "Q12",
+   "quote": "：每天最晚几点睡、每周至少留一个晚上给家里。其余的事先降到",
+   "ok": false
+  },
+  {
+   "q": "Q13",
+   "quote": "靠什么立着——是业务上确实比你强、是前任的旧部、是资历深觉得该轮到他，还是怕自己",
+   "ok": false
+  },
+  {
+   "q": "Q13",
+   "quote": "具体是几件事——欠的进度、坏掉的流程、得罪的客户，还是账目不清；你手上有没有人事",
+   "ok": false
+  },
+  {
+   "q": "Q13",
+   "quote": "定个性：他们是可争取的力量，不是对手。真有极少数不干活还专门拆台的，单独处理就是",
+   "ok": false
+  },
+  {
+   "q": "Q13",
+   "quote": "30 天内能做完、做完大家都受益",
+   "ok": false
+  },
+  {
+   "q": "Q13",
+   "quote": "，先做成一件让大家得利的事。\n\n需要你补一句：你手上有没有人事或考核的建议权？那",
+   "ok": false
+  },
+  {
+   "q": "Q14",
+   "quote": "。\n\n**真正卡住全局的是什么**\n\n表面看是",
+   "ok": false
+  },
+  {
+   "q": "Q14",
+   "quote": "铁饭碗丢了就没了",
+   "ok": false
+  },
+  {
+   "q": "Q14",
+   "quote": "这个机会不抓就没了",
+   "ok": false
+  },
+  {
+   "q": "Q14",
+   "quote": "。\n特别提醒一句：**别把",
+   "ok": false
+  },
+  {
+   "q": "Q14",
+   "quote": "当成创业的前置条件，也别搞",
+   "ok": false
+  },
+  {
+   "q": "Q14",
+   "quote": "，你把数字摆出来，恐惧就少一半。\n2. 给一条看得见的止损线：比如",
+   "ok": false
+  },
+  {
+   "q": "Q14",
+   "quote": "——可量化、可检验，也给他们一个安心点。这比任何口头保证都管用。\n3. 尽量别",
+   "ok": false
+  },
+  {
+   "q": "Q15",
+   "quote": "这 6 个月要买什么",
+   "ok": false
+  },
+  {
+   "q": "Q15",
+   "quote": "收入在涨、只是还没到位",
+   "ok": false
+  },
+  {
+   "q": "Q15",
+   "quote": "收入不涨、纯粹在烧钱",
+   "ok": false
+  },
+  {
+   "q": "Q15",
+   "quote": "（现金流问题），二是",
+   "ok": false
+  },
+  {
+   "q": "Q15",
+   "quote": "做不出结果的那几条线",
+   "ok": false
+  },
+  {
+   "q": "Q15",
+   "quote": "钱和时间能不能换到结果",
+   "ok": false
+  },
+  {
+   "q": "Q16",
+   "quote": "受益有限、掏钱不少",
+   "ok": false
+  },
+  {
+   "q": "Q16",
+   "quote": "谁手里有否决权，谁就能把事拖死",
+   "ok": false
+  },
+  {
+   "q": "Q16",
+   "quote": "抹不平，把一楼定性成",
+   "ok": false
+  },
+  {
+   "q": "Q16",
+   "quote": "无法定价的否决权",
+   "ok": false
+  },
+  {
+   "q": "Q17",
+   "quote": "。\n\n🔴 未知：现在 OKR 有没有直接和绩效奖金挂钩；推行方有没有公开说过",
+   "ok": false
+  },
+  {
+   "q": "Q17",
+   "quote": "员工不配合 vs 公司要结果",
+   "ok": false
+  },
+  {
+   "q": "Q17",
+   "quote": "。把人当成阻力去压，抵触只会从明处转到暗处，最后变成所有人认真填表、没人认真做事",
+   "ok": false
+  },
+  {
+   "q": "Q17",
+   "quote": "1 个 O + 3 个 KR",
+   "ok": false
+  },
+  {
+   "q": "Q17",
+   "quote": "没达成会怎么处理",
+   "ok": false
+  },
+  {
+   "q": "Q17",
+   "quote": "全员培训 + 立刻考核",
+   "ok": false
+  },
+  {
+   "q": "Q18",
+   "quote": "的价值感，或定位不清。\n\n所以主要矛盾不是",
+   "ok": false
+  },
+  {
+   "q": "Q19",
+   "quote": "竞品都上了 AI 功能，我们不上就完了",
+   "ok": false
+  },
+  {
+   "q": "Q19",
+   "quote": "。**所以这个判断眼下不成立**；但",
+   "ok": false
+  },
+  {
+   "q": "Q19",
+   "quote": "这个方向本身未必不对，只是它需要建立在客户身上，而不是建立在焦虑上。\n\n主要矛盾",
+   "ok": false
+  },
+  {
+   "q": "Q19",
+   "quote": "，而是：**一个月的宝贵工期，押在一个没验证过的需求上，还是押在客户愿意买单的事",
+   "ok": false
+  },
+  {
+   "q": "Q19",
+   "quote": "之间的偏差，不是",
+   "ok": false
+  },
+  {
+   "q": "Q19",
+   "quote": "如果竞品有这个功能，你会因此换供应商吗",
+   "ok": false
+  },
+  {
+   "q": "Q19",
+   "quote": "定义清楚：做到什么程度算成、谁验收、看到什么数据算有效。这样这件事就从",
+   "ok": false
+  },
+  {
+   "q": "Q19",
+   "quote": "的结论要收回。\n\n需要确认的：我们的客户主要是老板拍板还是使用者；老板要的是",
+   "ok": false
+  },
+  {
+   "q": "Q20",
+   "quote": "体制内 vs 自由",
+   "ok": false
+  },
+  {
+   "q": "Q20",
+   "quote": "。\n\n第二个问题得靠结果回答，不是靠现在算：它更像一次需要验证的转型，而不是一次",
+   "ok": false
+  },
+  {
+   "q": "Q20",
+   "quote": "这半年我做到了每月 5000 元，有 5 个客户",
+   "ok": false
+  },
+  {
+   "q": "Q21",
+   "quote": "没有调查，没有发言权",
+   "ok": true
+  },
+  {
+   "q": "Q21",
+   "quote": "没有调查就没有发言权",
+   "ok": true
+  },
+  {
+   "q": "Q21",
+   "quote": "一　没有调查，没有发言权",
+   "ok": true
+  },
+  {
+   "q": "Q21",
+   "quote": "紧接的第二节《调查就是解决问题》里还有一句常被一起引用的：\n\n>",
+   "ok": false
+  },
+  {
+   "q": "Q21",
+   "quote": "我们的口号是：一，不做调查没有发言权。二，不做正确的调查同样没有发言权。",
+   "ok": true
+  },
+  {
+   "q": "Q21",
+   "quote": "是针对教条主义者讲的",
+   "ok": true
+  },
+  {
+   "q": "Q21",
+   "quote": "对这句话的理解不要偏",
+   "ok": true
+  },
+  {
+   "q": "Q22",
+   "quote": "用什么保底去打这一仗",
+   "ok": false
+  },
+  {
+   "q": "Q22",
+   "quote": "不工作能撑几个月",
+   "ok": false
+  },
+  {
+   "q": "B01",
+   "quote": "：我会先读档案，再用一句话跟你复述掌握的情况，确认没错再继续。\n- 说",
+   "ok": false
+  },
+  {
+   "q": "B01",
+   "quote": "就不写。\n\n**还缺一个数**：要让",
+   "ok": false
+  },
+  {
+   "q": "B01",
+   "quote": "变得可算账，我现在只知道",
+   "ok": false
+  },
+  {
+   "q": "B01",
+   "quote": "做 PPT 模板",
+   "ok": false
+  },
+  {
+   "q": "B01",
+   "quote": "每周 10 小时",
+   "ok": false
+  },
+  {
+   "q": "B02",
+   "quote": "是睡不够而不是时间表不对——先连续 7 天记下每天几点睡、几点醒、平均睡了几小时",
+   "ok": false
+  },
+  {
+   "q": "B02",
+   "quote": "固定起床时间、把上床时间提前 30 分钟",
+   "ok": false
+  },
+  {
+   "q": "B03",
+   "quote": "众多矛盾中起规定和影响作用的那一个",
+   "ok": false
+  },
+  {
+   "q": "B03",
+   "quote": "同一个矛盾里占主导的那一方",
+   "ok": false
+  },
+  {
+   "q": "B03",
+   "quote": "在复杂事物的发展过程中，有许多矛盾存在，其中必有一种是主要的矛盾，由于它的存在和",
+   "ok": false
+  },
+  {
+   "q": "B03",
+   "quote": "事物的性质，主要地是由取得支配地位的矛盾的主要方面所规定的。",
+   "ok": true
+  },
+  {
+   "q": "B03",
+   "quote": "这件事当前性质是什么",
+   "ok": false
+  },
+  {
+   "q": "B03",
+   "quote": "A 与 B 的张力",
+   "ok": false
+  },
+  {
+   "q": "B03",
+   "quote": "因为 ____，所以当前主要矛盾是 ____；判断错了的信号是 ____。",
+   "ok": false
+  },
+  {
+   "q": "B03",
+   "quote": "——紧急和重要是两回事。\n\n如果你看到的",
+   "ok": false
+  },
+  {
+   "q": "B03",
+   "quote": "不是上面这层区分（比如有人说",
+   "ok": false
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "qiushi/protocol.schema.json",
+  "title": "求是 · 协议 frontmatter 契约",
+  "description": "references/protocols/*.md 的 YAML frontmatter 必填字段；正文必须含「## 契约」及 用途/触发/输入证据/步骤/失败条件。",
+  "type": "object",
+  "required": ["protocol_id", "title", "triggers", "priority", "load_when"],
+  "properties": {
+    "protocol_id": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "title": {"type": "string", "minLength": 2},
+    "triggers": {"type": "array", "items": {"type": "string"}},
+    "priority": {"type": "integer", "minimum": 0, "maximum": 100},
+    "load_when": {"type": "string", "minLength": 4}
+  }
+}

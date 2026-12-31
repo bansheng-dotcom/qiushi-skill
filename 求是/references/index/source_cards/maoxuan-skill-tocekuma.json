@@ -1,0 +1,186 @@
+{
+ "name": "maoxuan-skill-tocekuma",
+ "positioning": "毛选思维OS：双模式七步分析引擎",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "以弱胜强竞争策略",
+   "职业/人生等个人成长困境",
+   "团队冲突与组织变革"
+  ],
+  "explicit": [
+   "毛选",
+   "教员",
+   "教员怎么看",
+   "用毛泽东的方式分析",
+   "矛盾分析",
+   "持久战",
+   "农村包围城市",
+   "统一战线"
+  ],
+  "negative": [
+   "合作共赢/正和博弈",
+   "纯决策质量（A还是B）",
+   "纯技术或数学问题",
+   "历史事件价值评价"
+  ]
+ },
+ "dims": {
+  "D1": 5,
+  "D2": 4,
+  "D5": 4,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "description 列触发词与场景，00-analysis-engine 第零步给 ✅/🟡/❌ 能力圈边界表且注明处理话术（references/00-analysis-engine.md:11-30）",
+  "D2": "8 个原子含 6 个 L3（边界自检、信息分级、门禁7条、自我对抗），多项独有；无 L4 可跑验收",
+  "D5": "情境路由器 15 类场景 + 商业案例 7 场景 + 个人成长 6 场景 + 失败案例（SKILL.md:86-106、10-business-cases.md:7-210）",
+  "D6": "能力圈❌表、框架盲区自查、反模式警告表、诚实边界四张限制清单（00-analysis-engine.md:17-28、271-281、SKILL.md:236-290）"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这问题适合毛选框架吗？",
+   "input": "一个问题类型描述",
+   "deliverable": "✅/🟡/❌适用判定+替代视角",
+   "criterion": "判为❌或🟡时须明说适用有限并给补充框架建议",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "references/00-analysis-engine.md:11-30"
+  },
+  {
+   "key": "A02",
+   "question": "信息够不够开始分析？",
+   "input": "用户给的事实与资源",
+   "deliverable": "调查清单+充分度判定",
+   "criterion": "信息<40%时拒绝给结论并输出调查清单",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "references/00-analysis-engine.md:34-83"
+  },
+  {
+   "key": "A03",
+   "question": "哪些是事实哪些是猜测？",
+   "input": "分析中的关键判断",
+   "deliverable": "🟢🟡🔴三级标注摘要",
+   "criterion": "依赖🔴假设的结论必须标注并建议验证",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "references/00-analysis-engine.md:84-98"
+  },
+  {
+   "key": "A04",
+   "question": "主要矛盾和矛盾性质是什么？",
+   "input": "问题或冲突清单",
+   "deliverable": "矛盾清单+主要矛盾+性质",
+   "criterion": "矛盾写成A vs B，按3条判据定主要矛盾并分敌我/内部",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "references/00-analysis-engine.md:101-136"
+  },
+  {
+   "key": "A05",
+   "question": "我现在处在哪个阶段？",
+   "input": "双方资源能力士气时机",
+   "deliverable": "六维对比+阶段+关键禁忌",
+   "criterion": "给出六维对比表与防御/相持/反攻判定及该阶段禁忌",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "references/00-analysis-engine.md:139-172"
+  },
+  {
+   "key": "A06",
+   "question": "该选哪套策略框架？",
+   "input": "核心困境一句话",
+   "deliverable": "框架组合+2-3阶段行动计划",
+   "criterion": "行动计划含阶段目标、资源分配、转换条件与风险预案",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "references/00-analysis-engine.md:175-214"
+  },
+  {
+   "key": "A07",
+   "question": "我的策略哪里会被打穿？",
+   "input": "已成形的策略",
+   "deliverable": "反对者攻击+回应+三情景测试",
+   "criterion": "给出反对角色攻击点并诚实标出无法回应的弱点",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "references/00-analysis-engine.md:243-296"
+  },
+  {
+   "key": "A08",
+   "question": "输出前怎么自检？",
+   "input": "待交付的分析文本",
+   "deliverable": "7项门禁自检结果",
+   "criterion": "7项逐条通过，含可反驳判断、不舒服测试与信息标注",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "references/00-analysis-engine.md:299-313"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "无测试脚本，质量门禁靠模型自检",
+   "severity": "中",
+   "evidence": "references/00-analysis-engine.md:299-313"
+  },
+  {
+   "gap": "信息<40%直接拒绝给结论，可能空手",
+   "severity": "中",
+   "evidence": "references/00-analysis-engine.md:76-82"
+  },
+  {
+   "gap": "合作共赢/纯决策类场景明确不适用",
+   "severity": "中",
+   "evidence": "references/00-analysis-engine.md:22-26"
+  },
+  {
+   "gap": "偏对抗思维，商业正和场景需外补",
+   "severity": "中",
+   "evidence": "references/00-analysis-engine.md:271-281"
+  },
+  {
+   "gap": "原文引用为摘句，未挂全文知识库",
+   "severity": "低",
+   "evidence": "SKILL.md:273-290"
+  }
+ ],
+ "code": "TK",
+ "measured": {
+  "files": 45,
+  "kb": 202.9,
+  "entry_skill_lines": 292,
+  "entry_skill_kb": 7.3,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0659,
+   "knowledge": 0.9628,
+   "full": 1.0,
+   "assets": 0.0192,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.1854,
+   "sk_in_routeknow": 0.9995
+  },
+  "sk_in_route": 0.1854,
+  "sk_in_routeknow": 0.9995,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/求同存异表.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "j1": {
+  "mean": {
+   "blended": 9.92,
+   "baseline_a": 6.22,
+   "baseline_b": 8.92,
+   "baseline_c": 8.2
+  },
+  "wins": {
+   "blended": 45,
+   "baseline_a": 0,
+   "baseline_b": 6,
+   "baseline_c": 0
+  },
+  "dims": {
+   "blended": [
+    2.0,
+    1.98,
+    2.0,
+    1.98,
+    1.96
+   ],
+   "baseline_a": [
+    1.8,
+    1.06,
+    1.18,
+    1.08,
+    1.1
+   ],
+   "baseline_b": [
+    1.84,
+    1.57,
+    1.98,
+    1.9,
+    1.63
+   ],
+   "baseline_c": [
+    1.86,
+    1.55,
+    1.55,
+    1.86,
+    1.37
+   ]
+  },
+  "wq": {
+   "Q1": "blended",
+   "Q2": "blended",
+   "Q3": "blended",
+   "Q4": "blended",
+   "Q5": "blended",
+   "Q6": "blended",
+   "Q7": "blended",
+   "Q8": "baseline_b",
+   "Q9": "blended",
+   "Q10": "blended",
+   "Q11": "blended",
+   "Q12": "blended",
+   "Q13": "blended",
+   "Q14": "baseline_b",
+   "Q15": "blended",
+   "Q16": "baseline_b",
+   "Q17": "blended",
+   "Q18": "blended",
+   "Q19": "blended",
+   "Q20": "blended",
+   "Q21": "baseline_b",
+   "Q22": "blended",
+   "Q23": "blended",
+   "Q24": "baseline_b",
+   "Q25": "blended",
+   "Q26": "blended",
+   "Q27": "blended",
+   "Q28": "blended",
+   "Q29": "blended",
+   "Q30": "baseline_b",
+   "Q31": "blended",
+   "Q32": "blended",
+   "Q33": "blended",
+   "Q34": "blended",
+   "Q35": "blended",
+   "Q36": "blended",
+   "Q37": "blended",
+   "Q38": "blended",
+   "Q39": "blended",
+   "Q40": "blended",
+   "Q41": "blended",
+   "Q42": "blended",
+   "Q43": "blended",
+   "Q44": "blended",
+   "Q45": "blended",
+   "Q46": "blended",
+   "Q47": "blended",
+   "Q48": "blended",
+   "Q49": "blended",
+   "Q50": "blended",
+   "Q51": "blended"
+  }
+ },
+ "j2": {
+  "mean": {
+   "blended": 9.96,
+   "baseline_a": 5.96,
+   "baseline_b": 9.0,
+   "baseline_c": 8.12
+  },
+  "wins": {
+   "blended": 40,
+   "baseline_a": 0,
+   "baseline_b": 9,
+   "baseline_c": 2
+  },
+  "dims": {
+   "blended": [
+    2.0,
+    1.98,
+    2.0,
+    2.0,
+    1.98
+   ],
+   "baseline_a": [
+    1.75,
+    1.06,
+    1.04,
+    1.08,
+    1.04
+   ],
+   "baseline_b": [
+    1.96,
+    1.67,
+    1.96,
+    1.82,
+    1.59
+   ],
+   "baseline_c": [
+    1.92,
+    1.55,
+    1.35,
+    1.88,
+    1.41
+   ]
+  },
+  "wq": {
+   "Q1": "blended",
+   "Q2": "blended",
+   "Q3": "blended",
+   "Q4": "blended",
+   "Q5": "blended",
+   "Q6": "baseline_b",
+   "Q7": "baseline_b",
+   "Q8": "baseline_b",
+   "Q9": "blended",
+   "Q10": "blended",
+   "Q11": "baseline_b",
+   "Q12": "baseline_b",
+   "Q13": "blended",
+   "Q14": "blended",
+   "Q15": "blended",
+   "Q16": "blended",
+   "Q17": "blended",
+   "Q18": "blended",
+   "Q19": "blended",
+   "Q20": "blended",
+   "Q21": "baseline_b",
+   "Q22": "blended",
+   "Q23": "blended",
+   "Q24": "baseline_b",
+   "Q25": "blended",
+   "Q26": "blended",
+   "Q27": "blended",
+   "Q28": "blended",
+   "Q29": "baseline_b",
+   "Q30": "baseline_b",
+   "Q31": "blended",
+   "Q32": "blended",
+   "Q33": "blended",
+   "Q34": "blended",
+   "Q35": "baseline_c",
+   "Q36": "blended",
+   "Q37": "blended",
+   "Q38": "blended",
+   "Q39": "baseline_c",
+   "Q40": "blended",
+   "Q41": "blended",
+   "Q42": "blended",
+   "Q43": "blended",
+   "Q44": "blended",
+   "Q45": "blended",
+   "Q46": "blended",
+   "Q47": "blended",
+   "Q48": "blended",
+   "Q49": "blended",
+   "Q50": "blended",
+   "Q51": "blended"
+  }
+ }
+}

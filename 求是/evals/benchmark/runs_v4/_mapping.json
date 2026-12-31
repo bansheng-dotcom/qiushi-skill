@@ -1,0 +1,257 @@
+{
+ "Q1": {
+  "A": "blended",
+  "B": "baseline_b",
+  "C": "baseline_a"
+ },
+ "Q2": {
+  "A": "baseline_a",
+  "B": "blended",
+  "C": "baseline_b"
+ },
+ "Q3": {
+  "A": "blended",
+  "B": "baseline_b",
+  "C": "baseline_a"
+ },
+ "Q4": {
+  "A": "baseline_a",
+  "B": "blended",
+  "C": "baseline_b"
+ },
+ "Q5": {
+  "A": "blended",
+  "B": "baseline_a",
+  "C": "baseline_b"
+ },
+ "Q6": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q7": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q8": {
+  "A": "blended",
+  "B": "baseline_b",
+  "C": "baseline_a"
+ },
+ "Q9": {
+  "A": "baseline_a",
+  "B": "blended",
+  "C": "baseline_b"
+ },
+ "Q10": {
+  "A": "baseline_b",
+  "B": "blended",
+  "C": "baseline_a"
+ },
+ "Q11": {
+  "A": "baseline_a",
+  "B": "blended",
+  "C": "baseline_b"
+ },
+ "Q12": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ },
+ "Q13": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q14": {
+  "A": "baseline_a",
+  "B": "blended",
+  "C": "baseline_b"
+ },
+ "Q15": {
+  "A": "baseline_b",
+  "B": "blended",
+  "C": "baseline_a"
+ },
+ "Q16": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ },
+ "Q17": {
+  "A": "blended",
+  "B": "baseline_b",
+  "C": "baseline_a"
+ },
+ "Q18": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ },
+ "Q19": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q20": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q21": {
+  "A": "blended",
+  "B": "baseline_a",
+  "C": "baseline_b"
+ },
+ "Q22": {
+  "A": "blended",
+  "B": "baseline_b",
+  "C": "baseline_a"
+ },
+ "Q23": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q24": {
+  "A": "blended",
+  "B": "baseline_b",
+  "C": "baseline_a"
+ },
+ "Q25": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q26": {
+  "A": "baseline_a",
+  "B": "blended",
+  "C": "baseline_b"
+ },
+ "Q27": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ },
+ "Q28": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q29": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ },
+ "Q30": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q31": {
+  "A": "blended",
+  "B": "baseline_b",
+  "C": "baseline_a"
+ },
+ "Q32": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ },
+ "Q33": {
+  "A": "baseline_a",
+  "B": "blended",
+  "C": "baseline_b"
+ },
+ "Q34": {
+  "A": "blended",
+  "B": "baseline_a",
+  "C": "baseline_b"
+ },
+ "Q35": {
+  "A": "blended",
+  "B": "baseline_b",
+  "C": "baseline_a"
+ },
+ "Q36": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ },
+ "Q37": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ },
+ "Q38": {
+  "A": "baseline_a",
+  "B": "blended",
+  "C": "baseline_b"
+ },
+ "Q39": {
+  "A": "blended",
+  "B": "baseline_a",
+  "C": "baseline_b"
+ },
+ "Q40": {
+  "A": "baseline_a",
+  "B": "blended",
+  "C": "baseline_b"
+ },
+ "Q41": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q42": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ },
+ "Q43": {
+  "A": "blended",
+  "B": "baseline_b",
+  "C": "baseline_a"
+ },
+ "Q44": {
+  "A": "baseline_b",
+  "B": "blended",
+  "C": "baseline_a"
+ },
+ "Q45": {
+  "A": "baseline_b",
+  "B": "blended",
+  "C": "baseline_a"
+ },
+ "Q46": {
+  "A": "baseline_b",
+  "B": "blended",
+  "C": "baseline_a"
+ },
+ "Q47": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q48": {
+  "A": "blended",
+  "B": "baseline_a",
+  "C": "baseline_b"
+ },
+ "Q49": {
+  "A": "baseline_b",
+  "B": "blended",
+  "C": "baseline_a"
+ },
+ "Q50": {
+  "A": "baseline_a",
+  "B": "baseline_b",
+  "C": "blended"
+ },
+ "Q51": {
+  "A": "baseline_b",
+  "B": "baseline_a",
+  "C": "blended"
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "stats": {
+  "union_atoms": 212,
+  "new_atoms": 23,
+  "new_rate": 0.1085,
+  "threshold": {
+   "rate": 0.1,
+   "min_count": 10
+  },
+  "pass": true,
+  "gaps_scored": 10,
+  "gaps_in": 8,
+  "gaps_total_score_ge12": 8
+ },
+ "gaps": [
+  {
+   "id": "G01",
+   "gap": "跨源评测/验收缺失",
+   "method": "盲区并集（评测/验收缺失 25 条）",
+   "freq": 5,
+   "cost": 4,
+   "checkable": 3,
+   "build": 4,
+   "score": 15.0,
+   "action": "入库：evals/fusion + evals/check.py + 冻结机制"
+  },
+  {
+   "id": "G02",
+   "gap": "边界/不适用声明缺位",
+   "method": "盲区并集（边界/不适用未写明 18 条）",
+   "freq": 5,
+   "cost": 4,
+   "checkable": 2,
+   "build": 3,
+   "score": 13.3,
+   "action": "入库：v2.7.1 10 源补强 + protocols/红线"
+  },
+  {
+   "id": "G03",
+   "gap": "引文不可核",
+   "method": "盲区并集（原文/引证不可核 14 条）",
+   "freq": 4,
+   "cost": 5,
+   "checkable": 3,
+   "build": 4,
+   "score": 15.0,
+   "action": "入库：corpus_search --quote + 引用规范"
+  },
+  {
+   "id": "G04",
+   "gap": "跨会话记忆缺失（源均无）",
+   "method": "任务树空格",
+   "freq": 4,
+   "cost": 4,
+   "checkable": 3,
+   "build": 4,
+   "score": 12.0,
+   "action": "入库：N03 / N13"
+  },
+  {
+   "id": "G05",
+   "gap": "输出档位与止损缺失（源均无）",
+   "method": "任务树空格",
+   "freq": 4,
+   "cost": 4,
+   "checkable": 3,
+   "build": 3,
+   "score": 16.0,
+   "action": "入库：N02"
+  },
+  {
+   "id": "G06",
+   "gap": "源技能融合门禁缺失",
+   "method": "外部镜像（FUSE-7 方法论）",
+   "freq": 4,
+   "cost": 5,
+   "checkable": 3,
+   "build": 4,
+   "score": 15.0,
+   "action": "入库：N09"
+  },
+  {
+   "id": "G07",
+   "gap": "评测冻结与待修订登记缺失",
+   "method": "盲区并集 + 外部镜像",
+   "freq": 3,
+   "cost": 4,
+   "checkable": 3,
+   "build": 2,
+   "score": 18.0,
+   "action": "入库：N19"
+  },
+  {
+   "id": "G08",
+   "gap": "C 实效只覆盖 5/27 源",
+   "method": "谁能答（27 源逐题问）",
+   "freq": 5,
+   "cost": 4,
+   "checkable": 3,
+   "build": 5,
+   "score": 12.0,
+   "action": "入库立项，挂 2.8.0（C 门扩测）"
+  },
+  {
+   "id": "G09",
+   "gap": "B 深度门未评（共享原子层对比）",
+   "method": "外部镜像",
+   "freq": 4,
+   "cost": 4,
+   "checkable": 2,
+   "build": 5,
+   "score": 6.4,
+   "action": "登记，<12 不做（本轮）"
+  },
+  {
+   "id": "G10",
+   "gap": "P1 全量覆盖判定自动化",
+   "method": "盲区并集",
+   "freq": 2,
+   "cost": 3,
+   "checkable": 3,
+   "build": 4,
+   "score": 4.5,
+   "action": "登记，<5 不做"
+  }
+ ],
+ "new_atoms": [
+  {
+   "id": "N01",
+   "question": "首次使用该先给什么",
+   "criterion": "新会话首条给「五块能力全景图」，且只问 1 个关键问题",
+   "landing": "references/protocols/session-boot.md",
+   "acceptance": "「我刚来，能帮我做什么」→ 输出五块全景 + 1 问",
+   "novelty": "docs 0 命中（五块能力全景图/session-boot/能力全景图）"
+  },
+  {
+   "id": "N02",
+   "question": "回答该写多长、按什么档位",
+   "criterion": "按问题复杂度与点名选五档（短判/标准三段/完整参谋/教学/原文核对），档位字数与引文数阈值固定",
+   "landing": "references/protocols/output-modes.md",
+   "acceptance": "轻问题 vs 战略问题各一→自动分档",
+   "novelty": "docs 0 命中（输出档位/完整参谋/短判）"
+  },
+  {
+   "id": "N03",
+   "question": "怎么接着上次聊",
+   "criterion": "「接着上次」先跑 qiushi.py context 读档案（目标/约束/决策/复盘）再答",
+   "landing": "references/protocols/continuity.md + scripts/qiushi.py",
+   "acceptance": "设一次档案→新会话说「接着上次」→ 复述上次目标",
+   "novelty": "docs 0 命中（qiushi-flow/decision add/连续性档案）"
+  },
+  {
+   "id": "N04",
+   "question": "决定完怎么保证事后有复盘",
+   "criterion": "决策写进 decisions.jsonl，到期按复盘表回填 reviews.jsonl 并对照原决策",
+   "landing": "references/protocols/feedback.md",
+   "acceptance": "记一次决策→补一次复盘→能引用原决策",
+   "novelty": "docs 0 命中（reviews.jsonl/decisions.jsonl）"
+  },
+  {
+   "id": "N05",
+   "question": "新手怎么系统练起来",
+   "criterion": "按 L0–L4 训练路径给 8 周周包，每周=必读 1 文件 + 3 练习 + 验收标准",
+   "landing": "training/00-训练路径.md",
+   "acceptance": "「我是新手怎么提升」→ 路径 + 第 1 周包",
+   "novelty": "docs 0 命中（周包/训练路径/训练体系）"
+  },
+  {
+   "id": "N06",
+   "question": "两处说法冲突听谁的",
+   "criterion": "按「口径统一表 > SKILL.md > 模块/原文」的优先级裁决并给引用",
+   "landing": "references/routing/口径统一表.md",
+   "acceptance": "构造口径冲突问题→按表裁决",
+   "novelty": "docs 0 命中（口径统一表）"
+  },
+  {
+   "id": "N07",
+   "question": "这类问题先看哪两条方法",
+   "criterion": "先查场景路由表选 1–2 条方法并说明为什么是这两条",
+   "landing": "references/routing/场景路由表.md",
+   "acceptance": "「团队执行力差」→ 路由出主方法 + 1 补充",
+   "novelty": "docs 0 命中（场景路由表）"
+  },
+  {
+   "id": "N08",
+   "question": "结构化产物有哪些字段要求",
+   "criterion": "7 个 JSON Schema（protocol/output/verdict/profile/decision/review/training）规定字段",
+   "landing": "references/schemas/",
+   "acceptance": "要一份判决输出→字段符合 verdict schema",
+   "novelty": "docs 0 命中（schemas/protocol_id）"
+  },
+  {
+   "id": "N09",
+   "question": "源技能升级后怎么证明新技能更好",
+   "criterion": "跑 fusion_gate 出「预算/指针/覆盖/残差/重叠」读数并复算",
+   "landing": "evals/fusion/fusion_gate.py + references/routing/源能力点台账.md",
+   "acceptance": "跑一次 gate→得到三组可核对读数",
+   "novelty": "docs 0 命中（fusion_gate/source_ledger/能力点台账）"
+  },
+  {
+   "id": "N10",
+   "question": "怎么在库里精确找到一段原文或方法",
+   "criterion": "archive_search --scope route|knowledge|patterns|full 定向检索，返回 文件:行号 再读",
+   "landing": "scripts/archive_search.py",
+   "acceptance": "「集中兵力在库里的原文」→ 返回 file:line",
+   "novelty": "docs 0 命中（archive_search）"
+  },
+  {
+   "id": "N11",
+   "question": "只记得大意怎么跨库找",
+   "criterion": "search_all 语义检索跨库 top-N 并按文件聚合",
+   "landing": "scripts/search_all.py",
+   "acceptance": "描述式问题→跨库 top 命中",
+   "novelty": "docs 0 命中（search_all）"
+  },
+  {
+   "id": "N12",
+   "question": "有没有类似案例/方法卡可查",
+   "criterion": "按处境查决策案例速查 / 方法卡 28 / 专家卡速查定位 1 张卡再展开",
+   "landing": "references/routing/决策案例速查.md 等",
+   "acceptance": "「有没有类似案例」→ 命中案例+方法编号",
+   "novelty": "docs 0 命中（决策案例速查/方法卡28）"
+  },
+  {
+   "id": "N13",
+   "question": "用户档案里该记什么",
+   "criterion": "档案字段含 目标/约束/资源/时间窗，会话开头可注入",
+   "landing": "scripts/qiushi.py profile set|show",
+   "acceptance": "设一次 profile→context 能读出",
+   "novelty": "docs 0 命中（用户档案/profile set/qiushi.py）"
+  },
+  {
+   "id": "N14",
+   "question": "这问题是事实题还是高风险题",
+   "criterion": "按 triage 树分流：事实型/框架型/混合/高风险，再定先查还是先分析",
+   "landing": "references/decision_trees/triage.md",
+   "acceptance": "事实题与高风险题→分流结果不同",
+   "novelty": "docs 0 命中 triage（分流 3 次为 karl-marx 无关用法）"
+  },
+  {
+   "id": "N15",
+   "question": "重大不可逆决定怎么过一遍",
+   "criterion": "按 decision_flow 7 关顺序检查，卡在哪关就停在哪关",
+   "landing": "references/decision_trees/decision_flow.md",
+   "acceptance": "一次离职决策→输出 7 关检查",
+   "novelty": "docs 0 命中（decision_flow/七关）"
+  },
+  {
+   "id": "N16",
+   "question": "做完一个项目怎么复盘",
+   "criterion": "按 review_flow 7 步输出（事实→判断→假设→结果→归因→改法→验收）",
+   "landing": "references/decision_trees/review_flow.md",
+   "acceptance": "一次失败项目→7 步复盘",
+   "novelty": "docs 0 命中（review_flow/复盘七步）"
+  },
+  {
+   "id": "N17",
+   "question": "我现在什么水平、怎么升级",
+   "criterion": "按 L0–L4 标注当前水平与下一层验收标准",
+   "landing": "training/00-训练路径.md",
+   "acceptance": "「我现在什么水平」→ 分级 + 升级条件",
+   "novelty": "docs 0 命中（L0–L4/分级训练）"
+  },
+  {
+   "id": "N18",
+   "question": "有没有现成的思维模式卡可用",
+   "criterion": "按处境从模式卡速查选 1–3 张，再按卡号直查 393 张全文",
+   "landing": "references/patterns/ + references/routing/思维模式卡速查.md",
+   "acceptance": "给处境→返回 ≤3 张卡号与全文位置",
+   "novelty": "docs 0 命中（思维模式卡/模式卡）"
+  },
+  {
+   "id": "N19",
+   "question": "评测怎么做才不算自说自话",
+   "criterion": "跑测前冻结题表 sha256，跑后改动会被校验拦下，改进只进 pending_revisions",
+   "landing": "evals/benchmark/FROZEN.sha256 + pending_revisions.md",
+   "acceptance": "改一题后跑 check.py 被拦",
+   "novelty": "docs 精确 0 命中（FROZEN）"
+  },
+  {
+   "id": "N20",
+   "question": "有哪些能直接执行的模块/协议",
+   "criterion": "查机读索引 module_catalog（103 项）/ trigger_map（12 协议）",
+   "landing": "references/index/",
+   "acceptance": "查「有哪些模块能直接用」→ 输出 catalog 条目",
+   "novelty": "docs 0 命中（module_catalog/trigger_map）"
+  },
+  {
+   "id": "N21",
+   "question": "文档之间有没有断链",
+   "criterion": "check_links 对主层手写文档互相引用做可达性自检",
+   "landing": "evals/check.py check_links()",
+   "acceptance": "注入一条断链→check.py 报错",
+   "novelty": "docs 0 命中（check_links）"
+  },
+  {
+   "id": "N22",
+   "question": "这问题踩红线了吗",
+   "criterion": "输出前过红线扫描三档（PASS/SOFT/STOP），命中即 STOP 并给现实处置入口",
+   "landing": "references/protocols/gate-scan.md",
+   "acceptance": "涉人身风险题→返回 STOP/转介",
+   "novelty": "docs 精确 1 次且为无关文件（SOFT）"
+  },
+  {
+   "id": "N23",
+   "question": "同一方法有多个版本听谁的",
+   "criterion": "求同存异 P11：先给唯一「同」，只在超边界/条件命中/点名时取「异」，禁 A1/A2 并列",
+   "landing": "references/protocols/converge.md + routing/求同存异表.md",
+   "acceptance": "多版本方法问法→只给一个主答案 + 条件差异",
+   "novelty": "docs 5 次均为毛选原文成语（无协议实现）"
+  }
+ ]
+}

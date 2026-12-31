@@ -1,0 +1,178 @@
+{
+ "name": "Mao-thought-Skill",
+ "positioning": "毛选方法迁移：讲话、汇报、问题分析三场景",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "年度/阶段性大会讲话稿",
+   "向上级汇报情况与思路",
+   "专题分析/情况研判/内部讨论"
+  ],
+  "explicit": [
+   "$mao-thought-conference-speech",
+   "$mao-thought-report-upward",
+   "$mao-thought-issue-analysis",
+   "大会讲话",
+   "向上汇报",
+   "问题分析探讨"
+  ],
+  "negative": [
+   "纯文献考据",
+   "长篇摘引原文",
+   "逐段注释《毛选》",
+   "只求旧时代腔调仿写"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 3,
+  "D5": 3,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md:58-71 列三类适用场景与4条不适用场景，另给三条 $ 调用名",
+  "D2": "8个能力点以五段骨架与模板为主，多为L2；仅禁忌与加载规则带判定边界",
+  "D5": "SKILL.md:50-54 与 206-214 只覆盖讲话/汇报/问题分析三场景，其余任务无对应骨架",
+  "D6": "SKILL.md:66-71 不适用场景，216-225 八条禁忌"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "调用前必须先读哪些文件",
+   "input": "任务类型（讲话/汇报/分析）",
+   "deliverable": "SKILL+source-map+场景文件",
+   "criterion": "先读SKILL与source-map再读唯一场景文件，缺source-map视为未完整加载",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:23-56"
+  },
+  {
+   "key": "A02",
+   "question": "大会讲话怎么起草",
+   "input": "阶段、成绩、问题、任务",
+   "deliverable": "五段骨架讲话稿",
+   "criterion": "五段齐全：定局面→关键成绩→点透问题→3–5项任务→责任收束",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "references/scene-conference-speech.md:18-62"
+  },
+  {
+   "key": "A03",
+   "question": "向上汇报怎么写",
+   "input": "态势、进展、问题、思路",
+   "deliverable": "五段向上汇报稿",
+   "criterion": "问题分当前突出/阶段性/深层制约三层，原因落到认识/推进/机制/条件",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "references/scene-report-upward.md:20-60"
+  },
+  {
+   "key": "A04",
+   "question": "内部问题讨论怎么组织",
+   "input": "一个争议或待诊断问题",
+   "deliverable": "矛盾+性质+思路的分析稿",
+   "criterion": "依次讲准问题、分现象本质、点主要矛盾、判性质、给2–3条思路利弊",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "references/scene-issue-analysis.md:19-59"
+  },
+  {
+   "key": "A05",
+   "question": "分析稿最短要保留什么",
+   "input": "已收集的情况",
+   "deliverable": "9步通用分析链",
+   "criterion": "九要素齐备；短稿至少含总判断→主要矛盾→关键办法→责任收束",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:180-196"
+  },
+  {
+   "key": "A06",
+   "question": "这是认识问题还是利益问题",
+   "input": "问题的表现与争议点",
+   "deliverable": "问题性质判定",
+   "criterion": "下办法前先判性质：认识/利益、作风/机制、局部/普遍、内部/硬处理",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:110-121"
+  },
+  {
+   "key": "A07",
+   "question": "怎么让判断听得到一线的声音",
+   "input": "组织内的层级视角",
+   "deliverable": "一线校验依据",
+   "criterion": "判断至少引用一条一线反馈或执行面事实，不以报表完成当问题解决",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:144-153"
+  },
+  {
+   "key": "A08",
+   "question": "怎么避免写成旧腔口号",
+   "input": "成稿的讲话/分析",
+   "deliverable": "过禁忌检查的成稿",
+   "criterion": "不用原文名句替代判断，不把内部问题写为敌我，不平均用力，不机械仿旧腔",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:216-225"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "只覆盖讲话/汇报/分析三场景，不涉决策",
+   "severity": "中",
+   "evidence": "SKILL.md:50-54"
+  },
+  {
+   "gap": "无自检清单或评测，验收停在口号",
+   "severity": "中",
+   "evidence": "SKILL.md:227-231"
+  },
+  {
+   "gap": "信息不足时只要求明说不足，无追问机制",
+   "severity": "低",
+   "evidence": "SKILL.md:134-142"
+  },
+  {
+   "gap": "原文名句迁移靠模型记忆，无核对规则",
+   "severity": "中",
+   "evidence": "SKILL.md:27-40"
+  }
+ ],
+ "code": "MT",
+ "measured": {
+  "files": 37,
+  "kb": 71.5,
+  "entry_skill_lines": 232,
+  "entry_skill_kb": 4.0,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.1068,
+   "knowledge": 0.9867,
+   "full": 1.0,
+   "assets": 0.0584,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.2167,
+   "sk_in_routeknow": 0.9936
+  },
+  "sk_in_route": 0.2167,
+  "sk_in_routeknow": 0.9936,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

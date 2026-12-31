@@ -1,0 +1,182 @@
+{
+ "name": "maoxuanwisdom",
+ "positioning": "私人毛选创业顾问，109条原文库",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "创业困境求助（战略/团队/竞争）",
+   "决策前想听反面警示",
+   "方向迷茫或谈判僵局"
+  ],
+  "explicit": [
+   "毛选怎么看X",
+   "问问毛选",
+   "毛主席会怎么办",
+   "要不要转型",
+   "该不该融资",
+   "联合创始人闹矛盾怎么办"
+  ],
+  "negative": [
+   "闲聊毛选或背诵原文",
+   "历史研究",
+   "写公众号等内容生产"
+  ]
+ },
+ "dims": {
+  "D1": 5,
+  "D2": 4,
+  "D5": 3,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "description 定创业触发域，「触发场景」列显式/隐式触发并单列「不触发」清单（SKILL.md:3、8-15）",
+  "D2": "8 点中 7 个 L3（两级查询、三层检索、警示必给、自判适用），独占 109 条结构化原文库（knowledge/index.md:129、README.md:52）",
+  "D5": "聚焦创业诊断与决策参谋，覆盖战略/竞争/团队/谈判/方向五类，未及一般工作场景（query.md:7-25、prompts/scenario_bridge.md:20-56）",
+  "D6": "「不触发」清单 + answer.md 回答铁律与无出处不出话，未命中时走全文兜底并建议建库（SKILL.md:15、prompts/answer.md:93-114）"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这是诊断型还是参谋型问题？",
+   "input": "用户的创业困扰",
+   "deliverable": "查询类型判定+对应分支",
+   "criterion": "判为参谋型时必须同时呈现正反两面与警示",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "query.md:5-25"
+  },
+  {
+   "key": "A02",
+   "question": "这个问题该命中哪几条原文？",
+   "input": "问题关键词或情境",
+   "deliverable": "2-3条高相关entry id",
+   "criterion": "按现代场景→问题原型→方法标签顺序匹配，命中≤5条",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "query.md:27-52"
+  },
+  {
+   "key": "A03",
+   "question": "原文原话和推导是什么？",
+   "input": "命中条目的id",
+   "deliverable": "论点+带引号原话+推导链",
+   "criterion": "引用entry原话带引号，有derivation则完整展示推导链",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "prompts/answer.md:51-62"
+  },
+  {
+   "key": "A04",
+   "question": "要不要做，原文有什么警示？",
+   "input": "要不要X型决策问题",
+   "deliverable": "type:警示类原文论点",
+   "criterion": "至少给出1条警示型原文论点，原文无警示则不编造",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "prompts/answer.md:70-77"
+  },
+  {
+   "key": "A05",
+   "question": "这条原文对我意味着什么？",
+   "input": "原文论点+用户情境",
+   "deliverable": "2-4条可行动建议",
+   "criterion": "每条建议标明对应原文论点，不替用户下结论",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "prompts/answer.md:64-68"
+  },
+  {
+   "key": "A06",
+   "question": "这原则在我这还成立吗？",
+   "input": "原文背景与用户情境",
+   "deliverable": "情境差异对照+适用性判断",
+   "criterion": "结尾必给情境差异对照，并提示不成立就别套用",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "prompts/answer.md:79-88"
+  },
+  {
+   "key": "A07",
+   "question": "问题太模糊该反问什么？",
+   "input": "模糊的创业困扰",
+   "deliverable": "≤3个关键情境问题",
+   "criterion": "模糊问题先问≤3个，具体问题直接作答不滥问",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "prompts/answer.md:16-26"
+  },
+  {
+   "key": "A08",
+   "question": "核心库没命中怎么办？",
+   "input": "未命中的问题",
+   "deliverable": "临时精读回答+建库建议",
+   "criterion": "告知未命中、Grep原文、标注临时精读并建议纳入建库",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "query.md:63-76"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "只建前五卷，六七卷不进核心库",
+   "severity": "低",
+   "evidence": "SKILL.md:75"
+  },
+  {
+   "gap": "原文需自备，缺失时兜底失效",
+   "severity": "中",
+   "evidence": "SKILL.md:60-73"
+  },
+  {
+   "gap": "映射靠实时发挥，答案稳定性弱",
+   "severity": "中",
+   "evidence": "prompts/answer.md:5-13"
+  },
+  {
+   "gap": "卷5约15篇未蒸馏，长尾问题漏命中",
+   "severity": "中",
+   "evidence": "knowledge/index.md:129"
+  },
+  {
+   "gap": "无评测脚本，回答质量仅靠规范约束",
+   "severity": "中",
+   "evidence": "prompts/answer.md:93-100"
+  }
+ ],
+ "code": "MA",
+ "measured": {
+  "files": 152,
+  "kb": 690.3,
+  "entry_skill_lines": 83,
+  "entry_skill_kb": 1.9,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 1,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0682,
+   "knowledge": 0.6937,
+   "full": 0.9709,
+   "assets": 0.0188,
+   "any": 0.9922,
+   "any_with_corpus": 0.9933,
+   "sk_in_route": 0.2109,
+   "sk_in_routeknow": 0.368
+  },
+  "sk_in_route": 0.2109,
+  "sk_in_routeknow": 0.368,
+  "any_with_corpus": 0.9933,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

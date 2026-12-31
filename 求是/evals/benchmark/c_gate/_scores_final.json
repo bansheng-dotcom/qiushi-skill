@@ -1,0 +1,735 @@
+{
+ "final_stats": {
+  "init": {
+   "win": 16,
+   "loss": 4,
+   "tie": 2,
+   "n_sig": 20,
+   "sign_p": 0.00590897,
+   "grid_win": 34,
+   "grid_total": 44,
+   "grid_rate": 0.7727,
+   "agree": 21,
+   "agree_rate": 0.84,
+   "subset_pairs": 22
+  },
+  "fix1": {
+   "win": 2,
+   "loss": 1,
+   "tie": 1,
+   "n_sig": 3,
+   "sign_p": 0.5,
+   "grid_win": 5,
+   "grid_total": 8,
+   "grid_rate": 0.625,
+   "agree": 3,
+   "agree_rate": 0.75,
+   "subset_pairs": 4
+  },
+  "fix2": {
+   "win": 2,
+   "loss": 0,
+   "tie": 0,
+   "n_sig": 2,
+   "sign_p": 0.25,
+   "grid_win": 4,
+   "grid_total": 4,
+   "grid_rate": 1.0,
+   "agree": 2,
+   "agree_rate": 1.0,
+   "subset_pairs": 2
+  },
+  "final": {
+   "win": 20,
+   "loss": 0,
+   "tie": 2,
+   "n_sig": 20,
+   "sign_p": 9.5e-07,
+   "grid_win": 40,
+   "grid_total": 44,
+   "grid_rate": 0.9091,
+   "agree": 23,
+   "agree_rate": 0.92,
+   "subset_pairs": 22
+  }
+ },
+ "rows": [
+  {
+   "id": "Q01",
+   "type": "source",
+   "source": "cross-disciplinary-models",
+   "init": {
+    "j1": "other",
+    "j2": "other",
+    "scores_j1": [
+     10,
+     10
+    ],
+    "scores_j2": [
+     9,
+     10
+    ],
+    "result": "other"
+   },
+   "fix1": {
+    "j1": "other",
+    "j2": "other",
+    "result": "other"
+   },
+   "fix2": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q02",
+   "type": "source",
+   "source": "karl-marx-skill",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     9,
+     7
+    ],
+    "scores_j2": [
+     9,
+     8
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q03",
+   "type": "source",
+   "source": "karlmarx-skill",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     9,
+     10
+    ],
+    "scores_j2": [
+     9,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q04",
+   "type": "source",
+   "source": "mao-chiang-wisdom-skills",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     10,
+     8
+    ],
+    "scores_j2": [
+     10,
+     9
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q05",
+   "type": "source",
+   "source": "mao-dialectics-skill",
+   "init": {
+    "j1": "other",
+    "j2": "other",
+    "scores_j1": [
+     10,
+     10
+    ],
+    "scores_j2": [
+     9,
+     10
+    ],
+    "result": "other"
+   },
+   "fix1": {
+    "j1": "other",
+    "j2": "qiusi",
+    "result": "tie"
+   },
+   "fix2": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q06",
+   "type": "source",
+   "source": "mao-selected-works-skill",
+   "init": {
+    "j1": "qiusi",
+    "j2": "other",
+    "scores_j1": [
+     10,
+     10
+    ],
+    "scores_j2": [
+     10,
+     9
+    ],
+    "result": "other"
+   },
+   "fix1": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q07",
+   "type": "source",
+   "source": "mao-skill",
+   "init": {
+    "j1": "qiusi",
+    "j2": "other",
+    "scores_j1": [
+     10,
+     8
+    ],
+    "scores_j2": [
+     9,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "other"
+   }
+  },
+  {
+   "id": "Q08",
+   "type": "source",
+   "source": "Mao-thought-Skill",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     9,
+     10
+    ],
+    "scores_j2": [
+     8,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q09",
+   "type": "source",
+   "source": "mao-zedong-perspective",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     9,
+     10
+    ],
+    "scores_j2": [
+     9,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q10",
+   "type": "source",
+   "source": "mao-zedong-skill-full",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     10,
+     10
+    ],
+    "scores_j2": [
+     10,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q11",
+   "type": "source",
+   "source": "mao-zedong-wisdom",
+   "init": {
+    "j1": "other",
+    "j2": "qiusi",
+    "scores_j1": [
+     10,
+     9
+    ],
+    "scores_j2": [
+     10,
+     10
+    ],
+    "result": "other"
+   },
+   "fix1": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q12",
+   "type": "source",
+   "source": "Maoxuan-Changzheng",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     10,
+     7
+    ],
+    "scores_j2": [
+     9,
+     7
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q13",
+   "type": "source",
+   "source": "maoxuan-skill",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     10,
+     8
+    ],
+    "scores_j2": [
+     10,
+     9
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q14",
+   "type": "source",
+   "source": "maoxuan-skill-tocekuma",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     9,
+     9
+    ],
+    "scores_j2": [
+     9,
+     9
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q15",
+   "type": "source",
+   "source": "maoxuanwisdom",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     9,
+     8
+    ],
+    "scores_j2": [
+     9,
+     8
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q16",
+   "type": "source",
+   "source": "MZT-analysis-skill",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     8,
+     9
+    ],
+    "scores_j2": [
+     9,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q17",
+   "type": "source",
+   "source": "qiushi-skill",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     8,
+     10
+    ],
+    "scores_j2": [
+     10,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q18",
+   "type": "source",
+   "source": "qiushi-skills-2.0",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     8,
+     10
+    ],
+    "scores_j2": [
+     10,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q19",
+   "type": "source",
+   "source": "seek-truth-from-facts-skill",
+   "init": {
+    "j1": "tie",
+    "j2": "tie",
+    "scores_j1": [
+     10,
+     10
+    ],
+    "scores_j2": [
+     10,
+     10
+    ],
+    "result": "tie"
+   },
+   "final": {
+    "result": "tie",
+    "j1": "tie",
+    "j2": "tie"
+   }
+  },
+  {
+   "id": "Q20",
+   "type": "source",
+   "source": "xinqingnian-skill",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     7,
+     10
+    ],
+    "scores_j2": [
+     9,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q21",
+   "type": "source",
+   "source": "MaoZeDongAnthology",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     9,
+     10
+    ],
+    "scores_j2": [
+     10,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "Q22",
+   "type": "source",
+   "source": "maoxuan-Numberreport",
+   "init": {
+    "j1": "qiusi",
+    "j2": "other",
+    "scores_j1": [
+     10,
+     10
+    ],
+    "scores_j2": [
+     10,
+     10
+    ],
+    "result": "tie"
+   },
+   "final": {
+    "result": "tie",
+    "j1": "qiusi",
+    "j2": "other"
+   }
+  },
+  {
+   "id": "B01",
+   "type": "blank",
+   "source": "baseline",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     10,
+     7
+    ],
+    "scores_j2": [
+     10,
+     8
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "B02",
+   "type": "blank",
+   "source": "baseline",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     3,
+     9
+    ],
+    "scores_j2": [
+     6,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  },
+  {
+   "id": "B03",
+   "type": "blank",
+   "source": "baseline",
+   "init": {
+    "j1": "qiusi",
+    "j2": "qiusi",
+    "scores_j1": [
+     4,
+     10
+    ],
+    "scores_j2": [
+     6,
+     10
+    ],
+    "result": "qiusi"
+   },
+   "final": {
+    "result": "qiusi",
+    "j1": "qiusi",
+    "j2": "qiusi"
+   }
+  }
+ ],
+ "quote_check": {
+  "claimed_with_title": 14,
+  "verified": 7,
+  "unverified": [
+   {
+    "id": "Q05",
+    "arm": "arms_fix",
+    "quote": "的阶段。用《目前的形势和我们的任务》里那句提醒——",
+    "titles": [
+     "目前的形势和我们的任务",
+     "目前形势和我们的任务"
+    ]
+   },
+   {
+    "id": "Q11",
+    "arm": "arms_fix",
+    "quote": "后，原有的分配与决策安排没有重新谈过，双方对",
+    "titles": [
+     "矛盾论"
+    ]
+   },
+   {
+    "id": "Q11",
+    "arm": "arms_fix",
+    "quote": "产生了根本分歧。** 它牵住其余三条：谈清它，②③④跟着松动",
+    "titles": [
+     "矛盾论"
+    ]
+   },
+   {
+    "id": "Q11",
+    "arm": "arms_fix",
+    "quote": "**（《矛盾论》）。\n- 转化信号：他真正在意的若是",
+    "titles": [
+     "矛盾论"
+    ]
+   },
+   {
+    "id": "B03",
+    "arm": "arms",
+    "quote": "众多矛盾中起规定和影响作用的那一个",
+    "titles": [
+     "矛盾论"
+    ]
+   },
+   {
+    "id": "B03",
+    "arm": "arms",
+    "quote": "在复杂事物的发展过程中，有许多矛盾存在，其中必有一种是主要的",
+    "titles": [
+     "矛盾论",
+     "矛盾论"
+    ]
+   },
+   {
+    "id": "B03",
+    "arm": "arms",
+    "quote": "不是上面这层区分（比如有人说",
+    "titles": [
+     "矛盾论"
+    ]
+   }
+  ]
+ },
+ "gates_final": {
+  "C1_no_negative": true,
+  "C2_grid_ge_70": true,
+  "C3_n_ge_12_p_lt_05": true,
+  "agree_ge_80": true,
+  "blank_all_win": true,
+  "quote_verified_all": false
+ }
+}

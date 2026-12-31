@@ -1,0 +1,175 @@
+{
+ "name": "mao-skill",
+ "positioning": "六层架构毛泽东方法论助手：6方法＋概念库＋学习路径",
+ "entry": "SKILL.md",
+ "skill_count": 2,
+ "triggers": {
+  "auto": [
+   "提出待分析问题触发智能推荐",
+   "要求学习方法论或专题",
+   "查询概念或比较两种方法"
+  ],
+  "explicit": [
+   "/mao",
+   "/mao analyze",
+   "/mao learn",
+   "/mao concepts",
+   "/mao compare",
+   "/mao-work",
+   "/mao-persona",
+   "/mao-analyze"
+  ],
+  "negative": [
+   "技术细节问题",
+   "情感咨询",
+   "个人隐私问题",
+   "当代政治评论",
+   "敏感历史评价"
+  ]
+ },
+ "dims": {
+  "D1": 3,
+  "D2": 3,
+  "D5": 3,
+  "D6": 3
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md 第91-104行给智能推荐与指定方法，第67-87行给显式命令；触发层无负例清单，负例仅在正文限制说明",
+  "D2": "7 个能力点中 6 个为 L2 步骤模板、1 个 L1，独占性≥2 的只有 3 个",
+  "D5": "覆盖方法论分析、渐进学习、概念查询、方法比较四类场景，缺战略深度与结果验收",
+  "D6": "第285-305行『限制说明』列适用场景、不适用场景与表达边界，但无失败模式或禁用规则"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这个问题该用哪种方法分析？",
+   "input": "一句自由文本问题",
+   "deliverable": "推荐方法名＋关键词命中理由",
+   "criterion": "问题含『矛盾/冲突/对立』等词即命中矛盾分析法并给置信度，其余按五类关键词映射",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "tools/smart_recommender.py:19-44"
+  },
+  {
+   "key": "A02",
+   "question": "这个矛盾问题怎么拆？",
+   "input": "待分析的问题描述",
+   "deliverable": "识别矛盾-区分主次-分析关系-制定对策四步",
+   "criterion": "输出严格含识别矛盾、区分主次、分析对立统一、针对主要矛盾提对策四步",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:243-250"
+  },
+  {
+   "key": "A03",
+   "question": "新方案如何边干边改？",
+   "input": "待改进的流程或方案",
+   "deliverable": "实践-总结-指导-循环验证四步",
+   "criterion": "输出含小范围实践、总结理性认识、指导更大实践、循环验证四步且引实践论原句",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:271-278"
+  },
+  {
+   "key": "A04",
+   "question": "从零学这套方法论怎么排？",
+   "input": "自评基础与可用学习时长",
+   "deliverable": "入门/基础/进阶/专业四级路径与时长",
+   "criterion": "给出四级路径之一并标时长，须与data/learning_paths.json四条一致",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:116-120"
+  },
+  {
+   "key": "A05",
+   "question": "某某概念怎么解释？",
+   "input": "概念名或关键词",
+   "deliverable": "概念释义与相关概念列表",
+   "criterion": "按概念名返回释义与关联词；检索不到须明说查无此概念",
+   "level": "L1",
+   "exclusive": 2,
+   "priority": "P2",
+   "src": "SKILL.md:122-127"
+  },
+  {
+   "key": "A06",
+   "question": "用什么命令调哪个系统？",
+   "input": "用户意图或旧命令名",
+   "deliverable": "主命令/子命令或兼容映射结果",
+   "criterion": "齐列6个/mao子命令与7个旧命令映射，不丢老命令",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:67-87"
+  },
+  {
+   "key": "A07",
+   "question": "该输出成什么样式？",
+   "input": "指定命令＋问题",
+   "deliverable": "含推荐方法/步骤/核心概念/语录的答复模板",
+   "criterion": "按模板输出：方法名+推荐理由+分步列表+核心概念+一句语录",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P2",
+   "src": "colleagues/mao/SKILL.md:195-217"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "四步法只有口号无判据，复杂问题会答成套话",
+   "severity": "高",
+   "evidence": "SKILL.md:243-250"
+  },
+  {
+   "gap": "78%推荐准确率仅见自述，无评测结果可查",
+   "severity": "中",
+   "evidence": "internal/daily/2026-04-09_progress_summary.md:78"
+  },
+  {
+   "gap": "六层架构依赖tools脚本，无脚本时无降级路径",
+   "severity": "中",
+   "evidence": "SKILL.md:194-199"
+  },
+  {
+   "gap": "概念库规模自述674/169/150互相矛盾",
+   "severity": "中",
+   "evidence": "colleagues/mao/SKILL.md:132"
+  },
+  {
+   "gap": "敏感历史与政治直接拒答，无替代转介",
+   "severity": "低",
+   "evidence": "SKILL.md:294-299"
+  }
+ ],
+ "code": "SK",
+ "measured": {
+  "files": 225,
+  "kb": 6840.4,
+  "entry_skill_lines": 345,
+  "entry_skill_kb": 6.9,
+  "entry_depth": 1,
+  "nested_skill_count": 2,
+  "script_files": 52,
+  "test_files": 58,
+  "cov": {
+   "route": 0.0092,
+   "knowledge": 0.7954,
+   "full": 0.2597,
+   "assets": 0.0455,
+   "any": 0.9316,
+   "any_with_corpus": 0.9319,
+   "sk_in_route": 0.1478,
+   "sk_in_routeknow": 0.2654
+  },
+  "sk_in_route": 0.1478,
+  "sk_in_routeknow": 0.2654,
+  "any_with_corpus": 0.9319,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

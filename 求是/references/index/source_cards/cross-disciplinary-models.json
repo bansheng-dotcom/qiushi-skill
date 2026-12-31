@@ -1,0 +1,182 @@
+{
+ "name": "cross-disciplinary-models",
+ "positioning": "25+学科模型与三论交叉分析决策问题",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "深度/多角度/系统分析某问题",
+   "要不要做、怎么选的决策",
+   "拆解复杂局面并定行动方案"
+  ],
+  "explicit": [
+   "深度分析",
+   "多角度分析",
+   "系统分析",
+   "用思维模型分析",
+   "跨学科分析",
+   "找主要矛盾",
+   "值不值得",
+   "通识分析"
+  ],
+  "negative": [
+   "单点事实查询",
+   "纯执行任务（写代码/改格式）",
+   "只需一个学科答案的问题",
+   "医学法律税务等库外领域"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 4,
+  "D5": 5,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md:11-14 description 含触发场景与「不用于」清单，AGENTS.md 重复禁用情形",
+  "D2": "8个能力点多带判据与模板，输出模板有 check-output 可跑校验，独占模型路由与审目标",
+  "D5": "SKILL.md:56-70 路由表覆盖职业/副业/投资/感情/学习/健康/技术/趋势/表达/价值/文化/衰败12类",
+  "D6": "SKILL.md:133-147 质量标准列禁用红线，库外领域须声明并转交持证人士"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这个问题该按什么流程拆解",
+   "input": "一个待分析的具体问题",
+   "deliverable": "五步分析报告",
+   "criterion": "按界定问题→矛盾定主次→选模型→交叉验证→实践闭环五步展开且每步有增量",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:37-88"
+  },
+  {
+   "key": "A02",
+   "question": "该用哪几个学科模型看问题",
+   "input": "问题类型与路由表",
+   "deliverable": "3–6个带模块归属的模型",
+   "criterion": "按路由表命中3–6个学科，每科给独立增量视角，结论同义就砍掉",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:53-70"
+  },
+  {
+   "key": "A03",
+   "question": "分析报告要长成什么结构",
+   "input": "已完成的分析内容",
+   "deliverable": "九节结构中文分析报告",
+   "criterion": "运行--check-output通过：九节齐全且对账日为YYYY-MM-DD",
+   "level": "L4",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:90-131"
+  },
+  {
+   "key": "A04",
+   "question": "结论怎么变成可核对的预言",
+   "input": "判断与可观测指标",
+   "deliverable": "带日历对账日的验证清单",
+   "criterion": "至少两条'若X则Y'条件句，每条带YYYY-MM-DD对账日与退出分支",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:82-88"
+  },
+  {
+   "key": "A05",
+   "question": "涉钱问题该看谁获利",
+   "input": "涉钱/雇佣/分配的问题",
+   "deliverable": "结构层一节（价值与分配）",
+   "criterion": "涉钱问题独立成节写出谁创造/传递/获取价值与分配谈判力",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:109-111"
+  },
+  {
+   "key": "A06",
+   "question": "库里没有的领域能硬答吗",
+   "input": "医学/法律或库外配方问题",
+   "deliverable": "库外声明+需查证行动项",
+   "criterion": "库外领域开头声明并标'需查证'，不编模型名/数字，自设阈值标明身份",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:133-147"
+  },
+  {
+   "key": "A07",
+   "question": "宿主读不到参考文件怎么办",
+   "input": "无法读references的宿主",
+   "deliverable": "改用cdm-lite精简流程",
+   "criterion": "改用prompts/cdm-lite.md，且不凭记忆扩充模型库、不虚构模型名",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:33-35"
+  },
+  {
+   "key": "A08",
+   "question": "怎么防止长线分析漏掉致命项",
+   "input": "带截止日期与刚性的问题",
+   "deliverable": "致命风险清单与目标审视",
+   "criterion": "开头列单点致命风险，并为刚性deadline给出'何时应放弃该目标'判据",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:39-44"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "宿主不能读references时退化为精简索引",
+   "severity": "中",
+   "evidence": "SKILL.md:33-35"
+  },
+  {
+   "gap": "学科路由靠关键词匹配，换说法会变",
+   "severity": "中",
+   "evidence": "README.md:76"
+  },
+  {
+   "gap": "医学法律税务等库外领域只能声明转交",
+   "severity": "低",
+   "evidence": "SKILL.md:142"
+  },
+  {
+   "gap": "基准题首轮三组全满分，区分度不足",
+   "severity": "低",
+   "evidence": "benchmarks/README.md:45-53"
+  }
+ ],
+ "code": "XD",
+ "measured": {
+  "files": 95,
+  "kb": 2599.6,
+  "entry_skill_lines": 149,
+  "entry_skill_kb": 5.3,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 26,
+  "test_files": 15,
+  "cov": {
+   "route": 0.0969,
+   "knowledge": 0.5262,
+   "full": 0.8547,
+   "assets": 0.2079,
+   "any": 0.9575,
+   "any_with_corpus": 0.9575,
+   "sk_in_route": 0.4553,
+   "sk_in_routeknow": 0.4947
+  },
+  "sk_in_route": 0.4553,
+  "sk_in_routeknow": 0.4947,
+  "any_with_corpus": 0.9575,
+  "main_route_hits": [
+   "references/modules/跨学科模型.md",
+   "references/routing/求同存异表.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

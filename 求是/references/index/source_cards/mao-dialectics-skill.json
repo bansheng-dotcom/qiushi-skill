@@ -1,0 +1,179 @@
+{
+ "name": "mao-dialectics-skill",
+ "positioning": "毛泽东辩证法参谋：抓主要矛盾给可执行建议",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "分析问题/做决策/定策略",
+   "复盘项目/评估方案/时事分析",
+   "团队矛盾/复杂局势研判"
+  ],
+  "explicit": [
+   "分析问题",
+   "矛盾分析",
+   "辩证分析",
+   "主要矛盾",
+   "实践检验",
+   "调查研究",
+   "怎么看这个问题",
+   "这件事该怎么办"
+  ],
+  "negative": [
+   "简单日常权衡不走六步流程",
+   "信息不足时先追问不硬分析",
+   "只罗列事实不下判断的请求"
+  ]
+ },
+ "dims": {
+  "D1": 3,
+  "D2": 4,
+  "D5": 4,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md:10-16 description 列广触发词与场景，但无「不适用」清单，仅按复杂度降级",
+  "D2": "8个能力点中七条纪律、走向判断、9项自检均带可判定标准，独占'赌方向+失效条件'",
+  "D5": "SKILL.md:270-281 覆盖战略/时事/组织/个人决策与复盘，按简单/中等/复杂三档出交付",
+  "D6": "SKILL.md:34-98 七条纪律硬性禁令，323-335 常见误区对照表"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "怎么防止分析变成正确废话",
+   "input": "分析草稿",
+   "deliverable": "过七条纪律的分析",
+   "criterion": "结论反说会遭反驳、矛盾≤5、调查≤30%篇幅、建议含谁做什么何时",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:34-98"
+  },
+  {
+   "key": "A02",
+   "question": "信息不够能不能先下结论",
+   "input": "用户口述的现状",
+   "deliverable": "关键事实与待查问题清单",
+   "criterion": "只列影响判断的事实，信息不足时列出待查问题并停下追问",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:139-153"
+  },
+  {
+   "key": "A03",
+   "question": "主要矛盾到底是哪一个",
+   "input": "列出的3–5个矛盾对子",
+   "deliverable": "主要矛盾与主要方面判断",
+   "criterion": "写出'当前的主要矛盾是：__'，定性对抗/非对抗，并给转化条件",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:155-202"
+  },
+  {
+   "key": "A04",
+   "question": "这是外因还是内因问题",
+   "input": "困境的表象描述",
+   "deliverable": "内因优先的矛盾定位",
+   "criterion": "先列内部结构性矛盾再看外部条件，外因不占分析主干",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:123-133"
+  },
+  {
+   "key": "A05",
+   "question": "未来会怎么走",
+   "input": "已定的主要矛盾与阶段",
+   "deliverable": "单一路径走向判断",
+   "criterion": "用'我判断…'给唯一走向+理由+失效条件与观测指标，不列概率分布",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:216-230"
+  },
+  {
+   "key": "A06",
+   "question": "具体该干什么、怎么验证",
+   "input": "主要矛盾与相关方",
+   "deliverable": "动作清单+观测指标",
+   "criterion": "针对主要矛盾给2–3个具体动作（谁/何时），并设2–3个指标与回顾节点",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:232-258"
+  },
+  {
+   "key": "A07",
+   "question": "现在的好事会不会变坏事",
+   "input": "当前优势与困难清单",
+   "deliverable": "矛盾转化预警",
+   "criterion": "各写一条好事变坏事、坏事变好事的条件，及主次转化后的重心调整",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:260-267"
+  },
+  {
+   "key": "A08",
+   "question": "写完怎么自检过关",
+   "input": "成稿的分析",
+   "deliverable": "9项自检过关记录",
+   "criterion": "9项逐条可答：有主要矛盾句、'我判断'句、失效条件、内因优先",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:283-297"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "无「不适用」清单，几乎任何提问都触发",
+   "severity": "中",
+   "evidence": "SKILL.md:10-16"
+  },
+  {
+   "gap": "强调敢赌方向，信息稀薄时易硬下判断",
+   "severity": "中",
+   "evidence": "SKILL.md:66-75"
+  },
+  {
+   "gap": "evals 6例只有断言模板，无实跑结果",
+   "severity": "低",
+   "evidence": "evals/evals.json:1-40"
+  },
+  {
+   "gap": "写作/汇报类产出无场景模板",
+   "severity": "低",
+   "evidence": "README.md:19-25"
+  }
+ ],
+ "code": "MD",
+ "measured": {
+  "files": 35,
+  "kb": 108.7,
+  "entry_skill_lines": 351,
+  "entry_skill_kb": 7.0,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 2,
+  "cov": {
+   "route": 0.1062,
+   "knowledge": 0.1435,
+   "full": 0.8747,
+   "assets": 0.0392,
+   "any": 0.8772,
+   "any_with_corpus": 0.8777,
+   "sk_in_route": 0.1879,
+   "sk_in_routeknow": 0.2612
+  },
+  "sk_in_route": 0.1879,
+  "sk_in_routeknow": 0.2612,
+  "any_with_corpus": 0.8777,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

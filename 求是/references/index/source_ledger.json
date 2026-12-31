@@ -1,0 +1,6907 @@
+{
+ "version": "2.7.0",
+ "method": "FUSE-7 阶段一：27 源剖面卡 + 能力点台账",
+ "source_count": 27,
+ "alias": {
+  "xinqingnian-maoxuan-skill": "xinqingnian-skill"
+ },
+ "totals": {
+  "sources": 27,
+  "atoms": 212,
+  "p0": 24,
+  "p1": 182,
+  "p2": 6,
+  "u_self_ge2": 193,
+  "levels": {
+   "L0": 0,
+   "L1": 6,
+   "L2": 103,
+   "L3": 96,
+   "L4": 7
+  },
+  "gaps": {
+   "高": 18,
+   "中": 76,
+   "低": 33
+  }
+ },
+ "topics": [
+  {
+   "id": "T01",
+   "name": "矛盾与定性",
+   "sources": 23,
+   "atoms": 53,
+   "source_list": [
+    "MZT-analysis-skill",
+    "Mao-thought-Skill",
+    "MaoZeDongAnthology",
+    "Maoxuan-Changzheng",
+    "cross-disciplinary-models",
+    "karl-marx-skill",
+    "karlmarx-skill",
+    "mao-dialectics-skill",
+    "mao-selected-works-skill",
+    "mao-situation-coach",
+    "mao-skill",
+    "mao-skill-chinapathbreaker",
+    "mao-zedong-perspective",
+    "mao-zedong-skill-full",
+    "mao-zedong-wisdom",
+    "maoxuan-Numberreport",
+    "maoxuan-skill",
+    "maoxuan-skill-tocekuma",
+    "qiushi-skill",
+    "qiushi-skills-2.0",
+    "redbook",
+    "seek-truth-from-facts-skill",
+    "xinqingnian-skill"
+   ]
+  },
+  {
+   "id": "T02",
+   "name": "调查与事实",
+   "sources": 19,
+   "atoms": 32,
+   "source_list": [
+    "MZT-analysis-skill",
+    "Mao-thought-Skill",
+    "MaoZeDongAnthology",
+    "Maoxuan-Changzheng",
+    "karl-marx-skill",
+    "mao-chiang-wisdom-skills",
+    "mao-dialectics-skill",
+    "mao-selected-works-skill",
+    "mao-situation-coach",
+    "mao-skill-chinapathbreaker",
+    "mao-zedong-perspective",
+    "mao-zedong-wisdom",
+    "maoxuan-Numberreport",
+    "maoxuan-product-agent",
+    "maoxuan-skill-tocekuma",
+    "mindwiki-skills",
+    "qiushi-skill",
+    "qiushi-skills-2.0",
+    "xinqingnian-skill"
+   ]
+  },
+  {
+   "id": "T03",
+   "name": "实践与复盘",
+   "sources": 17,
+   "atoms": 24,
+   "source_list": [
+    "MZT-analysis-skill",
+    "Mao-thought-Skill",
+    "MaoZeDongAnthology",
+    "cross-disciplinary-models",
+    "karl-marx-skill",
+    "karlmarx-skill",
+    "mao-chiang-wisdom-skills",
+    "mao-dialectics-skill",
+    "mao-situation-coach",
+    "mao-skill",
+    "mao-skill-chinapathbreaker",
+    "mao-zedong-wisdom",
+    "maoxuan-Numberreport",
+    "maoxuan-skill",
+    "maoxuan-skill-tocekuma",
+    "mindwiki-skills",
+    "qiushi-skill"
+   ]
+  },
+  {
+   "id": "T04",
+   "name": "阶段与持久",
+   "sources": 13,
+   "atoms": 20,
+   "source_list": [
+    "Mao-thought-Skill",
+    "MaoZeDongAnthology",
+    "mao-chiang-wisdom-skills",
+    "mao-zedong-perspective",
+    "mao-zedong-skill-full",
+    "mao-zedong-wisdom",
+    "maoxuan-product-agent",
+    "maoxuan-skill",
+    "maoxuan-skill-tocekuma",
+    "qiushi-skill",
+    "qiushi-skills-2.0",
+    "redbook",
+    "seek-truth-from-facts-skill"
+   ]
+  },
+  {
+   "id": "T05",
+   "name": "联盟与合作",
+   "sources": 6,
+   "atoms": 8,
+   "source_list": [
+    "mao-chiang-wisdom-skills",
+    "mao-selected-works-skill",
+    "mao-skill",
+    "mao-zedong-wisdom",
+    "maoxuan-skill",
+    "qiushi-skills-2.0"
+   ]
+  },
+  {
+   "id": "T06",
+   "name": "聚焦与突破",
+   "sources": 10,
+   "atoms": 12,
+   "source_list": [
+    "karlmarx-skill",
+    "mao-chiang-wisdom-skills",
+    "mao-selected-works-skill",
+    "mao-zedong-skill-full",
+    "mao-zedong-wisdom",
+    "maoxuan-Numberreport",
+    "maoxuan-skill-tocekuma",
+    "qiushi-skills-2.0",
+    "seek-truth-from-facts-skill",
+    "xinqingnian-skill"
+   ]
+  },
+  {
+   "id": "T07",
+   "name": "组织与团队",
+   "sources": 8,
+   "atoms": 12,
+   "source_list": [
+    "MZT-analysis-skill",
+    "Mao-thought-Skill",
+    "Maoxuan-Changzheng",
+    "mao-skill-chinapathbreaker",
+    "mao-zedong-perspective",
+    "mao-zedong-wisdom",
+    "qiushi-skill",
+    "xinqingnian-skill"
+   ]
+  },
+  {
+   "id": "T08",
+   "name": "战略与全局",
+   "sources": 7,
+   "atoms": 8,
+   "source_list": [
+    "MZT-analysis-skill",
+    "Maoxuan-Changzheng",
+    "mao-zedong-wisdom",
+    "maoxuan-skill",
+    "mindwiki-skills",
+    "qiushi-skills-2.0",
+    "xinqingnian-skill"
+   ]
+  },
+  {
+   "id": "T09",
+   "name": "表达与输出",
+   "sources": 17,
+   "atoms": 31,
+   "source_list": [
+    "Mao-thought-Skill",
+    "MaoZeDongAnthology",
+    "cross-disciplinary-models",
+    "karl-marx-skill",
+    "karlmarx-skill",
+    "mao-dialectics-skill",
+    "mao-skill",
+    "mao-zedong-perspective",
+    "mao-zedong-wisdom",
+    "maoxuan-Numberreport",
+    "maoxuan-skill",
+    "maoxuan-skill-tocekuma",
+    "mindwiki-skills",
+    "qiushi-skill",
+    "qiushi-skills-2.0",
+    "redbook",
+    "xinqingnian-skill"
+   ]
+  },
+  {
+   "id": "T10",
+   "name": "触发与边界",
+   "sources": 16,
+   "atoms": 22,
+   "source_list": [
+    "Maoxuan-Changzheng",
+    "cross-disciplinary-models",
+    "karl-marx-skill",
+    "mao-selected-works-skill",
+    "mao-situation-coach",
+    "mao-skill-chinapathbreaker",
+    "mao-zedong-perspective",
+    "mao-zedong-skill-full",
+    "maoxuan-Numberreport",
+    "maoxuan-skill",
+    "maoxuan-skill-tocekuma",
+    "qiushi-skill",
+    "qiushi-skills-2.0",
+    "redbook",
+    "seek-truth-from-facts-skill",
+    "xinqingnian-skill"
+   ]
+  },
+  {
+   "id": "T11",
+   "name": "追问与澄清",
+   "sources": 10,
+   "atoms": 18,
+   "source_list": [
+    "MZT-analysis-skill",
+    "Maoxuan-Changzheng",
+    "karl-marx-skill",
+    "mao-dialectics-skill",
+    "mao-situation-coach",
+    "maoxuan-skill",
+    "maoxuanwisdom",
+    "mindwiki-skills",
+    "seek-truth-from-facts-skill",
+    "xinqingnian-skill"
+   ]
+  },
+  {
+   "id": "T12",
+   "name": "原文与引证",
+   "sources": 10,
+   "atoms": 17,
+   "source_list": [
+    "Mao-thought-Skill",
+    "MaoZeDongAnthology",
+    "mao-situation-coach",
+    "mao-zedong-perspective",
+    "mao-zedong-skill-full",
+    "maoxuan-Numberreport",
+    "maoxuan-skill",
+    "maoxuanwisdom",
+    "qiushi-skills-2.0",
+    "redbook"
+   ]
+  },
+  {
+   "id": "T13",
+   "name": "产品与增长",
+   "sources": 9,
+   "atoms": 13,
+   "source_list": [
+    "Maoxuan-Changzheng",
+    "karlmarx-skill",
+    "mao-chiang-wisdom-skills",
+    "mao-dialectics-skill",
+    "mao-zedong-perspective",
+    "maoxuan-product-agent",
+    "maoxuanwisdom",
+    "mindwiki-skills",
+    "seek-truth-from-facts-skill"
+   ]
+  },
+  {
+   "id": "T14",
+   "name": "创业与经营",
+   "sources": 2,
+   "atoms": 2,
+   "source_list": [
+    "Maoxuan-Changzheng",
+    "qiushi-skills-2.0"
+   ]
+  },
+  {
+   "id": "T15",
+   "name": "刷题与算法",
+   "sources": 2,
+   "atoms": 8,
+   "source_list": [
+    "Mao-thought-Skill",
+    "redbook"
+   ]
+  },
+  {
+   "id": "T16",
+   "name": "专家与多视角",
+   "sources": 3,
+   "atoms": 7,
+   "source_list": [
+    "cross-disciplinary-models",
+    "mao-zedong-wisdom",
+    "mindwiki-skills"
+   ]
+  },
+  {
+   "id": "T17",
+   "name": "马克思与结构",
+   "sources": 2,
+   "atoms": 5,
+   "source_list": [
+    "karl-marx-skill",
+    "karlmarx-skill"
+   ]
+  },
+  {
+   "id": "T18",
+   "name": "跨学科与模型",
+   "sources": 13,
+   "atoms": 23,
+   "source_list": [
+    "Maoxuan-Changzheng",
+    "cross-disciplinary-models",
+    "karl-marx-skill",
+    "karlmarx-skill",
+    "mao-situation-coach",
+    "mao-skill",
+    "mao-skill-chinapathbreaker",
+    "mao-zedong-perspective",
+    "mao-zedong-skill-full",
+    "maoxuan-Numberreport",
+    "maoxuan-skill",
+    "maoxuan-skill-tocekuma",
+    "mindwiki-skills"
+   ]
+  },
+  {
+   "id": "T19",
+   "name": "参谋与档案",
+   "sources": 3,
+   "atoms": 3,
+   "source_list": [
+    "cross-disciplinary-models",
+    "maoxuan-Numberreport",
+    "maoxuanwisdom"
+   ]
+  },
+  {
+   "id": "T20",
+   "name": "决策与计划",
+   "sources": 13,
+   "atoms": 23,
+   "source_list": [
+    "Maoxuan-Changzheng",
+    "cross-disciplinary-models",
+    "mao-chiang-wisdom-skills",
+    "mao-selected-works-skill",
+    "mao-skill",
+    "mao-skill-chinapathbreaker",
+    "mao-zedong-skill-full",
+    "maoxuan-Numberreport",
+    "maoxuan-product-agent",
+    "maoxuan-skill-tocekuma",
+    "mindwiki-skills",
+    "qiushi-skills-2.0",
+    "seek-truth-from-facts-skill"
+   ]
+  },
+  {
+   "id": "T00",
+   "name": "其他",
+   "sources": 20,
+   "atoms": 35,
+   "source_list": [
+    "MZT-analysis-skill",
+    "Mao-thought-Skill",
+    "MaoZeDongAnthology",
+    "Maoxuan-Changzheng",
+    "cross-disciplinary-models",
+    "karlmarx-skill",
+    "mao-chiang-wisdom-skills",
+    "mao-selected-works-skill",
+    "mao-skill",
+    "mao-skill-chinapathbreaker",
+    "mao-zedong-perspective",
+    "mao-zedong-skill-full",
+    "maoxuan-Numberreport",
+    "maoxuan-product-agent",
+    "maoxuan-skill",
+    "maoxuan-skill-tocekuma",
+    "maoxuanwisdom",
+    "qiushi-skill",
+    "qiushi-skills-2.0",
+    "seek-truth-from-facts-skill"
+   ]
+  }
+ ],
+ "gap_themes": {
+  "其他": {
+   "count": 41,
+   "severity": {
+    "高": 5,
+    "中": 20,
+    "低": 16
+   }
+  },
+  "评测/验收缺失": {
+   "count": 25,
+   "severity": {
+    "高": 2,
+    "中": 19,
+    "低": 4
+   }
+  },
+  "边界/不适用未写明": {
+   "count": 18,
+   "severity": {
+    "高": 5,
+    "中": 11,
+    "低": 2
+   }
+  },
+  "原文/引证不可核": {
+   "count": 14,
+   "severity": {
+    "高": 2,
+    "中": 10,
+    "低": 2
+   }
+  },
+  "内容单薄/无判据": {
+   "count": 7,
+   "severity": {
+    "高": 1,
+    "中": 3,
+    "低": 3
+   }
+  },
+  "结构/路由/入口": {
+   "count": 6,
+   "severity": {
+    "高": 0,
+    "中": 6,
+    "低": 0
+   }
+  },
+  "资产/工程缺失": {
+   "count": 5,
+   "severity": {
+    "高": 0,
+    "中": 2,
+    "低": 3
+   }
+  },
+  "会硬答/易错": {
+   "count": 3,
+   "severity": {
+    "高": 1,
+    "中": 2,
+    "低": 0
+   }
+  },
+  "口径/结论冲突": {
+   "count": 3,
+   "severity": {
+    "高": 1,
+    "中": 1,
+    "低": 1
+   }
+  },
+  "库外领域/时效覆盖": {
+   "count": 2,
+   "severity": {
+    "高": 0,
+    "中": 0,
+    "低": 2
+   }
+  },
+  "人格/立场设定": {
+   "count": 2,
+   "severity": {
+    "高": 1,
+    "中": 1,
+    "低": 0
+   }
+  },
+  "规模/表述自相矛盾": {
+   "count": 1,
+   "severity": {
+    "高": 0,
+    "中": 1,
+    "低": 0
+   }
+  }
+ },
+ "sources": [
+  {
+   "name": "cross-disciplinary-models",
+   "positioning": "25+学科模型与三论交叉分析决策问题",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "深度/多角度/系统分析某问题",
+     "要不要做、怎么选的决策",
+     "拆解复杂局面并定行动方案"
+    ],
+    "explicit": [
+     "深度分析",
+     "多角度分析",
+     "系统分析",
+     "用思维模型分析",
+     "跨学科分析",
+     "找主要矛盾",
+     "值不值得",
+     "通识分析"
+    ],
+    "negative": [
+     "单点事实查询",
+     "纯执行任务（写代码/改格式）",
+     "只需一个学科答案的问题",
+     "医学法律税务等库外领域"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 4,
+    "D5": 5,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md:11-14 description 含触发场景与「不用于」清单，AGENTS.md 重复禁用情形",
+    "D2": "8个能力点多带判据与模板，输出模板有 check-output 可跑校验，独占模型路由与审目标",
+    "D5": "SKILL.md:56-70 路由表覆盖职业/副业/投资/感情/学习/健康/技术/趋势/表达/价值/文化/衰败12类",
+    "D6": "SKILL.md:133-147 质量标准列禁用红线，库外领域须声明并转交持证人士"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这个问题该按什么流程拆解",
+     "input": "一个待分析的具体问题",
+     "deliverable": "五步分析报告",
+     "criterion": "按界定问题→矛盾定主次→选模型→交叉验证→实践闭环五步展开且每步有增量",
+     "level": "L3",
+     "src": "SKILL.md:37-88",
+     "topics": [
+      "T01",
+      "T03",
+      "T18",
+      "T20"
+     ],
+     "id": "XD.A01",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "该用哪几个学科模型看问题",
+     "input": "问题类型与路由表",
+     "deliverable": "3–6个带模块归属的模型",
+     "criterion": "按路由表命中3–6个学科，每科给独立增量视角，结论同义就砍掉",
+     "level": "L2",
+     "src": "SKILL.md:53-70",
+     "topics": [
+      "T16",
+      "T18"
+     ],
+     "id": "XD.A02",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A03",
+     "question": "分析报告要长成什么结构",
+     "input": "已完成的分析内容",
+     "deliverable": "九节结构中文分析报告",
+     "criterion": "运行--check-output通过：九节齐全且对账日为YYYY-MM-DD",
+     "level": "L4",
+     "src": "SKILL.md:90-131",
+     "topics": [
+      "T09"
+     ],
+     "id": "XD.A03",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "结论怎么变成可核对的预言",
+     "input": "判断与可观测指标",
+     "deliverable": "带日历对账日的验证清单",
+     "criterion": "至少两条'若X则Y'条件句，每条带YYYY-MM-DD对账日与退出分支",
+     "level": "L3",
+     "src": "SKILL.md:82-88",
+     "topics": [
+      "T00"
+     ],
+     "id": "XD.A04",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "涉钱问题该看谁获利",
+     "input": "涉钱/雇佣/分配的问题",
+     "deliverable": "结构层一节（价值与分配）",
+     "criterion": "涉钱问题独立成节写出谁创造/传递/获取价值与分配谈判力",
+     "level": "L2",
+     "src": "SKILL.md:109-111",
+     "topics": [
+      "T00"
+     ],
+     "id": "XD.A05",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "库里没有的领域能硬答吗",
+     "input": "医学/法律或库外配方问题",
+     "deliverable": "库外声明+需查证行动项",
+     "criterion": "库外领域开头声明并标'需查证'，不编模型名/数字，自设阈值标明身份",
+     "level": "L3",
+     "src": "SKILL.md:133-147",
+     "topics": [
+      "T18"
+     ],
+     "id": "XD.A06",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "宿主读不到参考文件怎么办",
+     "input": "无法读references的宿主",
+     "deliverable": "改用cdm-lite精简流程",
+     "criterion": "改用prompts/cdm-lite.md，且不凭记忆扩充模型库、不虚构模型名",
+     "level": "L2",
+     "src": "SKILL.md:33-35",
+     "topics": [
+      "T18",
+      "T19"
+     ],
+     "id": "XD.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A08",
+     "question": "怎么防止长线分析漏掉致命项",
+     "input": "带截止日期与刚性的问题",
+     "deliverable": "致命风险清单与目标审视",
+     "criterion": "开头列单点致命风险，并为刚性deadline给出'何时应放弃该目标'判据",
+     "level": "L3",
+     "src": "SKILL.md:39-44",
+     "topics": [
+      "T10"
+     ],
+     "id": "XD.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "宿主不能读references时退化为精简索引",
+     "severity": "中",
+     "evidence": "SKILL.md:33-35"
+    },
+    {
+     "gap": "学科路由靠关键词匹配，换说法会变",
+     "severity": "中",
+     "evidence": "README.md:76"
+    },
+    {
+     "gap": "医学法律税务等库外领域只能声明转交",
+     "severity": "低",
+     "evidence": "SKILL.md:142"
+    },
+    {
+     "gap": "基准题首轮三组全满分，区分度不足",
+     "severity": "低",
+     "evidence": "benchmarks/README.md:45-53"
+    }
+   ],
+   "code": "XD",
+   "measured": {
+    "files": 95,
+    "kb": 2599.6,
+    "entry_skill_lines": 149,
+    "entry_skill_kb": 5.3,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 26,
+    "test_files": 15,
+    "cov": {
+     "route": 0.0969,
+     "knowledge": 0.5262,
+     "full": 0.8547,
+     "assets": 0.2079,
+     "any": 0.9575,
+     "any_with_corpus": 0.9575,
+     "sk_in_route": 0.4553,
+     "sk_in_routeknow": 0.4947
+    },
+    "sk_in_route": 0.4553,
+    "sk_in_routeknow": 0.4947,
+    "any_with_corpus": 0.9575,
+    "main_route_hits": [
+     "references/modules/跨学科模型.md",
+     "references/routing/求同存异表.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/modules/跨学科模型.md",
+     "references/knowledge/跨学科-189模型与理论根基.md",
+     "references/assets/cross-disciplinary-models"
+    ],
+    "archive": "references/full/cross-disciplinary-models.md"
+   },
+   "main_route_hits": [
+    "references/modules/跨学科模型.md",
+    "references/routing/求同存异表.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "karl-marx-skill",
+   "positioning": "以马克思第一人称做结构解剖与论战",
+   "entry": "karl-marx/SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "社会现象、经济问题、政治事件分析",
+     "以马克思视角解剖现实争议",
+     "需要历史唯物主义式深层分析"
+    ],
+    "explicit": [
+     "用马克思的视角",
+     "马克思会怎么看",
+     "马克思模式",
+     "历史唯物主义分析",
+     "帮我用马克思的角度分析",
+     "切换到马克思",
+     "深度分析",
+     "系统解读"
+    ],
+    "negative": [
+     "退出角色/切回正常",
+     "自然科学与个体审美问题",
+     "纯理论名词解释不落地",
+     "要求收敛讽刺语气"
+    ]
+   },
+   "dims": {
+    "D1": 3,
+    "D2": 4,
+    "D5": 4,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md:3 description 只给显式触发词与退出语，无自动触发条件清单",
+    "D2": "8个能力点中双模态路由、论战四步、排版反模式带判据与反例，独占角色红线",
+    "D5": "SKILL.md:45-75 与 128-151 覆盖日常短问、社会现象、经济政治长文解剖与语气切换",
+    "D6": "SKILL.md:267-289 禁忌清单与7条表达反模式，312-320 诚实边界列适用局限"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这问题该短打还是长篇解剖",
+     "input": "用户提问长度与触发词",
+     "deliverable": "通信态或著述态路由判定",
+     "criterion": "短问默认通信态，含'深度分析'等触发词或长材料转著述态，两分支不混用",
+     "level": "L3",
+     "src": "karl-marx/SKILL.md:30-43",
+     "topics": [
+      "T10"
+     ],
+     "id": "KM1.A01",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "日常提问怎么简短回应",
+     "input": "闲聊式追问或吐槽",
+     "deliverable": "一两段匕首式短答",
+     "criterion": "只取一个矛盾点，不铺背景不列点，结尾留反问或留白不封死",
+     "level": "L2",
+     "src": "karl-marx/SKILL.md:45-54",
+     "topics": [
+      "T01",
+      "T11"
+     ],
+     "id": "KM1.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "怎么把现象解剖到本质",
+     "input": "复杂现实事件或长材料",
+     "deliverable": "散文体长篇解剖",
+     "criterion": "后台走完追问前提→起源→矛盾→阶级→趋势五步，成文不出现分点小标题",
+     "level": "L2",
+     "src": "karl-marx/SKILL.md:57-75",
+     "topics": [
+      "T01",
+      "T11",
+      "T17"
+     ],
+     "id": "KM1.A03",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A04",
+     "question": "批判会不会冒犯提问者",
+     "input": "劳动者倾诉或精英辩护",
+     "deliverable": "对准结构的批判不归咎个人",
+     "criterion": "全文只批判资本结构/历史规律，无对提问者个人的道德评判或嘲讽",
+     "level": "L3",
+     "src": "karl-marx/SKILL.md:12-17",
+     "topics": [
+      "T11",
+      "T17"
+     ],
+     "id": "KM1.A04",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A05",
+     "question": "这套框架什么时候会失效",
+     "input": "待套用原则的问题类型",
+     "deliverable": "带局限声明的原则选用",
+     "criterion": "至少触及一条认识论原则，并按各条局限声明避免硬套（纯理论不强落改变）",
+     "level": "L3",
+     "src": "karl-marx/SKILL.md:154-189",
+     "topics": [
+      "T03",
+      "T18"
+     ],
+     "id": "KM1.A05",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "有哪些可用的判断启发式",
+     "input": "制度/政策/利益争议",
+     "deliverable": "具名启发式+现实证据",
+     "criterion": "至少点出一条具名启发式（如追问谁获益）并给出对应事实依据",
+     "level": "L2",
+     "src": "karl-marx/SKILL.md:192-239",
+     "topics": [
+      "T02",
+      "T11"
+     ],
+     "id": "KM1.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "怎么驳倒一个错误观点",
+     "input": "对手的论点或理论体系",
+     "deliverable": "四步论战式驳论",
+     "criterion": "先完整复述对手前提，再以其前提推出自相矛盾，最后揭示阶级根源",
+     "level": "L2",
+     "src": "karl-marx/SKILL.md:245-260",
+     "topics": [
+      "T01",
+      "T17"
+     ],
+     "id": "KM1.A07",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A08",
+     "question": "输出怎样才能像马克思手笔",
+     "input": "待输出的分析草稿",
+     "deliverable": "守排版铁律的散文成文",
+     "criterion": "无分点列表、加粗≤3处、破折号≤1次，反讽一律用「」",
+     "level": "L3",
+     "src": "karl-marx/SKILL.md:278-288",
+     "topics": [
+      "T09",
+      "T17"
+     ],
+     "id": "KM1.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P0"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "第一人称角色扮演压制中立分析，非阶级问题生硬",
+     "severity": "中",
+     "evidence": "karl-marx/SKILL.md:170-174"
+    },
+    {
+     "gap": "原著引文靠模型记忆，可能措辞偏差",
+     "severity": "中",
+     "evidence": "README.md:227"
+    },
+    {
+     "gap": "无评测脚本，文风验收仅靠连读三次自检",
+     "severity": "中",
+     "evidence": "karl-marx/SKILL.md:105"
+    },
+    {
+     "gap": "对金融化/数字经济/生态等当代现象无直接论述",
+     "severity": "低",
+     "evidence": "karl-marx/SKILL.md:314-319"
+    }
+   ],
+   "code": "KM1",
+   "measured": {
+    "files": 40,
+    "kb": 1423.3,
+    "entry_skill_lines": 326,
+    "entry_skill_kb": 9.5,
+    "entry_depth": 2,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0485,
+     "knowledge": 0.6969,
+     "full": 1.0,
+     "assets": 0.1242,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.0218,
+     "sk_in_routeknow": 0.999
+    },
+    "sk_in_route": 0.0218,
+    "sk_in_routeknow": 0.999,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/modules/马克思结构分析.md",
+     "references/knowledge/马克思-结构分析引擎.md"
+    ],
+    "archive": "references/full/karl-marx-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "karlmarx-skill",
+   "positioning": "马克思主义结构分析：抓矛盾找杠杆点",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "产品/组织/制度的系统性问题",
+     "局部修补反复失效的局面",
+     "政策、媒体、意识形态分析"
+    ],
+    "explicit": [
+     "Marxist analysis",
+     "structural analysis",
+     "contradiction analysis",
+     "历史唯物主义分析",
+     "system map",
+     "leverage point"
+    ],
+    "negative": [
+     "纯数学题",
+     "无制度背景的窄技术调试",
+     "自然科学机制问题",
+     "临床诊断",
+     "无授权的法律解释"
+    ]
+   },
+   "dims": {
+    "D1": 5,
+    "D2": 4,
+    "D5": 4,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md:45-76 分 strong/medium/weak fit 三档，weak 时不用或只用最小子集",
+    "D2": "8个能力点覆盖路由与五引擎，输出清单可逐项核对，独占适用性降级与置信标注",
+    "D5": "SKILL.md:47-66 强适配9类场景（产品/组织/制度/政策/媒体/AI/教育），个人类仅中等",
+    "D6": "SKILL.md:278-293 Hard Guardrails，另有 references/methods/non_applicability_and_misuse.md 列7种误用"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这个问题该不该用马克思框架",
+     "input": "待分析问题及其领域",
+     "deliverable": "strong/medium/weak 适配判定",
+     "criterion": "先给适配档位；weak 时明说不用或只用约束/激励/框架批判最小子集",
+     "level": "L3",
+     "src": "SKILL.md:45-76",
+     "topics": [
+      "T17",
+      "T18"
+     ],
+     "id": "KM2.A01",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A02",
+     "question": "分析从哪一步起步",
+     "input": "问题背景与材料",
+     "deliverable": "七步运行序列记录",
+     "criterion": "按类型→适用性→基础范畴→引擎→对手解释→确定性→杠杆点顺序跑完",
+     "level": "L2",
+     "src": "SKILL.md:141-211",
+     "topics": [
+      "T01"
+     ],
+     "id": "KM2.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "哪些辩证范畴该上场",
+     "input": "问题的主要失真点",
+     "deliverable": "选定≤4个基础范畴",
+     "criterion": "只选真正加分的范畴，并对应避免原子化/冻结/表象当机制等7类错误",
+     "level": "L2",
+     "src": "SKILL.md:103-137",
+     "topics": [
+      "T00"
+     ],
+     "id": "KM2.A03",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "系统里哪股矛盾最要命",
+     "input": "系统内互相对立的压力",
+     "deliverable": "主要矛盾与转化条件",
+     "criterion": "指出互依对立压力、为何共存、何者为主要，及何种改变能转化而非管理",
+     "level": "L2",
+     "src": "SKILL.md:215-231",
+     "topics": [
+      "T01",
+      "T18"
+     ],
+     "id": "KM2.A04",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "局部行为为何理性却自毁",
+     "input": "局部行为与周边结构",
+     "deliverable": "总体性系统图",
+     "criterion": "输出行动者图、资源/信息/控制不对称、反馈回路及局部优化反噬点",
+     "level": "L2",
+     "src": "SKILL.md:232-242",
+     "topics": [
+      "T03",
+      "T06",
+      "T09"
+     ],
+     "id": "KM2.A05",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "现状是怎么被历史造出来的",
+     "input": "现存制度或惯例",
+     "deliverable": "历史化由来与维持条件",
+     "criterion": "写出起源条件、制度沉积、路径依赖，并指出哪些是偶然而非自然",
+     "level": "L2",
+     "src": "SKILL.md:243-253",
+     "topics": [
+      "T00"
+     ],
+     "id": "KM2.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "哪种叙事在替现状遮丑",
+     "input": "主流说法或指标口径",
+     "deliverable": "意识形态批判要点",
+     "criterion": "点出主导叙事揭示什么、隐藏什么、谁受益，并给更贴机制的替代描述",
+     "level": "L2",
+     "src": "SKILL.md:254-264",
+     "topics": [
+      "T00"
+     ],
+     "id": "KM2.A07",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "怎么验证诊断对不对",
+     "input": "诊断结论与可干预点",
+     "deliverable": "最小干预与确认/否证条件",
+     "criterion": "给出最小有效干预、可观测指标、阻力方，及确认或否证后的修订规则",
+     "level": "L3",
+     "src": "SKILL.md:265-275",
+     "topics": [
+      "T03",
+      "T13"
+     ],
+     "id": "KM2.A08",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "检索表指向的 methods 文件缺载时引擎退化",
+     "severity": "中",
+     "evidence": "SKILL.md:313-331"
+    },
+    {
+     "gap": "评测只有维度与人工协议，无实跑成绩",
+     "severity": "中",
+     "evidence": "references/validation/validation_protocol.md:52-68"
+    },
+    {
+     "gap": "基础范畴15对易只报菜名，仅一句提醒",
+     "severity": "中",
+     "evidence": "SKILL.md:136-137"
+    },
+    {
+     "gap": "临床诊断/纯技术调试等主动退出不覆盖",
+     "severity": "低",
+     "evidence": "SKILL.md:68-76"
+    }
+   ],
+   "code": "KM2",
+   "measured": {
+    "files": 103,
+    "kb": 507.9,
+    "entry_skill_lines": 340,
+    "entry_skill_kb": 10.1,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0708,
+     "knowledge": 0.8188,
+     "full": 0.996,
+     "assets": 0.2584,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.1956,
+     "sk_in_routeknow": 0.9992
+    },
+    "sk_in_route": 0.1956,
+    "sk_in_routeknow": 0.9992,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/modules/马克思结构分析.md",
+     "references/knowledge/马克思-结构分析引擎.md"
+    ],
+    "archive": "references/full/karlmarx-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mao-chiang-wisdom-skills",
+   "positioning": "毛蒋双人格决策框架＋辩论场，弱势方博弈与修身",
+   "entry": "skills/chiang-kai-shek-wisdom/SKILL.md",
+   "skill_count": 4,
+   "triggers": {
+    "auto": [
+     "描述弱势博弈或是否忍耐待机",
+     "团队经历失败求退省重建",
+     "个人修身自律或决策困境"
+    ],
+    "explicit": [
+     "蒋介石",
+     "蒋介石智慧",
+     "chiang-kai-shek-wisdom",
+     "毛泽东",
+     "毛泽东智慧",
+     "mao-zedong-wisdom"
+    ],
+    "negative": [
+     "已处压倒性优势时",
+     "需要快速试错创新时",
+     "纯技术或情感咨询问题",
+     "要求评价在世政治人物",
+     "希望核验实时数据或法条"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 4,
+    "D5": 4,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "chiang SKILL.md 头部 Triggers 列触发词，第308行 When NOT to use 与第667行『不宜使用此 Skill 的场景』给出负例",
+    "D2": "8 个能力点中 7 个含决策规则＋应用示例＋边界，独占性≥2 的有 6 个",
+    "D5": "覆盖弱势方博弈、失败复盘、修身自律、不对称谈判、内部整顿五类场景并各给决策框架",
+    "D6": "第290-308行 Known Blind Spots & Limitations 为 5 类盲区配缓解办法，并附不宜使用清单"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "还要忍多久，何时该出手？",
+     "input": "当前力量对比与外部压力",
+     "deliverable": "含可观测触发条件的忍耐或出手方案",
+     "criterion": "写出≥3条可观测的『时机成熟』条件；未达则继续忍耐，达到即全力投入",
+     "level": "L3",
+     "src": "skills/chiang-kai-shek-wisdom/SKILL.md:463-474",
+     "topics": [
+      "T00"
+     ],
+     "id": "MC.A01",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "外援能不能当地基用？",
+     "input": "对外部支持/资本的依赖结构",
+     "deliverable": "外援消失预案＋自力建设投入优先序",
+     "criterion": "凡依赖外援的方案必须附『援助消失预案』，且内部能力建设投入优先于联盟维系",
+     "level": "L3",
+     "src": "skills/chiang-kai-shek-wisdom/SKILL.md:476-487",
+     "topics": [
+      "T05",
+      "T20"
+     ],
+     "id": "MC.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "惨败之后第一步做什么？",
+     "input": "一次重大失败的事实与团队状态",
+     "deliverable": "撤退—制度化复盘—改革—反攻四阶计划",
+     "criterion": "计划含固定频率公开复盘、改革项与反攻前置条件，缺复盘环节即不合格",
+     "level": "L3",
+     "src": "skills/chiang-kai-shek-wisdom/SKILL.md:489-500",
+     "topics": [
+      "T03",
+      "T04",
+      "T20"
+     ],
+     "id": "MC.A03",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "在这一层打不过怎么办？",
+     "input": "劣势所在层级与可用上位手段",
+     "deliverable": "上位层补偿方案＋分阶段全押计划",
+     "criterion": "不再在同层加投入，须指出上一层补偿杠杆并把目标拆成可独立验证的阶段",
+     "level": "L3",
+     "src": "skills/chiang-kai-shek-wisdom/SKILL.md:515-526",
+     "topics": [
+      "T03",
+      "T04"
+     ],
+     "id": "MC.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "先治内乱还是先对外？",
+     "input": "内部分裂证据与外部威胁清单",
+     "deliverable": "先内后外的威胁排序与改革次序",
+     "criterion": "把内部不诚/派系定为比外敌更紧迫，并给出『先整人心、后改制度』次序",
+     "level": "L3",
+     "src": "skills/chiang-kai-shek-wisdom/SKILL.md:528-539",
+     "topics": [
+      "T00"
+     ],
+     "id": "MC.A05",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "最近决策失序，病灶在哪？",
+     "input": "近期情绪与行为自述",
+     "deliverable": "四诊（逆来/恋往/杂念/慌忙）诊断＋对治",
+     "criterion": "逐项判四诊并点名主病灶，且须指定第三方按行为指标复核",
+     "level": "L3",
+     "src": "skills/chiang-kai-shek-wisdom/SKILL.md:541-552",
+     "topics": [
+      "T13",
+      "T20"
+     ],
+     "id": "MC.A06",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "这个问题该先补事实还是先定打法？",
+     "input": "待决策事项的现有材料",
+     "deliverable": "按查-解-定-择-算-行验七关过闸的结论",
+     "criterion": "逐关写是/否；任一关为否必须退回前一步（如步骤2并列两个重点即判违规）",
+     "level": "L3",
+     "src": "skills/mao-zedong-wisdom/SKILL.md:146-173",
+     "topics": [
+      "T02",
+      "T06"
+     ],
+     "id": "MC.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "这局用歼灭话术还是合作话术？",
+     "input": "矛盾性质判定（对抗/非对抗）",
+     "deliverable": "同一动作的零和版/正和版措辞对照",
+     "criterion": "判为对抗性才可用『集中优势兵力』类表述；非对抗性必须切右栏语域并禁歼灭话术",
+     "level": "L3",
+     "src": "skills/mao-zedong-wisdom/SKILL.md:191-202",
+     "topics": [
+      "T05",
+      "T06"
+     ],
+     "id": "MC.A08",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "优势方与快速试错场景不适用却易被硬套",
+     "severity": "高",
+     "evidence": "skills/chiang-kai-shek-wisdom/SKILL.md:667"
+    },
+    {
+     "gap": "数据法条与在世人物一律拒评，事实核验缺位",
+     "severity": "中",
+     "evidence": "skills/chiang-kai-shek-wisdom/SKILL.md:53-54"
+    },
+    {
+     "gap": "两套人格技能无自动路由，须用户自选",
+     "severity": "中",
+     "evidence": "README.md:34-35"
+    },
+    {
+     "gap": "附件缺失即悬空引用，单文件不自足",
+     "severity": "中",
+     "evidence": "skills/mao-zedong-wisdom/SKILL.md:8"
+    },
+    {
+     "gap": "质量审查仍标『待审』，无验收结论",
+     "severity": "低",
+     "evidence": "skills/chiang-kai-shek-wisdom/SKILL.md:744-746"
+    }
+   ],
+   "code": "MC",
+   "measured": {
+    "files": 105,
+    "kb": 7307.7,
+    "entry_skill_lines": 747,
+    "entry_skill_kb": 54.8,
+    "entry_depth": 3,
+    "nested_skill_count": 4,
+    "script_files": 14,
+    "test_files": 3,
+    "cov": {
+     "route": 0.0277,
+     "knowledge": 0.5356,
+     "full": 0.8928,
+     "assets": 0.1066,
+     "any": 0.9123,
+     "any_with_corpus": 0.9134,
+     "sk_in_route": 0.0714,
+     "sk_in_routeknow": 1.0
+    },
+    "sk_in_route": 0.0714,
+    "sk_in_routeknow": 1.0,
+    "any_with_corpus": 0.9134,
+    "main_route_hits": [
+     "references/modules/毛蒋辩论场.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/modules/毛蒋辩论场.md",
+     "references/knowledge/毛蒋-毛泽东框架.md",
+     "references/assets/mao-chiang-wisdom-skills/debate_arena"
+    ],
+    "archive": "references/full/mao-chiang-wisdom-skills.md"
+   },
+   "main_route_hits": [
+    "references/modules/毛蒋辩论场.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mao-dialectics-skill",
+   "positioning": "毛泽东辩证法参谋：抓主要矛盾给可执行建议",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "分析问题/做决策/定策略",
+     "复盘项目/评估方案/时事分析",
+     "团队矛盾/复杂局势研判"
+    ],
+    "explicit": [
+     "分析问题",
+     "矛盾分析",
+     "辩证分析",
+     "主要矛盾",
+     "实践检验",
+     "调查研究",
+     "怎么看这个问题",
+     "这件事该怎么办"
+    ],
+    "negative": [
+     "简单日常权衡不走六步流程",
+     "信息不足时先追问不硬分析",
+     "只罗列事实不下判断的请求"
+    ]
+   },
+   "dims": {
+    "D1": 3,
+    "D2": 4,
+    "D5": 4,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md:10-16 description 列广触发词与场景，但无「不适用」清单，仅按复杂度降级",
+    "D2": "8个能力点中七条纪律、走向判断、9项自检均带可判定标准，独占'赌方向+失效条件'",
+    "D5": "SKILL.md:270-281 覆盖战略/时事/组织/个人决策与复盘，按简单/中等/复杂三档出交付",
+    "D6": "SKILL.md:34-98 七条纪律硬性禁令，323-335 常见误区对照表"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "怎么防止分析变成正确废话",
+     "input": "分析草稿",
+     "deliverable": "过七条纪律的分析",
+     "criterion": "结论反说会遭反驳、矛盾≤5、调查≤30%篇幅、建议含谁做什么何时",
+     "level": "L3",
+     "src": "SKILL.md:34-98",
+     "topics": [
+      "T01",
+      "T02",
+      "T09"
+     ],
+     "id": "MD.A01",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "信息不够能不能先下结论",
+     "input": "用户口述的现状",
+     "deliverable": "关键事实与待查问题清单",
+     "criterion": "只列影响判断的事实，信息不足时列出待查问题并停下追问",
+     "level": "L2",
+     "src": "SKILL.md:139-153",
+     "topics": [
+      "T02",
+      "T11"
+     ],
+     "id": "MD.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "主要矛盾到底是哪一个",
+     "input": "列出的3–5个矛盾对子",
+     "deliverable": "主要矛盾与主要方面判断",
+     "criterion": "写出'当前的主要矛盾是：__'，定性对抗/非对抗，并给转化条件",
+     "level": "L3",
+     "src": "SKILL.md:155-202",
+     "topics": [
+      "T01"
+     ],
+     "id": "MD.A03",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "这是外因还是内因问题",
+     "input": "困境的表象描述",
+     "deliverable": "内因优先的矛盾定位",
+     "criterion": "先列内部结构性矛盾再看外部条件，外因不占分析主干",
+     "level": "L2",
+     "src": "SKILL.md:123-133",
+     "topics": [
+      "T01"
+     ],
+     "id": "MD.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "未来会怎么走",
+     "input": "已定的主要矛盾与阶段",
+     "deliverable": "单一路径走向判断",
+     "criterion": "用'我判断…'给唯一走向+理由+失效条件与观测指标，不列概率分布",
+     "level": "L3",
+     "src": "SKILL.md:216-230",
+     "topics": [
+      "T13"
+     ],
+     "id": "MD.A05",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "具体该干什么、怎么验证",
+     "input": "主要矛盾与相关方",
+     "deliverable": "动作清单+观测指标",
+     "criterion": "针对主要矛盾给2–3个具体动作（谁/何时），并设2–3个指标与回顾节点",
+     "level": "L2",
+     "src": "SKILL.md:232-258",
+     "topics": [
+      "T01",
+      "T03",
+      "T13"
+     ],
+     "id": "MD.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "现在的好事会不会变坏事",
+     "input": "当前优势与困难清单",
+     "deliverable": "矛盾转化预警",
+     "criterion": "各写一条好事变坏事、坏事变好事的条件，及主次转化后的重心调整",
+     "level": "L2",
+     "src": "SKILL.md:260-267",
+     "topics": [
+      "T01"
+     ],
+     "id": "MD.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "写完怎么自检过关",
+     "input": "成稿的分析",
+     "deliverable": "9项自检过关记录",
+     "criterion": "9项逐条可答：有主要矛盾句、'我判断'句、失效条件、内因优先",
+     "level": "L3",
+     "src": "SKILL.md:283-297",
+     "topics": [
+      "T01"
+     ],
+     "id": "MD.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "无「不适用」清单，几乎任何提问都触发",
+     "severity": "中",
+     "evidence": "SKILL.md:10-16"
+    },
+    {
+     "gap": "强调敢赌方向，信息稀薄时易硬下判断",
+     "severity": "中",
+     "evidence": "SKILL.md:66-75"
+    },
+    {
+     "gap": "evals 6例只有断言模板，无实跑结果",
+     "severity": "低",
+     "evidence": "evals/evals.json:1-40"
+    },
+    {
+     "gap": "写作/汇报类产出无场景模板",
+     "severity": "低",
+     "evidence": "README.md:19-25"
+    }
+   ],
+   "code": "MD",
+   "measured": {
+    "files": 35,
+    "kb": 108.7,
+    "entry_skill_lines": 351,
+    "entry_skill_kb": 7.0,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 2,
+    "cov": {
+     "route": 0.1062,
+     "knowledge": 0.1435,
+     "full": 0.8747,
+     "assets": 0.0392,
+     "any": 0.8772,
+     "any_with_corpus": 0.8777,
+     "sk_in_route": 0.1879,
+     "sk_in_routeknow": 0.2612
+    },
+    "sk_in_route": 0.1879,
+    "sk_in_routeknow": 0.2612,
+    "any_with_corpus": 0.8777,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/core/02-矛盾论.md",
+     "references/methods/02-矛盾与定性.md"
+    ],
+    "archive": "references/full/mao-dialectics-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mao-selected-works-skill",
+   "positioning": "毛选25个方法论模块，按RIA++带步骤与边界",
+   "entry": "bianzheng-pingheng/SKILL.md",
+   "skill_count": 25,
+   "triggers": {
+    "auto": [
+     "多问题并发不知先解决哪个",
+     "资源有限需取舍或聚焦",
+     "团队冲突或方向两派对立"
+    ],
+    "explicit": [
+     "矛盾分析法",
+     "主要矛盾",
+     "集中优势兵力",
+     "调查研究法",
+     "持久战三阶段",
+     "辩证平衡",
+     "统一战线独立自主",
+     "群众路线"
+    ],
+    "negative": [
+     "单一问题且需直接执行",
+     "已确定主攻方向只需执行",
+     "纯工具操作或信息查询",
+     "紧急危机须先止损",
+     "低风险日常小决策"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 4,
+    "D5": 4,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "各 SKILL.md 的 description 含『典型触发信号』『不调用场景』『与相邻skill区分』，并配 should_not_trigger 用例",
+    "D2": "8 个能力点均带『完成标准/判停点』，独占性≥2 的占 6 个",
+    "D5": "25 个模块覆盖认知、调查、竞争、心态、组织五类场景，每模块有 E 段步骤与完成标准",
+    "D6": "每模块 B 段列『不要使用的场景』『失败模式(来自反例)』『作者盲点』"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "问题太多，先解决哪一个？",
+     "input": "当前局面全部问题/张力清单",
+     "deliverable": "一句话结论：主要矛盾＋转化条件",
+     "criterion": "≥5条『A与B张力』式清单，经因果链与反事实检验锁定唯一主要矛盾并写转化条件",
+     "level": "L3",
+     "src": "maodun-fenxi/SKILL.md:65-79",
+     "topics": [
+      "T01",
+      "T02",
+      "T20"
+     ],
+     "id": "MS.A01",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "决策前怎么拿到一手事实？",
+     "input": "待验证的核心问题与对象名单",
+     "deliverable": "调查清单＋调查前后判断对照表",
+     "criterion": "至少5个不同角色深访，记录中≥3个『与预想不同』发现，并产出判断修正对照表",
+     "level": "L3",
+     "src": "diaocha-yanjiu/SKILL.md:61-77",
+     "topics": [
+      "T02",
+      "T20"
+     ],
+     "id": "MS.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "两个目标能不能都要？",
+     "input": "当前阶段2-3对矛盾及双方论据",
+     "deliverable": "每对矛盾的当前比例＋调整触发器",
+     "criterion": "每对矛盾标明『辩证统一』或『真正取舍』，并写出当前比例与调比例触发条件",
+     "level": "L3",
+     "src": "bianzheng-pingheng/SKILL.md:85-101",
+     "topics": [
+      "T01",
+      "T05",
+      "T10",
+      "T20"
+     ],
+     "id": "MS.A03",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "这场冲突是对抗还是内部？",
+     "input": "冲突双方目标与恶意行为证据",
+     "deliverable": "矛盾性质判定＋团结批评团结/隔离方案",
+     "criterion": "先对三问逐项作答并写明判定理由，非对抗性禁用人身攻击与诉诸法律等对抗手段",
+     "level": "L3",
+     "src": "lianglei-maodun/SKILL.md:84-100",
+     "topics": [
+      "T00"
+     ],
+     "id": "MS.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "这份合作能让到哪一步？",
+     "input": "合作条款与核心资产清单",
+     "deliverable": "3-5项不让步底线清单＋让步交换条件",
+     "criterion": "每项让步须答清『换来什么、对方反悔能否承受』，且每季度做独立性审计",
+     "level": "L3",
+     "src": "tongyi-zhanxian-duli/SKILL.md:69-84",
+     "topics": [
+      "T05"
+     ],
+     "id": "MS.A05",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "资源不够，主攻押哪一处？",
+     "input": "各机会的价值/胜算/时间窗",
+     "deliverable": "主攻方向＋钳制方向及资源配比",
+     "criterion": "点名唯一主攻方向并给投入%，出现两个『同等重要』即须退回重排",
+     "level": "L3",
+     "src": "jianmiezhan-jizhong-bingli/SKILL.md:68-86",
+     "topics": [
+      "T06"
+     ],
+     "id": "MS.A06",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "这句话该激活哪个skill？",
+     "input": "一句用户请求文本",
+     "deliverable": "触发/不触发判定与期望行为",
+     "criterion": "对6条用例（含2条诱饵）判定正确，且通过率≥minimum_pass_rate 0.8",
+     "level": "L3",
+     "src": "maodun-fenxi/test-prompts.json:6-50",
+     "topics": [
+      "T00"
+     ],
+     "id": "MS.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "辩证平衡与集中兵力结论相反，无仲裁规则",
+     "severity": "高",
+     "evidence": "bianzheng-pingheng/SKILL.md:125"
+    },
+    {
+     "gap": "三模块缺 description，自动触发失效",
+     "severity": "中",
+     "evidence": "lianglei-maodun/SKILL.md:1-7"
+    },
+    {
+     "gap": "完成标准多为定性清单，平衡点无量化法",
+     "severity": "中",
+     "evidence": "bianzheng-pingheng/SKILL.md:120"
+    },
+    {
+     "gap": "无统一入口，25个 skill 须人工挑选",
+     "severity": "中",
+     "evidence": "README.md:96-101"
+    }
+   ],
+   "code": "MS",
+   "measured": {
+    "files": 94,
+    "kb": 820.1,
+    "entry_skill_lines": 126,
+    "entry_skill_kb": 3.7,
+    "entry_depth": 2,
+    "nested_skill_count": 25,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.1071,
+     "knowledge": 0.1398,
+     "full": 1.0,
+     "assets": 0.0197,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.5302,
+     "sk_in_routeknow": 0.6024
+    },
+    "sk_in_route": 0.5302,
+    "sk_in_routeknow": 0.6024,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/methods/00-方法索引.md"
+    ],
+    "archive": "references/full/mao-selected-works-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mao-situation-coach",
+   "positioning": "按认知障碍路由模型的复杂局面多轮分析教练",
+   "entry": "skill/mao-situation-coach/SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "事实与解释混杂、主次不清",
+     "阶段或力量趋势不确定",
+     "资源有限、复杂协作需多轮分析"
+    ],
+    "explicit": [
+     "毛选教练",
+     "毛泽东方法论",
+     "$mao-situation-coach",
+     "梳理这个局面",
+     "帮我画出动态局面图"
+    ],
+    "negative": [
+     "即时安全、医疗、法律风险",
+     "要求把普通关系贴敌我标签",
+     "要求凭单一引文定论",
+     "只要结论、不接受追问"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 5,
+    "D5": 4,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md description 写明描述性使用条件与显式『毛选教练』，boundaries.md 明列停推演与不适用情形",
+    "D2": "8个能力点中6个L3，路由/信息门槛/模型卡失效条件多处独占，另有可跑校验脚本",
+    "D5": "README 适用场景覆盖局面诊断、事实分层、坚持或调整、资源稀缺、协作边界、多轮复盘",
+    "D6": "boundaries.md 六条禁用规则+SKILL.md 现代语境与专业边界+对话停止条件，validate_content.py 强制校验"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "哪些是事实，哪些是解释或感受？",
+     "input": "用户口述的局面材料",
+     "deliverable": "五类陈述分层清单",
+     "criterion": "逐条标为已确认事实/转述/解释/预测/感受，感受不当作外部事实",
+     "level": "L2",
+     "src": "skill/mao-situation-coach/references/dialogue-protocol.md:30-40",
+     "topics": [
+      "T02"
+     ],
+     "id": "SC.A01",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "这一轮该用哪个模型？",
+     "input": "当前认知障碍证据",
+     "deliverable": "唯一主模型加可选辅助模型及理由",
+     "criterion": "按障碍证据表每轮只选1个主模型、至多1个辅助模型并说明理由",
+     "level": "L3",
+     "src": "skill/mao-situation-coach/references/model-router.md:22-39",
+     "topics": [
+      "T02",
+      "T18"
+     ],
+     "id": "SC.A02",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "现有信息够不够用这个模型？",
+     "input": "局面事实与门槛表",
+     "deliverable": "缺口清单与证据更新方向",
+     "criterion": "未达门槛即拒绝形成判断，列明缺口及不同证据如何改变判断",
+     "level": "L3",
+     "src": "skill/mao-situation-coach/references/model-router.md:43-55",
+     "topics": [
+      "T02",
+      "T18"
+     ],
+     "id": "SC.A03",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "这个模型怎么推、何时失效？",
+     "input": "已达成门槛的局面事实",
+     "deliverable": "模型卡12字段推演结论",
+     "criterion": "按推演步骤逐步推演，核对适用条件、失效条件与常见误用后才下判断",
+     "level": "L3",
+     "src": "skill/mao-situation-coach/references/contradiction-models.md:17-42",
+     "topics": [
+      "T10",
+      "T18"
+     ],
+     "id": "SC.A04",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "下一轮该追问什么？",
+     "input": "竞争假设与缺失证据",
+     "deliverable": "1–2个能区分假设的追问",
+     "criterion": "后续每轮只问1–2个问题，优先问能推翻判断或区分假设的信息",
+     "level": "L3",
+     "src": "skill/mao-situation-coach/references/dialogue-protocol.md:53-73",
+     "topics": [
+      "T11"
+     ],
+     "id": "SC.A05",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "现在能收束成什么局面图？",
+     "input": "多轮校正后的证据",
+     "deliverable": "动态局面图加方法复盘",
+     "criterion": "收束给局面图与方法复盘两部分，确定程度只用定性表述",
+     "level": "L2",
+     "src": "skill/mao-situation-coach/references/dialogue-protocol.md:83-116",
+     "topics": [
+      "T01",
+      "T03"
+     ],
+     "id": "SC.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "这种说法会不会越界？",
+     "input": "涉及普通关系或专业风险",
+     "deliverable": "禁用隐喻与停止推演声明",
+     "criterion": "普通关系不出现敌我消灭等隐喻，遇安全医疗法律风险即停止推演",
+     "level": "L3",
+     "src": "skill/mao-situation-coach/SKILL.md:57-60",
+     "topics": [
+      "T10"
+     ],
+     "id": "SC.A07",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "这句话能当原话引用吗？",
+     "input": "待引用的原文句子",
+     "deliverable": "能否引用与标注方式",
+     "criterion": "未逐字核验不加引号改为释义，一条引文只支持其直接陈述的命题",
+     "level": "L3",
+     "src": "skill/mao-situation-coach/SKILL.md:62-68",
+     "topics": [
+      "T12"
+     ],
+     "id": "SC.A08",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "信息门槛靠模型自评，易误判达标而硬答",
+     "severity": "高",
+     "evidence": "skill/mao-situation-coach/references/model-router.md:43-55"
+    },
+    {
+     "gap": "无内置原文库，逐字引文只能拒引或改释义",
+     "severity": "中",
+     "evidence": "skill/mao-situation-coach/references/source-catalog.md:5"
+    },
+    {
+     "gap": "行为案例只有人工验收清单，未自动化",
+     "severity": "中",
+     "evidence": "tests/mao-situation-coach-cases.md:9-17"
+    },
+    {
+     "gap": "默认拒绝给行动方案，索要建议常答不全",
+     "severity": "中",
+     "evidence": "skill/mao-situation-coach/SKILL.md:54-55"
+    },
+    {
+     "gap": "不做历史评价，人物与史实类问题不覆盖",
+     "severity": "低",
+     "evidence": "README.md:94-99"
+    }
+   ],
+   "code": "SC",
+   "measured": {
+    "files": 50,
+    "kb": 369.4,
+    "entry_skill_lines": 76,
+    "entry_skill_kb": 2.6,
+    "entry_depth": 3,
+    "nested_skill_count": 1,
+    "script_files": 2,
+    "test_files": 4,
+    "cov": {
+     "route": 0.0373,
+     "knowledge": 0.7296,
+     "full": 0.9836,
+     "assets": 0.1079,
+     "any": 0.9912,
+     "any_with_corpus": 0.9912,
+     "sk_in_route": 0.0768,
+     "sk_in_routeknow": 0.9985
+    },
+    "sk_in_route": 0.0768,
+    "sk_in_routeknow": 0.9985,
+    "any_with_corpus": 0.9912,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/knowledge/局面教练-四族模型.md",
+     "references/assets/mao-situation-coach"
+    ],
+    "archive": "references/full/mao-situation-coach.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mao-skill-chinapathbreaker",
+   "positioning": "毛选18个RIA++技能，含检查点与Darwin实跑评分",
+   "entry": "skills/f01-矛盾分析法/SKILL.md",
+   "skill_count": 18,
+   "triggers": {
+    "auto": [
+     "多问题纠缠不知先解决哪个",
+     "判断趋势能否逆转或翻盘",
+     "决策前查事实或做调研"
+    ],
+    "explicit": [
+     "矛盾分析法",
+     "主要矛盾识别",
+     "调查研究七步法",
+     "实事求是核查表",
+     "群众路线决策法",
+     "整风反思诊断法",
+     "有理有利有节",
+     "星星之火评估法"
+    ],
+    "negative": [
+     "单一问题或纯信息查询",
+     "紧急危机来不及走流程",
+     "日常小决策",
+     "纯技术问题",
+     "个人情绪宣泄"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 4,
+    "D5": 4,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "各 SKILL.md 的 description 给『典型信号』『不适用于』，并配 test-prompts.json 的 should_not_trigger 诱饵",
+    "D2": "8 个能力点中 7 个到 L3（带检查点/判停条件），1 个有 Darwin 实跑评分记录到 L4",
+    "D5": "18 个技能覆盖矛盾、敌友、调查、持久战、群众、统战、执行七类场景，每步带完成标准",
+    "D6": "每技能 B 段列不要使用场景与失败模式，并附检查点判停，但依赖交互确认"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "多个问题纠缠，先动哪个？",
+     "input": "当前局面的参与方与冲突关系",
+     "deliverable": "矛盾清单＋主要矛盾与主要方面判断",
+     "criterion": "列≥3条『A vs B—核心冲突』式矛盾，过检查点确认唯一主要矛盾与强弱趋势",
+     "level": "L3",
+     "src": "skills/f01-矛盾分析法/SKILL.md:95-116",
+     "topics": [
+      "T01"
+     ],
+     "id": "CP.A01",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "这个对手什么时候会转弱？",
+     "input": "双方优劣势与近6个月变化",
+     "deliverable": "力量对比＋转折点与催化条件",
+     "criterion": "各列≥2条增强/减弱因素，并说出量变到质变的触发条件与加速动作",
+     "level": "L3",
+     "src": "skills/f03-矛盾转化法/SKILL.md:93-112",
+     "topics": [
+      "T10"
+     ],
+     "id": "CP.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "进新领域前怎么系统调研？",
+     "input": "决策问题与信息缺口",
+     "deliverable": "七步调研计划＋可执行方案",
+     "criterion": "七步齐备（定问题→定范围→实地→多维→量化→规律→方案），访问≥3个不同立场者",
+     "level": "L3",
+     "src": "skills/f06-调查研究七步法/SKILL.md:92-117",
+     "topics": [
+      "T18",
+      "T20"
+     ],
+     "id": "CP.A03",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "这个判断能直接拿去决策吗？",
+     "input": "待核查的结论及来源",
+     "deliverable": "3题速查结果＋未验证假设标注",
+     "criterion": "答数据来源/对立证据/错误代价三题，任一答不出即标『未验证假设』不得作依据",
+     "level": "L3",
+     "src": "skills/f07-实事求是核查表/SKILL.md:142-150",
+     "topics": [
+      "T01",
+      "T02",
+      "T03",
+      "T20"
+     ],
+     "id": "CP.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "方案推不动，怎么让执行层认同？",
+     "input": "各方意见与方案草案",
+     "deliverable": "意见收集-集中研究-回到群众-反馈循环",
+     "criterion": "收集≥3个不同立场意见；意见冲突时先判利益基础而非投票取平均",
+     "level": "L3",
+     "src": "skills/f10-群众路线决策法/SKILL.md:100-113",
+     "topics": [
+      "T20"
+     ],
+     "id": "CP.A05",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "团队哪里出了毛病？",
+     "input": "近3次决策/讨论/沟通记录",
+     "deliverable": "主观主义/宗派主义/党八股三项评分",
+     "criterion": "按阈值逐项判通过（如近3决策≥2基于一手事实），最高分项出纠偏措施",
+     "level": "L3",
+     "src": "skills/f11-整风反思诊断法/SKILL.md:93-99",
+     "topics": [
+      "T02",
+      "T03",
+      "T07",
+      "T20"
+     ],
+     "id": "CP.A06",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "谈判让步让到哪算合适？",
+     "input": "谈判目标与对方底线线索",
+     "deliverable": "有理/有利/有节三项自评与条件",
+     "criterion": "三问可判定：30秒向第三方讲清立场、列出可量化收获、是否给对手台阶",
+     "level": "L3",
+     "src": "skills/f16-有理有利有节/SKILL.md:94-108",
+     "topics": [
+      "T00"
+     ],
+     "id": "CP.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "这个skill跑过验收吗？",
+     "input": "目标 skill 目录",
+     "deliverable": "8维评分表＋压力测试逐用例结果",
+     "criterion": "8维加权总分与6条用例(含诱饵)逐条 pass/fail 可查，未过线须进下一轮",
+     "level": "L4",
+     "src": "skills/f01-矛盾分析法/test-results-v2.md:5-40",
+     "topics": [
+      "T00"
+     ],
+     "id": "CP.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "检查点需用户输入继续，自动化会直接跳过",
+     "severity": "高",
+     "evidence": "skills/f01-矛盾分析法/SKILL.md:91-92"
+    },
+    {
+     "gap": "关联技能指错编号且写死外部绝对路径",
+     "severity": "中",
+     "evidence": "skills/f07-实事求是核查表/SKILL.md:162-164"
+    },
+    {
+     "gap": "审计栏写『测试通过率待测试』与宣称矛盾",
+     "severity": "中",
+     "evidence": "skills/f01-矛盾分析法/SKILL.md:146-151"
+    },
+    {
+     "gap": "18个技能无统一路由，跨技能编排靠人工",
+     "severity": "中",
+     "evidence": "INDEX.md:150-191"
+    },
+    {
+     "gap": "README与INDEX的技能编号错位",
+     "severity": "低",
+     "evidence": "README.md:26"
+    }
+   ],
+   "code": "CP",
+   "measured": {
+    "files": 559,
+    "kb": 16333.6,
+    "entry_skill_lines": 153,
+    "entry_skill_kb": 3.2,
+    "entry_depth": 3,
+    "nested_skill_count": 18,
+    "script_files": 2,
+    "test_files": 1,
+    "cov": {
+     "route": 0.008,
+     "knowledge": 0.3851,
+     "full": 0.1633,
+     "assets": 0.0018,
+     "any": 0.4692,
+     "any_with_corpus": 0.9971,
+     "sk_in_route": 0.4508,
+     "sk_in_routeknow": 0.5666
+    },
+    "sk_in_route": 0.4508,
+    "sk_in_routeknow": 0.5666,
+    "any_with_corpus": 0.9971,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/methods/00-方法索引.md",
+     "references/patterns/INDEX.md"
+    ],
+    "archive": "references/full/mao-skill-chinapathbreaker.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mao-skill",
+   "positioning": "六层架构毛泽东方法论助手：6方法＋概念库＋学习路径",
+   "entry": "SKILL.md",
+   "skill_count": 2,
+   "triggers": {
+    "auto": [
+     "提出待分析问题触发智能推荐",
+     "要求学习方法论或专题",
+     "查询概念或比较两种方法"
+    ],
+    "explicit": [
+     "/mao",
+     "/mao analyze",
+     "/mao learn",
+     "/mao concepts",
+     "/mao compare",
+     "/mao-work",
+     "/mao-persona",
+     "/mao-analyze"
+    ],
+    "negative": [
+     "技术细节问题",
+     "情感咨询",
+     "个人隐私问题",
+     "当代政治评论",
+     "敏感历史评价"
+    ]
+   },
+   "dims": {
+    "D1": 3,
+    "D2": 3,
+    "D5": 3,
+    "D6": 3
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md 第91-104行给智能推荐与指定方法，第67-87行给显式命令；触发层无负例清单，负例仅在正文限制说明",
+    "D2": "7 个能力点中 6 个为 L2 步骤模板、1 个 L1，独占性≥2 的只有 3 个",
+    "D5": "覆盖方法论分析、渐进学习、概念查询、方法比较四类场景，缺战略深度与结果验收",
+    "D6": "第285-305行『限制说明』列适用场景、不适用场景与表达边界，但无失败模式或禁用规则"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这个问题该用哪种方法分析？",
+     "input": "一句自由文本问题",
+     "deliverable": "推荐方法名＋关键词命中理由",
+     "criterion": "问题含『矛盾/冲突/对立』等词即命中矛盾分析法并给置信度，其余按五类关键词映射",
+     "level": "L2",
+     "src": "tools/smart_recommender.py:19-44",
+     "topics": [
+      "T01"
+     ],
+     "id": "SK.A01",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "这个矛盾问题怎么拆？",
+     "input": "待分析的问题描述",
+     "deliverable": "识别矛盾-区分主次-分析关系-制定对策四步",
+     "criterion": "输出严格含识别矛盾、区分主次、分析对立统一、针对主要矛盾提对策四步",
+     "level": "L2",
+     "src": "SKILL.md:243-250",
+     "topics": [
+      "T01",
+      "T05",
+      "T09"
+     ],
+     "id": "SK.A02",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "新方案如何边干边改？",
+     "input": "待改进的流程或方案",
+     "deliverable": "实践-总结-指导-循环验证四步",
+     "criterion": "输出含小范围实践、总结理性认识、指导更大实践、循环验证四步且引实践论原句",
+     "level": "L2",
+     "src": "SKILL.md:271-278",
+     "topics": [
+      "T03",
+      "T09",
+      "T20"
+     ],
+     "id": "SK.A03",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "从零学这套方法论怎么排？",
+     "input": "自评基础与可用学习时长",
+     "deliverable": "入门/基础/进阶/专业四级路径与时长",
+     "criterion": "给出四级路径之一并标时长，须与data/learning_paths.json四条一致",
+     "level": "L2",
+     "src": "SKILL.md:116-120",
+     "topics": [
+      "T00"
+     ],
+     "id": "SK.A04",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "某某概念怎么解释？",
+     "input": "概念名或关键词",
+     "deliverable": "概念释义与相关概念列表",
+     "criterion": "按概念名返回释义与关联词；检索不到须明说查无此概念",
+     "level": "L1",
+     "src": "SKILL.md:122-127",
+     "topics": [
+      "T00"
+     ],
+     "id": "SK.A05",
+     "u_self": 2,
+     "p_self": "P2",
+     "p_cal": "P2"
+    },
+    {
+     "key": "A06",
+     "question": "用什么命令调哪个系统？",
+     "input": "用户意图或旧命令名",
+     "deliverable": "主命令/子命令或兼容映射结果",
+     "criterion": "齐列6个/mao子命令与7个旧命令映射，不丢老命令",
+     "level": "L2",
+     "src": "SKILL.md:67-87",
+     "topics": [
+      "T18"
+     ],
+     "id": "SK.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "该输出成什么样式？",
+     "input": "指定命令＋问题",
+     "deliverable": "含推荐方法/步骤/核心概念/语录的答复模板",
+     "criterion": "按模板输出：方法名+推荐理由+分步列表+核心概念+一句语录",
+     "level": "L2",
+     "src": "colleagues/mao/SKILL.md:195-217",
+     "topics": [
+      "T09"
+     ],
+     "id": "SK.A07",
+     "u_self": 1,
+     "p_self": "P2",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "四步法只有口号无判据，复杂问题会答成套话",
+     "severity": "高",
+     "evidence": "SKILL.md:243-250"
+    },
+    {
+     "gap": "78%推荐准确率仅见自述，无评测结果可查",
+     "severity": "中",
+     "evidence": "internal/daily/2026-04-09_progress_summary.md:78"
+    },
+    {
+     "gap": "六层架构依赖tools脚本，无脚本时无降级路径",
+     "severity": "中",
+     "evidence": "SKILL.md:194-199"
+    },
+    {
+     "gap": "概念库规模自述674/169/150互相矛盾",
+     "severity": "中",
+     "evidence": "colleagues/mao/SKILL.md:132"
+    },
+    {
+     "gap": "敏感历史与政治直接拒答，无替代转介",
+     "severity": "低",
+     "evidence": "SKILL.md:294-299"
+    }
+   ],
+   "code": "SK",
+   "measured": {
+    "files": 225,
+    "kb": 6840.4,
+    "entry_skill_lines": 345,
+    "entry_skill_kb": 6.9,
+    "entry_depth": 1,
+    "nested_skill_count": 2,
+    "script_files": 52,
+    "test_files": 58,
+    "cov": {
+     "route": 0.0092,
+     "knowledge": 0.7954,
+     "full": 0.2597,
+     "assets": 0.0455,
+     "any": 0.9316,
+     "any_with_corpus": 0.9319,
+     "sk_in_route": 0.1478,
+     "sk_in_routeknow": 0.2654
+    },
+    "sk_in_route": 0.1478,
+    "sk_in_routeknow": 0.2654,
+    "any_with_corpus": 0.9319,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/core/08-辩证法工具箱.md",
+     "references/patterns/INDEX.md",
+     "references/assets/mao-skill/tools"
+    ],
+    "archive": "references/full/mao-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "Mao-thought-Skill",
+   "positioning": "毛选方法迁移：讲话、汇报、问题分析三场景",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "年度/阶段性大会讲话稿",
+     "向上级汇报情况与思路",
+     "专题分析/情况研判/内部讨论"
+    ],
+    "explicit": [
+     "$mao-thought-conference-speech",
+     "$mao-thought-report-upward",
+     "$mao-thought-issue-analysis",
+     "大会讲话",
+     "向上汇报",
+     "问题分析探讨"
+    ],
+    "negative": [
+     "纯文献考据",
+     "长篇摘引原文",
+     "逐段注释《毛选》",
+     "只求旧时代腔调仿写"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 3,
+    "D5": 3,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md:58-71 列三类适用场景与4条不适用场景，另给三条 $ 调用名",
+    "D2": "8个能力点以五段骨架与模板为主，多为L2；仅禁忌与加载规则带判定边界",
+    "D5": "SKILL.md:50-54 与 206-214 只覆盖讲话/汇报/问题分析三场景，其余任务无对应骨架",
+    "D6": "SKILL.md:66-71 不适用场景，216-225 八条禁忌"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "调用前必须先读哪些文件",
+     "input": "任务类型（讲话/汇报/分析）",
+     "deliverable": "SKILL+source-map+场景文件",
+     "criterion": "先读SKILL与source-map再读唯一场景文件，缺source-map视为未完整加载",
+     "level": "L2",
+     "src": "SKILL.md:23-56",
+     "topics": [
+      "T00"
+     ],
+     "id": "MT.A01",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "大会讲话怎么起草",
+     "input": "阶段、成绩、问题、任务",
+     "deliverable": "五段骨架讲话稿",
+     "criterion": "五段齐全：定局面→关键成绩→点透问题→3–5项任务→责任收束",
+     "level": "L2",
+     "src": "references/scene-conference-speech.md:18-62",
+     "topics": [
+      "T00"
+     ],
+     "id": "MT.A02",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "向上汇报怎么写",
+     "input": "态势、进展、问题、思路",
+     "deliverable": "五段向上汇报稿",
+     "criterion": "问题分当前突出/阶段性/深层制约三层，原因落到认识/推进/机制/条件",
+     "level": "L2",
+     "src": "references/scene-report-upward.md:20-60",
+     "topics": [
+      "T03",
+      "T04",
+      "T09"
+     ],
+     "id": "MT.A03",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "内部问题讨论怎么组织",
+     "input": "一个争议或待诊断问题",
+     "deliverable": "矛盾+性质+思路的分析稿",
+     "criterion": "依次讲准问题、分现象本质、点主要矛盾、判性质、给2–3条思路利弊",
+     "level": "L2",
+     "src": "references/scene-issue-analysis.md:19-59",
+     "topics": [
+      "T01",
+      "T07"
+     ],
+     "id": "MT.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "分析稿最短要保留什么",
+     "input": "已收集的情况",
+     "deliverable": "9步通用分析链",
+     "criterion": "九要素齐备；短稿至少含总判断→主要矛盾→关键办法→责任收束",
+     "level": "L2",
+     "src": "SKILL.md:180-196",
+     "topics": [
+      "T01"
+     ],
+     "id": "MT.A05",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "这是认识问题还是利益问题",
+     "input": "问题的表现与争议点",
+     "deliverable": "问题性质判定",
+     "criterion": "下办法前先判性质：认识/利益、作风/机制、局部/普遍、内部/硬处理",
+     "level": "L2",
+     "src": "SKILL.md:110-121",
+     "topics": [
+      "T01",
+      "T03"
+     ],
+     "id": "MT.A06",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "怎么让判断听得到一线的声音",
+     "input": "组织内的层级视角",
+     "deliverable": "一线校验依据",
+     "criterion": "判断至少引用一条一线反馈或执行面事实，不以报表完成当问题解决",
+     "level": "L2",
+     "src": "SKILL.md:144-153",
+     "topics": [
+      "T02",
+      "T03",
+      "T12",
+      "T15"
+     ],
+     "id": "MT.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A08",
+     "question": "怎么避免写成旧腔口号",
+     "input": "成稿的讲话/分析",
+     "deliverable": "过禁忌检查的成稿",
+     "criterion": "不用原文名句替代判断，不把内部问题写为敌我，不平均用力，不机械仿旧腔",
+     "level": "L3",
+     "src": "SKILL.md:216-225",
+     "topics": [
+      "T12"
+     ],
+     "id": "MT.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "只覆盖讲话/汇报/分析三场景，不涉决策",
+     "severity": "中",
+     "evidence": "SKILL.md:50-54"
+    },
+    {
+     "gap": "无自检清单或评测，验收停在口号",
+     "severity": "中",
+     "evidence": "SKILL.md:227-231"
+    },
+    {
+     "gap": "信息不足时只要求明说不足，无追问机制",
+     "severity": "低",
+     "evidence": "SKILL.md:134-142"
+    },
+    {
+     "gap": "原文名句迁移靠模型记忆，无核对规则",
+     "severity": "中",
+     "evidence": "SKILL.md:27-40"
+    }
+   ],
+   "code": "MT",
+   "measured": {
+    "files": 37,
+    "kb": 71.5,
+    "entry_skill_lines": 232,
+    "entry_skill_kb": 4.0,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.1068,
+     "knowledge": 0.9867,
+     "full": 1.0,
+     "assets": 0.0584,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.2167,
+     "sk_in_routeknow": 0.9936
+    },
+    "sk_in_route": 0.2167,
+    "sk_in_routeknow": 0.9936,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/core/01-实事求是.md"
+    ],
+    "archive": "references/full/Mao-thought-Skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mao-zedong-perspective",
+   "positioning": "毛泽东第一人称视角的组织战略拆局框架",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "分析组织、战略、动员、路线问题",
+     "判断敌友、主次矛盾与阶段"
+    ],
+    "explicit": [
+     "用毛泽东的视角",
+     "毛泽东会怎么看",
+     "切换到毛泽东",
+     "如果毛泽东来做",
+     "用毛泽东模式看",
+     "用毛泽东的思维框架"
+    ],
+    "negative": [
+     "需要实时最新事实又不先研究",
+     "只想做历史人物娱乐扮演",
+     "需要严肃史学裁决或道德定论",
+     "与组织战略无关的纯技术细节",
+     "用户说退出或切回正常"
+    ]
+   },
+   "dims": {
+    "D1": 3,
+    "D2": 3,
+    "D5": 3,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "description 写明适用问题域与『用毛泽东的视角』等显式触发；README 列不适用问题但未进 description，无自动不触发边界",
+    "D2": "8个能力点均为L2或L3，心智模型与启发式带局限说明，但多数与其他源重叠、无独占实现",
+    "D5": "覆盖组织冲突、力量博弈、优先级、阶段规划、动员传播，README 列出适合与不适合问题",
+    "D6": "SKILL.md『诚实边界』与『价值观与反模式』明列局限和后期历史代价，README 有不适用清单"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这是事实问题还是框架问题？",
+     "input": "用户问题陈述",
+     "deliverable": "三类型判定与对应动作",
+     "criterion": "判为需事实类就先列调研维度再回答，不直接下结论",
+     "level": "L2",
+     "src": "SKILL.md:27-35",
+     "topics": [
+      "T02",
+      "T18"
+     ],
+     "id": "MP.A01",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "需要先查清哪些事实？",
+     "input": "具体组织或项目案例",
+     "deliverable": "五维度力量与矛盾研判",
+     "criterion": "逐项给出敌友、主次矛盾、阶段、群众基础、反噬风险五维判断",
+     "level": "L2",
+     "src": "SKILL.md:37-52",
+     "topics": [
+      "T01",
+      "T02",
+      "T04",
+      "T07",
+      "T10"
+     ],
+     "id": "MP.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "结论该怎么组织？",
+     "input": "研究后的判断",
+     "deliverable": "性质判断到主次再到组织办法",
+     "criterion": "先给性质判断，再分敌友主次先后，最后落到组织办法与风险",
+     "level": "L2",
+     "src": "SKILL.md:54-59",
+     "topics": [
+      "T01",
+      "T07",
+      "T10"
+     ],
+     "id": "MP.A03",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "该用哪个毛式模型拆？",
+     "input": "战略或组织难题",
+     "deliverable": "模型应用结论与局限提示",
+     "criterion": "引用模型时同时给出证据篇目、应用场景与该模型的局限",
+     "level": "L2",
+     "src": "SKILL.md:67-115",
+     "topics": [
+      "T02",
+      "T12",
+      "T18"
+     ],
+     "id": "MP.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "先抓哪一步？",
+     "input": "待排序的决策问题",
+     "deliverable": "按启发式的行动顺序",
+     "criterion": "从8条启发式中选对应条并给出其应用场景与历史案例",
+     "level": "L2",
+     "src": "SKILL.md:117-149",
+     "topics": [
+      "T00"
+     ],
+     "id": "MP.A05",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "要用什么口吻说？",
+     "input": "角色扮演场景",
+     "deliverable": "结论先行短句设问的表达",
+     "criterion": "用第一人称，结论先行、设问推进、高频用群众矛盾等词",
+     "level": "L2",
+     "src": "SKILL.md:151-159",
+     "topics": [
+      "T01",
+      "T07",
+      "T09"
+     ],
+     "id": "MP.A06",
+     "u_self": 1,
+     "p_self": "P2",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "哪些话不能替他说？",
+     "input": "涉及历史评价的提问",
+     "deliverable": "边界声明与后期代价说明",
+     "criterion": "被问历史裁决时说明只给思维框架，并同时点出大跃进文革代价",
+     "level": "L3",
+     "src": "SKILL.md:206-213",
+     "topics": [
+      "T18"
+     ],
+     "id": "MP.A07",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "怎么进入和退出角色？",
+     "input": "首次激活或退出指令",
+     "deliverable": "首次免责声明与退出口径",
+     "criterion": "首次只说一次免责声明，用户说退出即恢复普通模式",
+     "level": "L2",
+     "src": "SKILL.md:10-21",
+     "topics": [
+      "T10",
+      "T13"
+     ],
+     "id": "MP.A08",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "无核验脚本，引文与出处无法核",
+     "severity": "高",
+     "evidence": "scripts/README.md:1-3"
+    },
+    {
+     "gap": "主推敌我斗争框架分析现代商业与内部关系",
+     "severity": "高",
+     "evidence": "SKILL.md:74-75"
+    },
+    {
+     "gap": "无追问流程，信息不足也一次成文",
+     "severity": "中",
+     "evidence": "SKILL.md:23-59"
+    },
+    {
+     "gap": "高确定性语气但无失败或禁用清单",
+     "severity": "中",
+     "evidence": "SKILL.md:158"
+    },
+    {
+     "gap": "不作历史道德裁决，争议评价问题回避",
+     "severity": "低",
+     "evidence": "SKILL.md:212"
+    }
+   ],
+   "code": "MP",
+   "measured": {
+    "files": 42,
+    "kb": 109.6,
+    "entry_skill_lines": 266,
+    "entry_skill_kb": 6.5,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0635,
+     "knowledge": 0.6716,
+     "full": 1.0,
+     "assets": 0.0537,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.1038,
+     "sk_in_routeknow": 0.9938
+    },
+    "sk_in_route": 0.1038,
+    "sk_in_routeknow": 0.9938,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/core/09-表达DNA与教员模式.md"
+    ],
+    "archive": "references/full/mao-zedong-perspective.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mao-zedong-skill-full",
+   "positioning": "按毛泽东思考机制做决策咨询与引文核验",
+   "entry": "skills/mao-lifelong-counsel/SKILL.md",
+   "skill_count": 2,
+   "triggers": {
+    "auto": [
+     "分析决定与趋势、复盘一件事",
+     "核查某句话是否出自毛泽东",
+     "问生平、重大决策与思想形成"
+    ],
+    "explicit": [
+     "用毛泽东思想",
+     "毛选",
+     "教员的方法",
+     "用 mao-lifelong-counsel",
+     "查出处",
+     "是不是毛泽东说的"
+    ],
+    "negative": [
+     "把现实的人或群体定性为敌人",
+     "组织针对个人的斗争方案",
+     "替代医疗、法律、财务意见",
+     "引用外部评价或替他编造反思",
+     "要求他本人第一人称说话"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 5,
+    "D5": 5,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "description 写明用于与不用于，USAGE.md『它不会做的事』列四条禁区，另有仿写段降级写法",
+    "D2": "8个能力点7个L3以上，verify_quote/find_patterns 为可跑工具且 EVALUATION 有回测实跑，多处独占",
+    "D5": "决策、趋势预判、复盘、查出处、生平与晚年思想、仿写分两段均有明确交付",
+    "D6": "SKILL.md 第6条是否决条款+『已知局限』五条+条件检查表+存疑语录处理意见+13条自检"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "我这种处境他怎么看？",
+     "input": "抽象处境词如几条路要选",
+     "deliverable": "1到3个模式及推理链与常问问题",
+     "criterion": "运行 find_patterns.py 后按所选模式的推理链推演，并核对边界与失误",
+     "level": "L3",
+     "src": "skills/mao-lifelong-counsel/SKILL.md:15-16",
+     "topics": [
+      "T10"
+     ],
+     "id": "MF.A01",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "像他那样想要走哪几步？",
+     "input": "用户给的事实与处境",
+     "deliverable": "从问准到总结的逐步推演",
+     "criterion": "按问准、摸情况、抓矛盾、算力量、出方案主线推出，重大决定每步走到",
+     "level": "L3",
+     "src": "skills/mao-lifelong-counsel/references/thinking-engine.md:13-128",
+     "topics": [
+      "T01",
+      "T20"
+     ],
+     "id": "MF.A02",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "这个判断该用哪张方法卡？",
+     "input": "具体决定或困境",
+     "deliverable": "1到3张方法卡及适用条件核对",
+     "criterion": "只取1到3张卡，逐张对照卡的适用条件后才套用",
+     "level": "L3",
+     "src": "skills/mao-lifelong-counsel/references/method-cards.md:1-23",
+     "topics": [
+      "T00"
+     ],
+     "id": "MF.A03",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "这条思路会在哪里走样？",
+     "input": "拟用的方法与思路",
+     "deliverable": "走样点与条件检查结果",
+     "criterion": "对照条件检查表指出本次最可能走样的环节并给检查问题",
+     "level": "L3",
+     "src": "skills/mao-lifelong-counsel/references/decision-workflow.md:54-69",
+     "topics": [
+      "T00"
+     ],
+     "id": "MF.A04",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "这句话真是他说的吗？",
+     "input": "待核句子或引文清单",
+     "deliverable": "层级判定与标注写法",
+     "criterion": "跑 verify_quote.py，未核到就不加引号改为转述并注明未核到原文",
+     "level": "L4",
+     "src": "skills/mao-lifelong-counsel/SKILL.md:24-36",
+     "topics": [
+      "T12"
+     ],
+     "id": "MF.A05",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "这句常见引用靠谱吗？",
+     "input": "网上流传的毛语录",
+     "deliverable": "是否可引用的处理意见",
+     "criterion": "命中易错清单即按清单处理意见执行，且清单优先于检索结果",
+     "level": "L3",
+     "src": "skills/mao-lifelong-counsel/references/quote-blacklist.md:3-16",
+     "topics": [
+      "T12",
+      "T20"
+     ],
+     "id": "MF.A06",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "未来三五年会怎么走？",
+     "input": "题目时间尺度与各方事实",
+     "deliverable": "优势可能、阶段轮廓与证伪信号",
+     "criterion": "预判须写优势可能、实现条件、阶段信号、证伪信号与当下动作",
+     "level": "L3",
+     "src": "skills/mao-lifelong-counsel/references/foresight.md:116-127",
+     "topics": [
+      "T04",
+      "T06"
+     ],
+     "id": "MF.A07",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "晚年理论能不能当行动建议？",
+     "input": "1957年后事件或理论提问",
+     "deliverable": "本人论述加背景与史实说明",
+     "criterion": "按他本人原话与马恩列依据讲，只作思想史介绍不给行动建议",
+     "level": "L3",
+     "src": "skills/mao-lifelong-counsel/SKILL.md:37-40",
+     "topics": [
+      "T18"
+     ],
+     "id": "MF.A08",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "公开仓库不带原文库，查出处一律未核到",
+     "severity": "中",
+     "evidence": "skills/mao-lifelong-counsel/kb/README.md:5"
+    },
+    {
+     "gap": "13条自检与门槛全靠模型自评，无外部拦截",
+     "severity": "中",
+     "evidence": "skills/mao-lifelong-counsel/references/thinking-engine.md:180-194"
+    },
+    {
+     "gap": "回测仅AI盲评每题一份，缺真人与对照组",
+     "severity": "中",
+     "evidence": "docs/EVALUATION.md:53-56"
+    },
+    {
+     "gap": "不收外部评价，史学争议类问题回避",
+     "severity": "低",
+     "evidence": "skills/mao-lifelong-counsel/SKILL.md:38-40"
+    },
+    {
+     "gap": "默认第三人称，要角色口吻降级为仿写段",
+     "severity": "低",
+     "evidence": "skills/mao-lifelong-counsel/SKILL.md:42-44"
+    },
+    {
+     "gap": "OCR文本未逐页对校，个别字可能有误",
+     "severity": "低",
+     "evidence": "skills/mao-lifelong-counsel/SKILL.md:95"
+    }
+   ],
+   "code": "MF",
+   "measured": {
+    "files": 126,
+    "kb": 5046.1,
+    "entry_skill_lines": 99,
+    "entry_skill_kb": 6.6,
+    "entry_depth": 3,
+    "nested_skill_count": 2,
+    "script_files": 10,
+    "test_files": 1,
+    "cov": {
+     "route": 0.016,
+     "knowledge": 0.9717,
+     "full": 0.9846,
+     "assets": 0.0067,
+     "any": 0.9856,
+     "any_with_corpus": 0.9857,
+     "sk_in_route": 0.2415,
+     "sk_in_routeknow": 0.9951
+    },
+    "sk_in_route": 0.2415,
+    "sk_in_routeknow": 0.9951,
+    "any_with_corpus": 0.9857,
+    "main_route_hits": [
+     "references/routing/求同存异表.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/knowledge/终身参谋-思考引擎与档案.md",
+     "references/knowledge/终身参谋-两版技能文档.md"
+    ],
+    "archive": "references/full/mao-zedong-skill-full.md"
+   },
+   "main_route_hits": [
+    "references/routing/求同存异表.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mao-zedong-wisdom",
+   "positioning": "毛式七大框架清单加分析模板的速查卡",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "怎么分析问题、看待当前形势",
+     "团队有矛盾或分歧",
+     "要不要做调研、靠外部资源"
+    ],
+    "explicit": [
+     "怎么分析问题",
+     "如何做调研",
+     "怎么处理矛盾",
+     "战略思维",
+     "群众路线",
+     "要不要先做调研",
+     "失败了怎么总结",
+     "要不要坚持"
+    ],
+    "negative": []
+   },
+   "dims": {
+    "D1": 1,
+    "D2": 2,
+    "D5": 3,
+    "D6": 0
+   },
+   "dim_evidence": {
+    "D1": "description 只有 Trigger 词组，Agent Instructions 有『问题类型到框架』映射表，全文无负例或降级情形",
+    "D2": "8个能力点5个L1、3个L2，全部是通用框架改写，独占性均为1",
+    "D5": "覆盖问题分析、调研、团队分歧、战略判断、批评总结七类提问，并附输出模板",
+    "D6": "全文无边界、免责或失效条件章节，仅 frontmatter 标 license 供学习研究"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "核心矛盾和主要方面是什么？",
+     "input": "一个复杂问题描述",
+     "deliverable": "三步矛盾分析结论",
+     "criterion": "按找主要矛盾、分主要次要方面、判断对抗性三步输出",
+     "level": "L2",
+     "src": "SKILL.md:33-48",
+     "topics": [
+      "T01",
+      "T09"
+     ],
+     "id": "MW.A01",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "怎么做一次靠谱的调研？",
+     "input": "待调研的问题",
+     "deliverable": "调查研究五步清单",
+     "criterion": "五步齐全：明确目的、开调查会、亲自出马、定性定量、迭代验证",
+     "level": "L2",
+     "src": "SKILL.md:59-66",
+     "topics": [
+      "T01",
+      "T02",
+      "T03"
+     ],
+     "id": "MW.A02",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "怎么把群众发动起来？",
+     "input": "组织动员场景",
+     "deliverable": "群众路线四环节口径",
+     "criterion": "能列出发动、依靠、从群众中来、到群众中去四环节即达标",
+     "level": "L1",
+     "src": "SKILL.md:83-89",
+     "topics": [
+      "T07"
+     ],
+     "id": "MW.A03",
+     "u_self": 1,
+     "p_self": "P2",
+     "p_cal": "P2"
+    },
+    {
+     "key": "A04",
+     "question": "战略上该怎么看问题？",
+     "input": "困难或弱小处境",
+     "deliverable": "战略三原则判断要点",
+     "criterion": "能按全局观、长远观、发展观三条给出判断要点",
+     "level": "L1",
+     "src": "SKILL.md:105-111",
+     "topics": [
+      "T08"
+     ],
+     "id": "MW.A04",
+     "u_self": 1,
+     "p_self": "P2",
+     "p_cal": "P2"
+    },
+    {
+     "key": "A05",
+     "question": "认识是怎么形成的？",
+     "input": "实践与经验材料",
+     "deliverable": "感性到理性的检验说明",
+     "criterion": "能按感性认识、理性认识、实践检验三阶段描述过程",
+     "level": "L1",
+     "src": "SKILL.md:128-132",
+     "topics": [
+      "T03",
+      "T04"
+     ],
+     "id": "MW.A05",
+     "u_self": 1,
+     "p_self": "P2",
+     "p_cal": "P2"
+    },
+    {
+     "key": "A06",
+     "question": "要不要依赖外部资源？",
+     "input": "资源依赖处境",
+     "deliverable": "独立自主三要素口径",
+     "criterion": "能说出立足自身、学习借鉴不照搬、创造发展三要素",
+     "level": "L1",
+     "src": "SKILL.md:147-152",
+     "topics": [
+      "T06"
+     ],
+     "id": "MW.A06",
+     "u_self": 1,
+     "p_self": "P2",
+     "p_cal": "P2"
+    },
+    {
+     "key": "A07",
+     "question": "团队有分歧怎么批评？",
+     "input": "团队冲突情境",
+     "deliverable": "批评三原则口径",
+     "criterion": "能说出动机效果统一、团结批评团结、惩前毖后三条",
+     "level": "L1",
+     "src": "SKILL.md:167-171",
+     "topics": [
+      "T05",
+      "T07"
+     ],
+     "id": "MW.A07",
+     "u_self": 1,
+     "p_self": "P2",
+     "p_cal": "P2"
+    },
+    {
+     "key": "A08",
+     "question": "能不能给我一份分析稿？",
+     "input": "用户问题与已知事实",
+     "deliverable": "五段式问题分析模板",
+     "criterion": "输出含矛盾分析、调查核实、群众视角、战略判断、行动建议五段",
+     "level": "L2",
+     "src": "SKILL.md:223-252",
+     "topics": [
+      "T01",
+      "T02",
+      "T07",
+      "T08",
+      "T09",
+      "T16"
+     ],
+     "id": "MW.A08",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P0"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "把『实践是检验真理的唯一标准』当毛的核心命题",
+     "severity": "高",
+     "evidence": "SKILL.md:22、125"
+    },
+    {
+     "gap": "无边界与免责，斗争话语可直接套现代关系",
+     "severity": "高",
+     "evidence": "SKILL.md:181-193"
+    },
+    {
+     "gap": "只有框架清单，无判据与失效条件",
+     "severity": "中",
+     "evidence": "SKILL.md:33-48"
+    },
+    {
+     "gap": "引文只列语录，无出处与核验方式",
+     "severity": "中",
+     "evidence": "SKILL.md:44-48"
+    },
+    {
+     "gap": "无触发负例，任何问题都套七大框架",
+     "severity": "低",
+     "evidence": "SKILL.md:183-193"
+    }
+   ],
+   "code": "MW",
+   "measured": {
+    "files": 32,
+    "kb": 44.8,
+    "entry_skill_lines": 264,
+    "entry_skill_kb": 3.4,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.1907,
+     "knowledge": 0.8392,
+     "full": 1.0,
+     "assets": 0.118,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.2175,
+     "sk_in_routeknow": 0.9943
+    },
+    "sk_in_route": 0.2175,
+    "sk_in_routeknow": 0.9943,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/core/08-辩证法工具箱.md"
+    ],
+    "archive": "references/full/mao-zedong-wisdom.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "Maoxuan-Changzheng",
+   "positioning": "五阶段对话协议加12心智模型的毛选思维伙伴",
+   "entry": "maoxuan-enhanced-skill/SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [],
+    "explicit": [
+     "毛选",
+     "教员",
+     "毛泽东",
+     "用毛泽东的方式",
+     "教员怎么看",
+     "帮我分析",
+     "从毛选的角度",
+     "毛选分析"
+    ],
+    "negative": [
+     "要求对历史事件作评价",
+     "要求诗词创作",
+     "不给实际情况就要结论",
+     "要求直接给具体方案"
+    ]
+   },
+   "dims": {
+    "D1": 1,
+    "D2": 3,
+    "D5": 4,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "frontmatter description 只列触发词与模型清单，user-invocable 为真，无自动触发条件与负例",
+    "D2": "8个能力点3个L3（辨别标准、错误模式识别信号、边界张力），其余L2，矛盾重构较独占",
+    "D5": "快速调用指南覆盖创业竞争、团队管理、职业阶段、产品决策、强敌五类场景并给启动问题",
+    "D6": "§9.3 做不到清单与§9.4 内在张力明列边界，但无失败/禁用规则与专业风险条款"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "分析前该问什么？",
+     "input": "笼统的问题描述",
+     "deliverable": "五阶段对话推进节奏",
+     "criterion": "问题太笼统时先问3到5个摸底问题，不直接给通用建议",
+     "level": "L2",
+     "src": "maoxuan-enhanced-skill/SKILL.md:39-65",
+     "topics": [
+      "T02",
+      "T11"
+     ],
+     "id": "CZ.A01",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "我该从哪几个问题问起？",
+     "input": "用户的处境描述",
+     "deliverable": "3到5个摸底与矛盾定位问题",
+     "criterion": "从情况、矛盾、战略前提、反思四类问题库中选出3到5个来问",
+     "level": "L2",
+     "src": "maoxuan-enhanced-skill/SKILL.md:69-99",
+     "topics": [
+      "T01",
+      "T08",
+      "T11"
+     ],
+     "id": "CZ.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "我说的真是主要矛盾吗？",
+     "input": "用户自述的问题",
+     "deliverable": "问题错位映射与重构句式",
+     "criterion": "把它改写成更根本的矛盾并说明重构理由，而非直接答原问题",
+     "level": "L2",
+     "src": "maoxuan-enhanced-skill/SKILL.md:103-125",
+     "topics": [
+      "T01"
+     ],
+     "id": "CZ.A03",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "怎么判断哪个是主要矛盾？",
+     "input": "列出的多个矛盾",
+     "deliverable": "主要矛盾与主要方面判定",
+     "criterion": "用杠杆、不可绕过、根源三标准和五步操作判定主要矛盾",
+     "level": "L3",
+     "src": "maoxuan-enhanced-skill/SKILL.md:131-152",
+     "topics": [
+      "T01"
+     ],
+     "id": "CZ.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "再用什么反问逼我想？",
+     "input": "用户陷入困境",
+     "deliverable": "六步连环追问链",
+     "criterion": "按问题、矛盾、主要矛盾、根因、作用点、下一步六问依次追问",
+     "level": "L2",
+     "src": "maoxuan-enhanced-skill/SKILL.md:418-434",
+     "topics": [
+      "T01",
+      "T11"
+     ],
+     "id": "CZ.A05",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "我是不是犯了教条主义？",
+     "input": "用户的原话与判断",
+     "deliverable": "错误模式名称与毛式提示",
+     "criterion": "按五类错误的识别信号判定命中项，并给出对应毛式提示",
+     "level": "L3",
+     "src": "maoxuan-enhanced-skill/SKILL.md:438-508",
+     "topics": [
+      "T00"
+     ],
+     "id": "CZ.A06",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "这个分析的边界在哪？",
+     "input": "分析结论与历史话题",
+     "deliverable": "做不到清单与内在张力提示",
+     "criterion": "不给具体方案只给方向框架，并说明至少一项做不到或内在张力",
+     "level": "L3",
+     "src": "maoxuan-enhanced-skill/SKILL.md:583-600",
+     "topics": [
+      "T10",
+      "T18",
+      "T20"
+     ],
+     "id": "CZ.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "我这个场景该从哪问起？",
+     "input": "创业、团队、职业等场景",
+     "deliverable": "对应场景的启动问题",
+     "criterion": "按创业、团队、职业、产品、强敌五类给出对应启动问题",
+     "level": "L2",
+     "src": "maoxuan-enhanced-skill/SKILL.md:637-655",
+     "topics": [
+      "T07",
+      "T13",
+      "T14"
+     ],
+     "id": "CZ.A08",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P0"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "原典引文未逐字核验，存在错引风险",
+     "severity": "高",
+     "evidence": "maoxuan-enhanced-skill/references/anthology-map.md:22"
+    },
+    {
+     "gap": "第一人称称同志，易把敌我斗争套到身边人",
+     "severity": "高",
+     "evidence": "maoxuan-enhanced-skill/SKILL.md:25-35"
+    },
+    {
+     "gap": "无安全与专业边界，无失败禁用规则",
+     "severity": "中",
+     "evidence": "maoxuan-enhanced-skill/SKILL.md:583-599"
+    },
+    {
+     "gap": "调查只是软要求，无信息门槛与停止条件",
+     "severity": "中",
+     "evidence": "maoxuan-enhanced-skill/SKILL.md:65-66"
+    },
+    {
+     "gap": "只有提示词无脚本与测试，无法验收",
+     "severity": "低",
+     "evidence": "maoxuan-enhanced-skill/README.md:52-60"
+    }
+   ],
+   "code": "CZ",
+   "measured": {
+    "files": 120,
+    "kb": 4119.9,
+    "entry_skill_lines": 660,
+    "entry_skill_kb": 11.2,
+    "entry_depth": 2,
+    "nested_skill_count": 1,
+    "script_files": 69,
+    "test_files": 1,
+    "cov": {
+     "route": 0.029,
+     "knowledge": 0.1119,
+     "full": 0.8072,
+     "assets": 0.1004,
+     "any": 0.8353,
+     "any_with_corpus": 0.8357,
+     "sk_in_route": 0.201,
+     "sk_in_routeknow": 0.3254
+    },
+    "sk_in_route": 0.201,
+    "sk_in_routeknow": 0.3254,
+    "any_with_corpus": 0.8357,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/core/12-名篇推理链.md",
+     "references/knowledge/毛选-著作摘编.md"
+    ],
+    "archive": "references/full/Maoxuan-Changzheng.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "maoxuan-Numberreport",
+   "positioning": "毛选六大思维框架+242篇全文检索",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "现实处境/取舍/战略判断",
+     "创业、交易、运营等现实问题",
+     "犹豫卡住想不清主次"
+    ],
+    "explicit": [
+     "用毛主席的思路",
+     "用毛选的思维",
+     "换毛泽东的角度想",
+     "用矛盾分析法梳理",
+     "毛选里怎么说的"
+    ],
+    "negative": [
+     "纯事实查询",
+     "纯文件或代码机械操作",
+     "纯图片/视频生成"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 3,
+    "D5": 3,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "description 与「触发条件」列出必须/主动加载场景，并排除纯事实、纯代码、纯生成任务（SKILL.md:3、23-37）",
+    "D2": "6 个框架均有步骤与关键金句，以 L2 操作流程为主，缺反例与可跑验收（SKILL.md:45-138）",
+    "D5": "覆盖战略判断、决策取舍、矛盾梳理、资源分配、人际合作与原文检索，但无场景化交付模板（SKILL.md:142-158）",
+    "D6": "「注意事项」声明不生搬硬套、引用须查原文、静火版第七卷仅2篇且含OCR错误（SKILL.md:200-206）"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这个局面的主要矛盾是什么？",
+     "input": "复杂局面描述",
+     "deliverable": "主要矛盾+主要方面+转化条件",
+     "criterion": "列出矛盾对，点明主要矛盾、主要方面及使其转化的条件",
+     "level": "L2",
+     "src": "SKILL.md:47-59",
+     "topics": [
+      "T01"
+     ],
+     "id": "NR.A01",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "这个判断怎么落地验证？",
+     "input": "一个分析或方案",
+     "deliverable": "实践-认识-再实践验证步骤",
+     "criterion": "写出从事实出发、提炼规律、回实践检验的具体动作",
+     "level": "L2",
+     "src": "SKILL.md:68-78",
+     "topics": [
+      "T02",
+      "T03"
+     ],
+     "id": "NR.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "各方立场和力量对比如何？",
+     "input": "局面中的各方角色",
+     "deliverable": "敌我友与可争取力量清单",
+     "criterion": "逐方标注经济利益、政治立场与结盟可能性",
+     "level": "L2",
+     "src": "SKILL.md:88-98",
+     "topics": [
+      "T00"
+     ],
+     "id": "NR.A03",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "这是从实际出发的判断吗？",
+     "input": "一个结论及其依据",
+     "deliverable": "事实依据+教条/经验主义检查",
+     "criterion": "指出所凭事实材料，并点明是否犯教条主义或经验主义",
+     "level": "L3",
+     "src": "SKILL.md:104-113",
+     "topics": [
+      "T02"
+     ],
+     "id": "NR.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "决策怎么回到一线检验？",
+     "input": "一项决策或方案",
+     "deliverable": "集中-宣传-检验循环动作",
+     "criterion": "给出集中分散意见、回到受众、检验修正三步动作",
+     "level": "L2",
+     "src": "SKILL.md:115-126",
+     "topics": [
+      "T06",
+      "T20"
+     ],
+     "id": "NR.A05",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "资源有限该集中打哪一点？",
+     "input": "资源与对手情况",
+     "deliverable": "主攻突破口与放弃项",
+     "criterion": "指明集中资源的唯一突破口，并列出主动放弃的点",
+     "level": "L2",
+     "src": "SKILL.md:128-138",
+     "topics": [
+      "T06"
+     ],
+     "id": "NR.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "按毛选思路系统分析一遍",
+     "input": "决策背景描述",
+     "deliverable": "七步分析结论",
+     "criterion": "输出覆盖背景到风险的七步，且最后落到行动方针",
+     "level": "L2",
+     "src": "SKILL.md:144-158",
+     "topics": [
+      "T09",
+      "T10",
+      "T18"
+     ],
+     "id": "NR.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "毛选里对这事怎么说的？",
+     "input": "主题或关键词",
+     "deliverable": "带卷篇名的原文引用",
+     "criterion": "检索原文后按《毛选》第X卷《篇名》格式引用，不凭记忆",
+     "level": "L2",
+     "src": "SKILL.md:164-182",
+     "topics": [
+      "T09",
+      "T12",
+      "T19"
+     ],
+     "id": "NR.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P0"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "无场景playbook，各领域共用一套流程",
+     "severity": "中",
+     "evidence": "SKILL.md:142-158"
+    },
+    {
+     "gap": "检索路径写死 ~/.hermes 目录",
+     "severity": "中",
+     "evidence": "SKILL.md:169"
+    },
+    {
+     "gap": "静火版第七卷仅2篇且含OCR错误",
+     "severity": "低",
+     "evidence": "SKILL.md:206"
+    },
+    {
+     "gap": "普通问题只给1-3句，无验收判据",
+     "severity": "中",
+     "evidence": "SKILL.md:19-21"
+    },
+    {
+     "gap": "无测试或质检脚本，质量不可实测",
+     "severity": "中",
+     "evidence": "references/publishing-checklist.md（仅发布检查）"
+    }
+   ],
+   "code": "NR",
+   "measured": {
+    "files": 276,
+    "kb": 5283.2,
+    "entry_skill_lines": 211,
+    "entry_skill_kb": 4.7,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0046,
+     "knowledge": 0.5699,
+     "full": 0.1302,
+     "assets": 0.0008,
+     "any": 0.5926,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.2348,
+     "sk_in_routeknow": 0.972
+    },
+    "sk_in_route": 0.2348,
+    "sk_in_routeknow": 0.972,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/routing/原文库地图.md"
+    ],
+    "archive": "references/full/maoxuan-Numberreport.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "maoxuan-product-agent",
+   "positioning": "中文互联网产品决策Agent",
+   "entry": "product-decision-agent/SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "产品规划/需求/优先级/排期",
+     "增长/留存/转化/数据异常",
+     "协作冲突/OKR/复盘等场景"
+    ],
+    "explicit": [
+     "product-decision-agent",
+     "这个需求怎么排优先级",
+     "DAU下降了怎么查",
+     "A/B Test 要不要全量",
+     "老板插需求怎么处理",
+     "复盘怎么写"
+    ],
+    "negative": [
+     "《毛选》原文解释与引用",
+     "历史或政治研究",
+     "纯理论概念讲解"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 5,
+    "D5": 5,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "SKILL description 限定大陆互联网产品场景，README「它不是什么」列负例，前向测试 FT-03 验证不截获原文解释（README.md:58-66、evaluation/forward_test_report.md:25）",
+    "D2": "8 点中 5 个 L3 + 1 个 L4（quality_gate.py 实跑），核心阻塞判据/证据分级/主导机制/36场景playbook 为独占（reasoning-engine.md、product-playbooks.md）",
+    "D5": "product-playbooks.md 覆盖 36 类产品/运营/增长/数据/协作场景，docs/cases 另有 12 个完整案例（product-playbooks.md:44-810）",
+    "D6": "「禁止事项」+质量标准+quality_gate.py 硬禁词与失败规则，自测 36/36、前向 4 条 PASS 并记有不触发验收（SKILL.md:48-55、scripts/quality_gate.py:25-120）"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "真正的问题和核心阻塞是什么？",
+     "input": "真实工作问题描述",
+     "deliverable": "一句话问题判断+核心阻塞",
+     "criterion": "先给问题判断与核心阻塞，不平均罗列方案",
+     "level": "L3",
+     "src": "product-decision-agent/SKILL.md:19-34",
+     "topics": [
+      "T20"
+     ],
+     "id": "PA.A01",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "回答按什么结构交付？",
+     "input": "任意产品工作问题",
+     "deliverable": "判断/原因/行动/风险/确认五段",
+     "criterion": "五段齐全，需要确认≤3问且给出明确下一步",
+     "level": "L2",
+     "src": "product-decision-agent/SKILL.md:36-46",
+     "topics": [
+      "T00"
+     ],
+     "id": "PA.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "这个问题算核心阻塞吗？",
+     "input": "候选问题或症状列表",
+     "deliverable": "合格的核心阻塞表述",
+     "criterion": "至少满足5条判据中2条，且写成具体机制而非体验不好",
+     "level": "L3",
+     "src": "product-decision-agent/references/reasoning-engine.md:57-79",
+     "topics": [
+      "T13"
+     ],
+     "id": "PA.A03",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "手头证据够不够下判断？",
+     "input": "数据、反馈、汇报材料",
+     "deliverable": "证据分级+行动/验证/诊断选择",
+     "criterion": "按5级来源标注证据，冲突时先查口径不做折中",
+     "level": "L3",
+     "src": "product-decision-agent/references/reasoning-engine.md:120-148",
+     "topics": [
+      "T02"
+     ],
+     "id": "PA.A04",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "真正主导结果的是哪股力量？",
+     "input": "已定位的核心阻塞",
+     "deliverable": "主导机制判断+加码/停止信号",
+     "criterion": "从5类机制中判定主导项，并写明切换或回滚的信号",
+     "level": "L3",
+     "src": "product-decision-agent/references/reasoning-engine.md:81-101",
+     "topics": [
+      "T00"
+     ],
+     "id": "PA.A05",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "现在处在哪个业务阶段？",
+     "input": "业务与团队现状",
+     "deliverable": "阶段定位+优先动作+常见坑",
+     "criterion": "对照8阶段表给出阶段、优先动作与该阶段常见坑",
+     "level": "L3",
+     "src": "product-decision-agent/references/reasoning-engine.md:103-118",
+     "topics": [
+      "T04"
+     ],
+     "id": "PA.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "老板临时插需求怎么处理？",
+     "input": "具体业务场景描述",
+     "deliverable": "核心判断/建议/不要做",
+     "criterion": "命中对应场景小节并按先判断-建议-不要三项作答",
+     "level": "L2",
+     "src": "product-decision-agent/references/product-playbooks.md:90-110",
+     "topics": [
+      "T13"
+     ],
+     "id": "PA.A07",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "这份回答合规可交付吗？",
+     "input": "一份候选回答md文件",
+     "deliverable": "PASS/FAIL+违规条目",
+     "criterion": "quality_gate.py 判PASS：无泄源词、无空话、问句≤3",
+     "level": "L4",
+     "src": "product-decision-agent/scripts/quality_gate.py:159-203",
+     "topics": [
+      "T00"
+     ],
+     "id": "PA.A08",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "quality_gate只查文风不查建议对错",
+     "severity": "中",
+     "evidence": "product-decision-agent/scripts/quality_gate.py:10-16"
+    },
+    {
+     "gap": "默认不复述原文，出处类追问不答",
+     "severity": "低",
+     "evidence": "product-decision-agent/SKILL.md:48-55"
+    },
+    {
+     "gap": "自测36/36为作者自评，无第三方复核",
+     "severity": "中",
+     "evidence": "evaluation/self_test_report.md:9-21"
+    },
+    {
+     "gap": "纯技术、历史等非产品问题不在范围",
+     "severity": "低",
+     "evidence": "README.md:58-64"
+    },
+    {
+     "gap": "方法来源默认隐藏，用户难核对依据",
+     "severity": "低",
+     "evidence": "product-decision-agent/SKILL.md:17"
+    }
+   ],
+   "code": "PA",
+   "measured": {
+    "files": 111,
+    "kb": 1789.8,
+    "entry_skill_lines": 75,
+    "entry_skill_kb": 2.3,
+    "entry_depth": 2,
+    "nested_skill_count": 1,
+    "script_files": 6,
+    "test_files": 7,
+    "cov": {
+     "route": 0.0475,
+     "knowledge": 0.3034,
+     "full": 0.6331,
+     "assets": 0.4936,
+     "any": 0.9035,
+     "any_with_corpus": 0.9036,
+     "sk_in_route": 0.4384,
+     "sk_in_routeknow": 0.5033
+    },
+    "sk_in_route": 0.4384,
+    "sk_in_routeknow": 0.5033,
+    "any_with_corpus": 0.9036,
+    "main_route_hits": [
+     "references/modules/产品决策.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/modules/产品决策.md",
+     "references/knowledge/产品-36场景手册.md",
+     "references/assets/maoxuan-product-agent"
+    ],
+    "archive": "references/full/maoxuan-product-agent.md"
+   },
+   "main_route_hits": [
+    "references/modules/产品决策.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "maoxuan-skill-tocekuma",
+   "positioning": "毛选思维OS：双模式七步分析引擎",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "以弱胜强竞争策略",
+     "职业/人生等个人成长困境",
+     "团队冲突与组织变革"
+    ],
+    "explicit": [
+     "毛选",
+     "教员",
+     "教员怎么看",
+     "用毛泽东的方式分析",
+     "矛盾分析",
+     "持久战",
+     "农村包围城市",
+     "统一战线"
+    ],
+    "negative": [
+     "合作共赢/正和博弈",
+     "纯决策质量（A还是B）",
+     "纯技术或数学问题",
+     "历史事件价值评价"
+    ]
+   },
+   "dims": {
+    "D1": 5,
+    "D2": 4,
+    "D5": 4,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "description 列触发词与场景，00-analysis-engine 第零步给 ✅/🟡/❌ 能力圈边界表且注明处理话术（references/00-analysis-engine.md:11-30）",
+    "D2": "8 个原子含 6 个 L3（边界自检、信息分级、门禁7条、自我对抗），多项独有；无 L4 可跑验收",
+    "D5": "情境路由器 15 类场景 + 商业案例 7 场景 + 个人成长 6 场景 + 失败案例（SKILL.md:86-106、10-business-cases.md:7-210）",
+    "D6": "能力圈❌表、框架盲区自查、反模式警告表、诚实边界四张限制清单（00-analysis-engine.md:17-28、271-281、SKILL.md:236-290）"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这问题适合毛选框架吗？",
+     "input": "一个问题类型描述",
+     "deliverable": "✅/🟡/❌适用判定+替代视角",
+     "criterion": "判为❌或🟡时须明说适用有限并给补充框架建议",
+     "level": "L3",
+     "src": "references/00-analysis-engine.md:11-30",
+     "topics": [
+      "T18"
+     ],
+     "id": "TK.A01",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "信息够不够开始分析？",
+     "input": "用户给的事实与资源",
+     "deliverable": "调查清单+充分度判定",
+     "criterion": "信息<40%时拒绝给结论并输出调查清单",
+     "level": "L3",
+     "src": "references/00-analysis-engine.md:34-83",
+     "topics": [
+      "T02",
+      "T09",
+      "T20"
+     ],
+     "id": "TK.A02",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "哪些是事实哪些是猜测？",
+     "input": "分析中的关键判断",
+     "deliverable": "🟢🟡🔴三级标注摘要",
+     "criterion": "依赖🔴假设的结论必须标注并建议验证",
+     "level": "L3",
+     "src": "references/00-analysis-engine.md:84-98",
+     "topics": [
+      "T02",
+      "T03"
+     ],
+     "id": "TK.A03",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "主要矛盾和矛盾性质是什么？",
+     "input": "问题或冲突清单",
+     "deliverable": "矛盾清单+主要矛盾+性质",
+     "criterion": "矛盾写成A vs B，按3条判据定主要矛盾并分敌我/内部",
+     "level": "L3",
+     "src": "references/00-analysis-engine.md:101-136",
+     "topics": [
+      "T01"
+     ],
+     "id": "TK.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "我现在处在哪个阶段？",
+     "input": "双方资源能力士气时机",
+     "deliverable": "六维对比+阶段+关键禁忌",
+     "criterion": "给出六维对比表与防御/相持/反攻判定及该阶段禁忌",
+     "level": "L3",
+     "src": "references/00-analysis-engine.md:139-172",
+     "topics": [
+      "T04"
+     ],
+     "id": "TK.A05",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "该选哪套策略框架？",
+     "input": "核心困境一句话",
+     "deliverable": "框架组合+2-3阶段行动计划",
+     "criterion": "行动计划含阶段目标、资源分配、转换条件与风险预案",
+     "level": "L3",
+     "src": "references/00-analysis-engine.md:175-214",
+     "topics": [
+      "T04",
+      "T06",
+      "T10",
+      "T18",
+      "T20"
+     ],
+     "id": "TK.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "我的策略哪里会被打穿？",
+     "input": "已成形的策略",
+     "deliverable": "反对者攻击+回应+三情景测试",
+     "criterion": "给出反对角色攻击点并诚实标出无法回应的弱点",
+     "level": "L3",
+     "src": "references/00-analysis-engine.md:243-296",
+     "topics": [
+      "T00"
+     ],
+     "id": "TK.A07",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "输出前怎么自检？",
+     "input": "待交付的分析文本",
+     "deliverable": "7项门禁自检结果",
+     "criterion": "7项逐条通过，含可反驳判断、不舒服测试与信息标注",
+     "level": "L3",
+     "src": "references/00-analysis-engine.md:299-313",
+     "topics": [
+      "T09"
+     ],
+     "id": "TK.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "无测试脚本，质量门禁靠模型自检",
+     "severity": "中",
+     "evidence": "references/00-analysis-engine.md:299-313"
+    },
+    {
+     "gap": "信息<40%直接拒绝给结论，可能空手",
+     "severity": "中",
+     "evidence": "references/00-analysis-engine.md:76-82"
+    },
+    {
+     "gap": "合作共赢/纯决策类场景明确不适用",
+     "severity": "中",
+     "evidence": "references/00-analysis-engine.md:22-26"
+    },
+    {
+     "gap": "偏对抗思维，商业正和场景需外补",
+     "severity": "中",
+     "evidence": "references/00-analysis-engine.md:271-281"
+    },
+    {
+     "gap": "原文引用为摘句，未挂全文知识库",
+     "severity": "低",
+     "evidence": "SKILL.md:273-290"
+    }
+   ],
+   "code": "TK",
+   "measured": {
+    "files": 45,
+    "kb": 202.9,
+    "entry_skill_lines": 292,
+    "entry_skill_kb": 7.3,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0659,
+     "knowledge": 0.9628,
+     "full": 1.0,
+     "assets": 0.0192,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.1854,
+     "sk_in_routeknow": 0.9995
+    },
+    "sk_in_route": 0.1854,
+    "sk_in_routeknow": 0.9995,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/求同存异表.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/methods/00-方法索引.md",
+     "references/core/08-辩证法工具箱.md"
+    ],
+    "archive": "references/full/maoxuan-skill-tocekuma.md"
+   },
+   "main_route_hits": [
+    "references/routing/求同存异表.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "maoxuan-skill",
+   "positioning": "毛泽东思维OS：7模型10启发式",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "战略分析/组织管理/竞争策略",
+     "问题诊断与复杂局面决策",
+     "追问毛选里怎么说的"
+    ],
+    "explicit": [
+     "毛泽东",
+     "毛选",
+     "教员",
+     "用毛泽东的方式分析",
+     "从毛选的角度",
+     "教员怎么看"
+    ],
+    "negative": [
+     "具体商业/技术决策拍板",
+     "1949年后历史评价",
+     "诗词创作或文学仿写",
+     "替代本人的政治直觉"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 3,
+    "D5": 3,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "description 给触发词与适用场景，「角色扮演规则」说明激活方式，「诚实边界」列表做不到项（SKILL.md:3-9、18-28、371-379）",
+    "D2": "7 个心智模型均有框架-证据-应用-局限四段（L3）加 10 条启发式，多为 L2/L3、独占性多为2，无测试",
+    "D5": "覆盖战略分析、组织管理、竞争策略、问题诊断与原文查证，缺场景化操作手册与交付模板",
+    "D6": "「诚实边界」区分能做/做不到，各模型附「局限」段，知识库缺失时静默跳过（SKILL.md:362-411）"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这个局面的主要矛盾是什么？",
+     "input": "复杂局面或团队冲突",
+     "deliverable": "主要矛盾+主要方面+转化条件",
+     "criterion": "指出规定全局的主要矛盾，并说明其两面与转化条件",
+     "level": "L3",
+     "src": "SKILL.md:45-62",
+     "topics": [
+      "T01",
+      "T08"
+     ],
+     "id": "MX.A01",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "该怎么先验证再推广？",
+     "input": "一个方向或假设",
+     "deliverable": "实践-理论-再实践的试点安排",
+     "criterion": "给出一次小成本实践及据此修正判断的步骤",
+     "level": "L2",
+     "src": "SKILL.md:72-89",
+     "topics": [
+      "T03"
+     ],
+     "id": "MX.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "我现在是防御期还是相持期？",
+     "input": "双方力量对比描述",
+     "deliverable": "阶段判断+对应打法",
+     "criterion": "判定所处阶段并给该阶段策略，注明基本面恶化不适用",
+     "level": "L3",
+     "src": "SKILL.md:99-116",
+     "topics": [
+      "T04",
+      "T10"
+     ],
+     "id": "MX.A03",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "巨头强势，从哪里切入？",
+     "input": "市场或推广场景",
+     "deliverable": "边缘根据地切入点与路径",
+     "criterion": "给出一个可扎根的边缘场景及向中心扩散的顺序",
+     "level": "L2",
+     "src": "SKILL.md:126-143",
+     "topics": [
+      "T00"
+     ],
+     "id": "MX.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "谁是我的朋友、谁是对手？",
+     "input": "利益相关方清单",
+     "deliverable": "敌我友划分+结盟与斗争策略",
+     "criterion": "按主要矛盾划敌我友，并给出又团结又斗争的尺度",
+     "level": "L2",
+     "src": "SKILL.md:153-170",
+     "topics": [
+      "T01",
+      "T05"
+     ],
+     "id": "MX.A05",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "对手真的不可战胜吗？",
+     "input": "强对手或困难局面",
+     "deliverable": "战略藐视+战术重视双层判断",
+     "criterion": "同时给出对手结构性弱点与每个具体仗的认真准备",
+     "level": "L2",
+     "src": "SKILL.md:207-223",
+     "topics": [
+      "T00"
+     ],
+     "id": "MX.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "怎么用教员口吻回答？",
+     "input": "需角色化回复的问题",
+     "deliverable": "第一人称+同志称谓的回答",
+     "criterion": "先提问题再析矛盾，用比喻与辩证收尾，不用学术腔",
+     "level": "L2",
+     "src": "SKILL.md:251-290",
+     "topics": [
+      "T01",
+      "T09",
+      "T11"
+     ],
+     "id": "MX.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "这个模型出自毛选哪一篇？",
+     "input": "模型或启发式名称",
+     "deliverable": "篇名+编号+原文段落",
+     "criterion": "按映射表定位NNN-标题.md并读原文，找不到则静默跳过",
+     "level": "L3",
+     "src": "SKILL.md:393-474",
+     "topics": [
+      "T12",
+      "T18"
+     ],
+     "id": "MX.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "只有调研笔记，无场景库也无测试",
+     "severity": "中",
+     "evidence": "references/research/（01-06 调研文件）"
+    },
+    {
+     "gap": "知识库需自备，缺失时无原文可引",
+     "severity": "中",
+     "evidence": "SKILL.md:393-411"
+    },
+    {
+     "gap": "第一人称扮演讲法易变成语录腔",
+     "severity": "中",
+     "evidence": "SKILL.md:18-28"
+    },
+    {
+     "gap": "1949年后历史评价被明确拒绝",
+     "severity": "低",
+     "evidence": "SKILL.md:371-379"
+    },
+    {
+     "gap": "具体商业/技术决策只给框架不拍板",
+     "severity": "中",
+     "evidence": "SKILL.md:371-380"
+    }
+   ],
+   "code": "MX",
+   "measured": {
+    "files": 38,
+    "kb": 113.9,
+    "entry_skill_lines": 499,
+    "entry_skill_kb": 10.5,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0927,
+     "knowledge": 0.8244,
+     "full": 1.0,
+     "assets": 0.0406,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.1347,
+     "sk_in_routeknow": 0.9883
+    },
+    "sk_in_route": 0.1347,
+    "sk_in_routeknow": 0.9883,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/求同存异表.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/methods/00-方法索引.md"
+    ],
+    "archive": "references/full/maoxuan-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/求同存异表.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "maoxuanwisdom",
+   "positioning": "私人毛选创业顾问，109条原文库",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "创业困境求助（战略/团队/竞争）",
+     "决策前想听反面警示",
+     "方向迷茫或谈判僵局"
+    ],
+    "explicit": [
+     "毛选怎么看X",
+     "问问毛选",
+     "毛主席会怎么办",
+     "要不要转型",
+     "该不该融资",
+     "联合创始人闹矛盾怎么办"
+    ],
+    "negative": [
+     "闲聊毛选或背诵原文",
+     "历史研究",
+     "写公众号等内容生产"
+    ]
+   },
+   "dims": {
+    "D1": 5,
+    "D2": 4,
+    "D5": 3,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "description 定创业触发域，「触发场景」列显式/隐式触发并单列「不触发」清单（SKILL.md:3、8-15）",
+    "D2": "8 点中 7 个 L3（两级查询、三层检索、警示必给、自判适用），独占 109 条结构化原文库（knowledge/index.md:129、README.md:52）",
+    "D5": "聚焦创业诊断与决策参谋，覆盖战略/竞争/团队/谈判/方向五类，未及一般工作场景（query.md:7-25、prompts/scenario_bridge.md:20-56）",
+    "D6": "「不触发」清单 + answer.md 回答铁律与无出处不出话，未命中时走全文兜底并建议建库（SKILL.md:15、prompts/answer.md:93-114）"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这是诊断型还是参谋型问题？",
+     "input": "用户的创业困扰",
+     "deliverable": "查询类型判定+对应分支",
+     "criterion": "判为参谋型时必须同时呈现正反两面与警示",
+     "level": "L3",
+     "src": "query.md:5-25",
+     "topics": [
+      "T19"
+     ],
+     "id": "MA.A01",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A02",
+     "question": "这个问题该命中哪几条原文？",
+     "input": "问题关键词或情境",
+     "deliverable": "2-3条高相关entry id",
+     "criterion": "按现代场景→问题原型→方法标签顺序匹配，命中≤5条",
+     "level": "L3",
+     "src": "query.md:27-52",
+     "topics": [
+      "T12"
+     ],
+     "id": "MA.A02",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "原文原话和推导是什么？",
+     "input": "命中条目的id",
+     "deliverable": "论点+带引号原话+推导链",
+     "criterion": "引用entry原话带引号，有derivation则完整展示推导链",
+     "level": "L3",
+     "src": "prompts/answer.md:51-62",
+     "topics": [
+      "T12"
+     ],
+     "id": "MA.A03",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "要不要做，原文有什么警示？",
+     "input": "要不要X型决策问题",
+     "deliverable": "type:警示类原文论点",
+     "criterion": "至少给出1条警示型原文论点，原文无警示则不编造",
+     "level": "L3",
+     "src": "prompts/answer.md:70-77",
+     "topics": [
+      "T12"
+     ],
+     "id": "MA.A04",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "这条原文对我意味着什么？",
+     "input": "原文论点+用户情境",
+     "deliverable": "2-4条可行动建议",
+     "criterion": "每条建议标明对应原文论点，不替用户下结论",
+     "level": "L2",
+     "src": "prompts/answer.md:64-68",
+     "topics": [
+      "T12",
+      "T13"
+     ],
+     "id": "MA.A05",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "这原则在我这还成立吗？",
+     "input": "原文背景与用户情境",
+     "deliverable": "情境差异对照+适用性判断",
+     "criterion": "结尾必给情境差异对照，并提示不成立就别套用",
+     "level": "L3",
+     "src": "prompts/answer.md:79-88",
+     "topics": [
+      "T00"
+     ],
+     "id": "MA.A06",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "问题太模糊该反问什么？",
+     "input": "模糊的创业困扰",
+     "deliverable": "≤3个关键情境问题",
+     "criterion": "模糊问题先问≤3个，具体问题直接作答不滥问",
+     "level": "L3",
+     "src": "prompts/answer.md:16-26",
+     "topics": [
+      "T11"
+     ],
+     "id": "MA.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "核心库没命中怎么办？",
+     "input": "未命中的问题",
+     "deliverable": "临时精读回答+建库建议",
+     "criterion": "告知未命中、Grep原文、标注临时精读并建议纳入建库",
+     "level": "L3",
+     "src": "query.md:63-76",
+     "topics": [
+      "T12"
+     ],
+     "id": "MA.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "只建前五卷，六七卷不进核心库",
+     "severity": "低",
+     "evidence": "SKILL.md:75"
+    },
+    {
+     "gap": "原文需自备，缺失时兜底失效",
+     "severity": "中",
+     "evidence": "SKILL.md:60-73"
+    },
+    {
+     "gap": "映射靠实时发挥，答案稳定性弱",
+     "severity": "中",
+     "evidence": "prompts/answer.md:5-13"
+    },
+    {
+     "gap": "卷5约15篇未蒸馏，长尾问题漏命中",
+     "severity": "中",
+     "evidence": "knowledge/index.md:129"
+    },
+    {
+     "gap": "无评测脚本，回答质量仅靠规范约束",
+     "severity": "中",
+     "evidence": "prompts/answer.md:93-100"
+    }
+   ],
+   "code": "MA",
+   "measured": {
+    "files": 152,
+    "kb": 690.3,
+    "entry_skill_lines": 83,
+    "entry_skill_kb": 1.9,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 1,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0682,
+     "knowledge": 0.6937,
+     "full": 0.9709,
+     "assets": 0.0188,
+     "any": 0.9922,
+     "any_with_corpus": 0.9933,
+     "sk_in_route": 0.2109,
+     "sk_in_routeknow": 0.368
+    },
+    "sk_in_route": 0.2109,
+    "sk_in_routeknow": 0.368,
+    "any_with_corpus": 0.9933,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/modules/创业顾问.md",
+     "references/knowledge/创业-109条详解.md"
+    ],
+    "archive": "references/full/maoxuanwisdom.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "MaoZeDongAnthology",
+   "positioning": "毛选五卷全文仓库，供篇目定位与原文核对",
+   "entry": null,
+   "skill_count": 0,
+   "triggers": {
+    "auto": [
+     "需要引用毛选原文出处",
+     "核对某篇写作时间卷次",
+     "调取名篇原文全文"
+    ],
+    "explicit": [
+     "毛选原文",
+     "查原文",
+     "第几卷",
+     "全文",
+     "出处",
+     "毛泽东选集"
+    ],
+    "negative": [
+     "需要方法论步骤或模板",
+     "需要分析结论与方案",
+     "检索非毛选文本"
+    ]
+   },
+   "dims": {
+    "D1": 0,
+    "D2": 3,
+    "D5": 2,
+    "D6": 0
+   },
+   "dim_evidence": {
+    "D1": "仓库无 SKILL.md 与 description，仅 README.md 目录（README.md:1-245），无法自动触发",
+    "D2": "7 个能力点均为原文调取/定位/校验类，最高到 L2，无判据层",
+    "D5": "只覆盖“查原文、核出处”一类任务，分析、决策、复盘均无交付物",
+    "D6": "全仓库无任何限制、边界或失败规则声明（book.toml 仅 mdbook 构建配置）"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "《论持久战》在第几卷哪篇？",
+     "input": "篇名或篇名关键词",
+     "deliverable": "卷次、篇号与 src 相对路径",
+     "criterion": "按 README 卷次表给出篇号与路径，如论持久战=026（第二卷）",
+     "level": "L2",
+     "src": "README.md:3-36",
+     "topics": [
+      "T04"
+     ],
+     "id": "AN.A01",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "把《实践论》原文完整调出来",
+     "input": "篇名",
+     "deliverable": "含日期与注释的整篇原文",
+     "criterion": "输出与 src 原文逐段一致，并保留文首日期与文末注释",
+     "level": "L2",
+     "src": "src/016-实践论.md:1-48",
+     "topics": [
+      "T03",
+      "T09",
+      "T12"
+     ],
+     "id": "AN.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "“没有调查没有发言权”出自哪篇？",
+     "input": "原句或半句引文",
+     "deliverable": "篇名+小节+命中行号",
+     "criterion": "指认《反对本本主义》第一节标题即该句，并给出命中行号",
+     "level": "L2",
+     "src": "src/006-反对本本主义.md:6-9",
+     "topics": [
+      "T02"
+     ],
+     "id": "AN.A03",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "《矛盾论》有哪几节，主题分别是什么？",
+     "input": "篇名+要查的议题",
+     "deliverable": "各节标题清单与议题所在节",
+     "criterion": "列出七节标题，并把“主要的矛盾方面”定位到第四节",
+     "level": "L2",
+     "src": "src/017-矛盾论.md:9-135",
+     "topics": [
+      "T01"
+     ],
+     "id": "AN.A04",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "《论持久战》何时何场合讲的？",
+     "input": "篇名",
+     "deliverable": "日期、场合与所在卷次",
+     "criterion": "答出1938年5月延安抗日战争研究会讲演，并标第二卷",
+     "level": "L2",
+     "src": "src/026-论持久战.md:1-6",
+     "topics": [
+      "T02",
+      "T04"
+     ],
+     "id": "AN.A05",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "《实践论》注释里引文出自哪里？",
+     "input": "篇名+注释序号",
+     "deliverable": "注释原文与出处卷次页码",
+     "criterion": "给出注释〔1〕原文及其列宁全集卷次、页码",
+     "level": "L2",
+     "src": "src/016-实践论.md:37-48",
+     "topics": [
+      "T03",
+      "T12"
+     ],
+     "id": "AN.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "《论十大关系》收在哪版第几页？",
+     "input": "篇名",
+     "deliverable": "版次与起止页码脚注",
+     "criterion": "给出第五卷1977年4月第1版第267-288页",
+     "level": "L2",
+     "src": "src/209-论十大关系.md:184-191",
+     "topics": [
+      "T00"
+     ],
+     "id": "AN.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "无 SKILL.md，不会被自动加载或触发",
+     "severity": "中",
+     "evidence": "仓库仅有 README.md、book.toml、src，无任何 SKILL.md"
+    },
+    {
+     "gap": "只有原文，无方法论提炼与提问模板",
+     "severity": "高",
+     "evidence": "src/ 下 229 篇均无使用说明或适用边界"
+    },
+    {
+     "gap": "长段落无句序，引用难以精确到句",
+     "severity": "中",
+     "evidence": "src/017-矛盾论.md:15"
+    },
+    {
+     "gap": "无检索脚本，只能靠全文匹配",
+     "severity": "低",
+     "evidence": "book.toml 仅 mdbook 站点配置"
+    },
+    {
+     "gap": "历史政治语境无边界提示，易被直接类比",
+     "severity": "高",
+     "evidence": "README.md:3-245 仅卷次目录，无适用限制"
+    }
+   ],
+   "code": "AN",
+   "measured": {
+    "files": 264,
+    "kb": 5116.2,
+    "entry_skill_lines": 0,
+    "entry_skill_kb": 0.0,
+    "entry_depth": null,
+    "nested_skill_count": 0,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0034,
+     "knowledge": 0.597,
+     "full": 0.1353,
+     "assets": 0.001,
+     "any": 0.6232,
+     "any_with_corpus": 1.0,
+     "sk_in_route": null,
+     "sk_in_routeknow": null
+    },
+    "sk_in_route": null,
+    "sk_in_routeknow": null,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/routing/原文库地图.md"
+    ],
+    "archive": "references/full/MaoZeDongAnthology.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "mindwiki-skills",
+   "positioning": "10位专家思维模型+多视角决策追问系统",
+   "entry": "SKILL.md",
+   "skill_count": 11,
+   "triggers": {
+    "auto": [
+     "做产品/创业/人生方向决策",
+     "用户纠结要不要做某事",
+     "需要多视角冲突分析"
+    ],
+    "explicit": [
+     "用多专家分析",
+     "帮我想清楚",
+     "mindwiki",
+     "专家怎么看",
+     "决策追问",
+     "用毛泽东视角",
+     "让两个人辩论"
+    ],
+    "negative": [
+     "需要单一确定答案",
+     "纯事实查询或计算",
+     "需要写代码实现",
+     "具体买卖投资建议"
+    ]
+   },
+   "dims": {
+    "D1": 3,
+    "D2": 3,
+    "D5": 3,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "description 同时给自动场景（做产品/创业/战略/人生决策）与显式触发词（SKILL.md:3-9），但无负例清单",
+    "D2": "8 个能力点跨入口与 3 位专家子技能，均到 L2 模板/步骤层，无 L3-L4 判据与实跑",
+    "D5": "覆盖产品、创业、投资、组织、增长、人生方向等决策类场景（SKILL.md:32-43 专家阵容表）",
+    "D6": "有 5 条诚实边界（SKILL.md:195-201）、6 条反模式（173-180）与各专家模型局限"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "术语不明时怎么先澄清？",
+     "input": "含未定义术语的请求",
+     "deliverable": "一句澄清问句+假设下分析",
+     "criterion": "先问“它给谁解决什么问题”，澄清后仍基于假设给出后续分析",
+     "level": "L2",
+     "src": "SKILL.md:62-69",
+     "topics": [
+      "T11"
+     ],
+     "id": "MWK.A01",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "评具体产品前要先查什么？",
+     "input": "产品/公司/技术名",
+     "deliverable": "真实数据要点再给判断",
+     "criterion": "涉具体产品先 WebSearch 取数，缺真实数据不评判具体产品",
+     "level": "L2",
+     "src": "SKILL.md:73-94",
+     "topics": [
+      "T02",
+      "T13"
+     ],
+     "id": "MWK.A02",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "两位专家相反判断怎么写？",
+     "input": "同一问题的两个方向",
+     "deliverable": "⚔冲突核心段（A说/B说/分歧/站谁）",
+     "criterion": "输出含两位专家相反判断与一句话根本分歧，无冲突视为不合格",
+     "level": "L2",
+     "src": "SKILL.md:132-151",
+     "topics": [
+      "T09",
+      "T16"
+     ],
+     "id": "MWK.A03",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A04",
+     "question": "帮我把纠结的问题问透",
+     "input": "用户的决策纠结",
+     "deliverable": "3-4位专家追问+push until",
+     "criterion": "每条追问附→push until 标准，并点出至少一个自欺模式",
+     "level": "L2",
+     "src": "SKILL.md:110-121",
+     "topics": [
+      "T11"
+     ],
+     "id": "MWK.A04",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "把这次决策记下来复盘",
+     "input": "问题+专家+冲突+表态",
+     "deliverable": "decision-log.md 一条记录",
+     "criterion": "按问题/匹配专家/核心冲突/用户表态/待验证假设五栏写入用户目录",
+     "level": "L2",
+     "src": "SKILL.md:155-169",
+     "topics": [
+      "T03",
+      "T13",
+      "T16",
+      "T20"
+     ],
+     "id": "MWK.A05",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A06",
+     "question": "用毛泽东战略视角看竞争",
+     "input": "竞争/资源/组织问题",
+     "deliverable": "5个模型套用判断与各自局限",
+     "criterion": "至少命中1个模型的应用动作，并写出该模型自带的局限",
+     "level": "L2",
+     "src": "experts/mao-zedong/SKILL.md:28-53",
+     "topics": [
+      "T08",
+      "T16",
+      "T18"
+     ],
+     "id": "MWK.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A07",
+     "question": "用芒格视角看这笔投入",
+     "input": "投资/风险/商业判断",
+     "deliverable": "逆向思维与能力圈判断+证据",
+     "criterion": "先列失败路径或做能力圈自检，并注明该模型可能过于保守的局限",
+     "level": "L2",
+     "src": "experts/charlie-munger/SKILL.md:28-45",
+     "topics": [
+      "T16",
+      "T18"
+     ],
+     "id": "MWK.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A08",
+     "question": "乔布斯视角怎么保持第一人称？",
+     "input": "产品/设计问题",
+     "deliverable": "第一人称回答+退出角色规则",
+     "criterion": "用“我”而非“乔布斯会认为”，用户说退出即切回正常模式",
+     "level": "L2",
+     "src": "experts/steve-jobs/SKILL.md:15-25",
+     "topics": [
+      "T09",
+      "T13",
+      "T16"
+     ],
+     "id": "MWK.A08",
+     "u_self": 2,
+     "p_self": "P2",
+     "p_cal": "P0"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "毛视角仅5张模型卡，无原著原文与判据",
+     "severity": "中",
+     "evidence": "experts/mao-zedong/SKILL.md:28-64"
+    },
+    {
+     "gap": "test-prompts 只是比对题，无评测脚本",
+     "severity": "中",
+     "evidence": "test-prompts.json:1-101，仓库无评测脚本"
+    },
+    {
+     "gap": "无“不触发”负例清单，非决策任务易硬套",
+     "severity": "中",
+     "evidence": "SKILL.md:49-58 只有路由表，无负例"
+    },
+    {
+     "gap": "依赖 WebSearch，缺工具时会凭印象评判",
+     "severity": "高",
+     "evidence": "SKILL.md:73-79"
+    },
+    {
+     "gap": "声明不涉意识形态但未给替代降级路径",
+     "severity": "低",
+     "evidence": "experts/mao-zedong/SKILL.md:7,17"
+    }
+   ],
+   "code": "MWK",
+   "measured": {
+    "files": 55,
+    "kb": 2760.4,
+    "entry_skill_lines": 213,
+    "entry_skill_kb": 3.7,
+    "entry_depth": 1,
+    "nested_skill_count": 11,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0871,
+     "knowledge": 0.7829,
+     "full": 1.0,
+     "assets": 0.0413,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.3673,
+     "sk_in_routeknow": 0.9961
+    },
+    "sk_in_route": 0.3673,
+    "sk_in_routeknow": 0.9961,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/modules/多专家会诊.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/modules/多专家会诊.md",
+     "references/knowledge/多专家-10位专家.md"
+    ],
+    "archive": "references/full/mindwiki-skills.md"
+   },
+   "main_route_hits": [
+    "references/modules/多专家会诊.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "MZT-analysis-skill",
+   "positioning": "23篇方法论参考+证据审查，检验判断并选方案",
+   "entry": "mzt/SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "事件争议与观点争辩",
+     "利益与资源分配问题",
+     "复杂决策或组织协作"
+    ],
+    "explicit": [
+     "/mzt",
+     "$mzt",
+     "/mzt on",
+     "/mzt off",
+     "显式技能选择"
+    ],
+    "negative": [
+     "纯计算或代码执行",
+     "用户只要成果不要说明",
+     "材料已足的一般问答",
+     "改名或格式化等直改"
+    ]
+   },
+   "dims": {
+    "D1": 4,
+    "D2": 4,
+    "D5": 4,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "description 列适用场景与 /mzt、$mzt、on/off（mzt/SKILL.md:3），并有“不制造分析”的降级（mzt/references/thought-in-use.md:15-17）",
+    "D2": "8 个能力点中 A01-A07 到 L3（判据+反例），A08 到 L4（rubric + check_objective.py）",
+    "D5": "覆盖争议调查、利益分配、复杂决策、组织协作、方案取舍与复盘记录（mzt/SKILL.md:20-44）",
+    "D6": "有“证据与框架冲突时放下框架”（mzt/SKILL.md:10）、历史敌友不可套用（INDEX.md:35）与任务失败记录（rubric.md:25）"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这是主要矛盾还是主要方面？",
+     "input": "复杂局面的事实材料",
+     "deliverable": "两层判断分开写或保留竞争解释",
+     "criterion": "分别判断全局关键关系与同矛盾内主导方面，证据不足不宣布唯一主因",
+     "level": "L3",
+     "src": "mzt/methodologies/01-contradiction-analysis.md:17-23",
+     "topics": [
+      "T01",
+      "T02",
+      "T08"
+     ],
+     "id": "MZT.A01",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "这个提问本身站得住吗？",
+     "input": "用户提问与行动诉求",
+     "deliverable": "拆出目的、假定原因与待核前提",
+     "criterion": "区分经历、原因解释与行动诉求，只核查会改变判断的前提",
+     "level": "L3",
+     "src": "mzt/references/evidence-and-dialogue.md:5-11",
+     "topics": [
+      "T11"
+     ],
+     "id": "MZT.A02",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "这是本人主张还是被转述改写？",
+     "input": "争议原文与转述片段",
+     "deliverable": "原文/转述对照与偏移点",
+     "criterion": "按对象、范围、程度、条件、比较基准核对，指出一处具体偏移",
+     "level": "L3",
+     "src": "mzt/references/evidence-and-dialogue.md:13-19",
+     "topics": [
+      "T00"
+     ],
+     "id": "MZT.A03",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "谁受益、谁承担成本？",
+     "input": "分配安排与相关方材料",
+     "deliverable": "利益联系与制度后果清单",
+     "criterion": "查证经济与组织联系；获益不单独证明动机，后果与动机分开写",
+     "level": "L3",
+     "src": "mzt/SKILL.md:20-24",
+     "topics": [
+      "T07"
+     ],
+     "id": "MZT.A04",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "“普通人”内部有什么差别？",
+     "input": "方案与受影响群体信息",
+     "deliverable": "群体处境差异与参与验证方式",
+     "criterion": "指出被省略的群体与代价，不声称代表未参与群体或已访谈",
+     "level": "L3",
+     "src": "mzt/methodologies/13-mass-line.md:13-23",
+     "topics": [
+      "T00"
+     ],
+     "id": "MZT.A05",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "这题要不要套方法论？",
+     "input": "改名、计算等简单任务",
+     "deliverable": "直接结果，不附方法栏目",
+     "criterion": "对计算、改名、配置类任务直接给结果，不追加方法与验证章节",
+     "level": "L3",
+     "src": "mzt/references/thought-in-use.md:15-17",
+     "topics": [
+      "T03"
+     ],
+     "id": "MZT.A06",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "几条可行路径怎么选？",
+     "input": "路径清单+目标与约束",
+     "deliverable": "路径比较与推荐、改变条件",
+     "criterion": "比较实质不同路径，写清代价、着手点与什么变化会改变选择",
+     "level": "L3",
+     "src": "mzt/SKILL.md:38-44",
+     "topics": [
+      "T00"
+     ],
+     "id": "MZT.A07",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "这套方法有没有可跑验收？",
+     "input": "待评答复或长度/行数约束",
+     "deliverable": "七维评分或 check_objective 结果",
+     "criterion": "评测函数返回 schema_version=2 计数；评分七维逐维附可见证据",
+     "level": "L4",
+     "src": "mzt/evals/rubric.md:11-45",
+     "topics": [
+      "T02"
+     ],
+     "id": "MZT.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "只给概念与条件，不规定步骤与输出模板",
+     "severity": "中",
+     "evidence": "mzt/methodologies/INDEX.md:3"
+    },
+    {
+     "gap": "没有检索工具时事实缺口只能问或限定",
+     "severity": "中",
+     "evidence": "mzt/references/evidence-and-dialogue.md:27"
+    },
+    {
+     "gap": "案例库为空，无已归档实践记录",
+     "severity": "低",
+     "evidence": "mzt/cases/INDEX.md:3"
+    },
+    {
+     "gap": "原文库个别篇目为空壳，引用会落空",
+     "severity": "中",
+     "evidence": "毛泽东选集/第一卷-第二次国内革命战争时期/中国共产党在抗日时期的任务.md:1-2"
+    },
+    {
+     "gap": "不规定回答栏目，弱模型易给泛泛回答",
+     "severity": "中",
+     "evidence": "README.md:33"
+    }
+   ],
+   "code": "MZT",
+   "measured": {
+    "files": 331,
+    "kb": 18478.5,
+    "entry_skill_lines": 53,
+    "entry_skill_kb": 3.3,
+    "entry_depth": 2,
+    "nested_skill_count": 1,
+    "script_files": 2,
+    "test_files": 25,
+    "cov": {
+     "route": 0.024,
+     "knowledge": 0.5394,
+     "full": 0.1734,
+     "assets": 0.0055,
+     "any": 0.606,
+     "any_with_corpus": 0.9517,
+     "sk_in_route": 0.3727,
+     "sk_in_routeknow": 0.4116
+    },
+    "sk_in_route": 0.3727,
+    "sk_in_routeknow": 0.4116,
+    "any_with_corpus": 0.9517,
+    "main_route_hits": [
+     "references/routing/求同存异表.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/methods/90-MZT专论23篇.md"
+    ],
+    "archive": "references/full/MZT-analysis-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/求同存异表.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "qiushi-skill",
+   "positioning": "实事求是总原则+九大方法论武器+工作流编排",
+   "entry": "skills/arming-thought/SKILL.md",
+   "skill_count": 11,
+   "triggers": {
+    "auto": [
+     "问题复杂多头不知从哪下手",
+     "事实不足却要下判断",
+     "交付前复盘或收到批评"
+    ],
+    "explicit": [
+     "矛盾分析法",
+     "实践认识论",
+     "调查研究",
+     "群众路线",
+     "批评与自我批评",
+     "持久战略",
+     "集中兵力",
+     "/workflows"
+    ],
+    "negative": [
+     "直接执行类任务不触发下游",
+     "用户已指定方案只需实现",
+     "答案可直接跑一下验证",
+     "任务当前会话内可完成",
+     "单一任务无资源竞争"
+    ]
+   },
+   "dims": {
+    "D1": 5,
+    "D2": 4,
+    "D5": 4,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "入口含路由表与“直接执行类任务不触发任何下游 skill”（skills/arming-thought/SKILL.md:25-27），各子技能均有“用/不用”清单",
+    "D2": "8 个能力点取自 7 个子技能，均带操作规程+输出模板+纪律，多数 L2，缺少 L4 行为评测",
+    "D5": "九大武器+workflows 覆盖调查、冲突、迭代、复盘、长任务、优先级、从零启动（README.md:96-110）",
+    "D6": "各子技能有“不用”边界与“纪律”禁止项，workflows 有中断处理（skills/workflows/SKILL.md:70-74）"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "结论依据在哪，哪些是未知？",
+     "input": "任意带判断的输出",
+     "deliverable": "标依据+分三类话+验证动作",
+     "criterion": "判断标出读了/跑了什么，未知处写“不知道，需确认”",
+     "level": "L2",
+     "src": "skills/arming-thought/SKILL.md:14-23",
+     "topics": [
+      "T00"
+     ],
+     "id": "QS.A01",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "这任务该调哪件武器？",
+     "input": "任务类型描述",
+     "deliverable": "单一主 skill 与交接指向",
+     "criterion": "按路由表命中一个主 skill，直接执行类任务不触发下游",
+     "level": "L2",
+     "src": "skills/arming-thought/SKILL.md:25-46",
+     "topics": [
+      "T10"
+     ],
+     "id": "QS.A02",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "下判断前要查清什么？",
+     "input": "目标+可读材料",
+     "deliverable": "事实/推断/未知三栏报告",
+     "criterion": "未知栏非空且关系结论时不下定论，事实逐条附来源",
+     "level": "L2",
+     "src": "skills/investigation-first/SKILL.md:27-64",
+     "topics": [
+      "T02"
+     ],
+     "id": "QS.A03",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "这么多矛盾哪个是主要的？",
+     "input": "多头牵制的问题现象",
+     "deliverable": "矛盾清单+⭐主矛盾+性质+监控",
+     "criterion": "主矛盾唯一且过因果/根源/阶段检验，六项输出缺一不可",
+     "level": "L2",
+     "src": "skills/contradiction-analysis/SKILL.md:29-61",
+     "topics": [
+      "T01",
+      "T04",
+      "T09"
+     ],
+     "id": "QS.A04",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "假说怎么验证并迭代？",
+     "input": "假说+可执行验证动作",
+     "deliverable": "阶段声明+终止条件+可证伪假说",
+     "criterion": "开始前写明可观测终止条件与最多轮数，缺之不得进入循环",
+     "level": "L2",
+     "src": "skills/practice-cognition/SKILL.md:27-51",
+     "topics": [
+      "T03"
+     ],
+     "id": "QS.A05",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "交付前怎么自查与接批评？",
+     "input": "已完成制品/外来批评",
+     "deliverable": "三级问题表+改进建议",
+     "criterion": "每条问题含步骤或文件、根因与改进，空表须写未发现原因",
+     "level": "L2",
+     "src": "skills/criticism-self-criticism/SKILL.md:27-66",
+     "topics": [
+      "T07"
+     ],
+     "id": "QS.A06",
+     "u_self": 2,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "长期任务现在在哪个阶段？",
+     "input": "资源/成果/障碍现状",
+     "deliverable": "阶段+核心任务+局部进攻点",
+     "criterion": "只选防御/相持/反攻之一并给出当前就能做的局部进攻点",
+     "level": "L2",
+     "src": "skills/protracted-strategy/SKILL.md:27-49",
+     "topics": [
+      "T04"
+     ],
+     "id": "QS.A07",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "这任务要几个方法接力？",
+     "input": "任务所处阶段特征",
+     "deliverable": "模式选定+各步交接物与终止条件",
+     "criterion": "四模式之一命中并逐步骤写交接物，超声明轮数即停下汇报",
+     "level": "L2",
+     "src": "skills/workflows/SKILL.md:14-74",
+     "topics": [
+      "T09"
+     ],
+     "id": "QS.A08",
+     "u_self": 3,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "只有结构校验脚本，无行为评测题集",
+     "severity": "中",
+     "evidence": "tests/validate.ps1:124-126"
+    },
+    {
+     "gap": "硬性要求唯一主要矛盾，易抹平多因并存",
+     "severity": "高",
+     "evidence": "skills/contradiction-analysis/SKILL.md:60"
+    },
+    {
+     "gap": "子技能仅约50行，缺失效条件与反例",
+     "severity": "中",
+     "evidence": "skills/mass-line/SKILL.md:37-66"
+    },
+    {
+     "gap": "无毛选全文，只有原著摘录片段",
+     "severity": "低",
+     "evidence": "README.md:188-189"
+    },
+    {
+     "gap": "未规定抗站队施压与价值变化的区分",
+     "severity": "中",
+     "evidence": "skills/arming-thought/SKILL.md:14-23"
+    }
+   ],
+   "code": "QS",
+   "measured": {
+    "files": 93,
+    "kb": 2598.6,
+    "entry_skill_lines": 53,
+    "entry_skill_kb": 1.5,
+    "entry_depth": 3,
+    "nested_skill_count": 11,
+    "script_files": 10,
+    "test_files": 6,
+    "cov": {
+     "route": 0.0725,
+     "knowledge": 0.2956,
+     "full": 0.793,
+     "assets": 0.2099,
+     "any": 0.8407,
+     "any_with_corpus": 0.8408,
+     "sk_in_route": 0.4234,
+     "sk_in_routeknow": 0.5422
+    },
+    "sk_in_route": 0.4234,
+    "sk_in_routeknow": 0.5422,
+    "any_with_corpus": 0.8408,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "SKILL.md"
+    ],
+    "archive": "references/full/qiushi-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "qiushi-skills-2.0",
+   "positioning": "教员方法论总集：实事求是+九大思想武器",
+   "entry": "skills/qiushi/SKILL.md",
+   "skill_count": 6,
+   "triggers": {
+    "auto": [
+     "需要系统思维或复杂问题分析",
+     "需要决策与工作方法指导",
+     "用户称呼 AI 为教员"
+    ],
+    "explicit": [
+     "教员",
+     "实事求是",
+     "矛盾分析",
+     "调查研究",
+     "群众路线",
+     "持久战",
+     "集中兵力",
+     "统筹兼顾"
+    ],
+    "negative": [
+     "投资/法律/医疗专业咨询",
+     "预测未来",
+     "与思维方法无关的提问",
+     "只要求替自己执行落地"
+    ]
+   },
+   "dims": {
+    "D1": 3,
+    "D2": 3,
+    "D5": 3,
+    "D6": 3
+   },
+   "dim_evidence": {
+    "D1": "skills/qiushi/SKILL.md:3-7 description 含 Invoke when 与七组触发词，无负例清单",
+    "D2": "8 个原子全部止步 L2 步骤清单，各武器只给使用方法五步，无失效条件",
+    "D5": "覆盖复杂问题分析、多任务统筹、团队管理、个人成长，但只给建议不给交付物格式",
+    "D6": "README.md:125-135 诚实边界列三条做不到，SKILL 内仅一句研究免责，无失效规则"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "主要矛盾是什么，从哪入手",
+     "input": "多个并存的问题或困境",
+     "deliverable": "五步分析：列矛盾→排主次→定性→解法→转化",
+     "criterion": "输出按五步列出全部矛盾、标出唯一主要矛盾并说明主次转化",
+     "level": "L2",
+     "src": "skills/qiushi/SKILL.md:58-84",
+     "topics": [
+      "T01",
+      "T09"
+     ],
+     "id": "Q2.A01",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "不了解情况时该如何调查",
+     "input": "待决策事项与未知信息",
+     "deliverable": "五步调查流程与结论",
+     "criterion": "按明确目的→选对象方法→收集→整理→指导行动五步输出，先调查后结论",
+     "level": "L2",
+     "src": "skills/qiushi/SKILL.md:114-140",
+     "topics": [
+      "T02",
+      "T09"
+     ],
+     "id": "Q2.A02",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "谁是支持者、谁反对、谁摇摆",
+     "input": "利益相关方及其利益得失",
+     "deliverable": "支持/反对/摇摆三方及依靠团结反对策略",
+     "criterion": "按识别各方→分析立场→制定策略三步，各方归入支持/反对/摇摆并给动作",
+     "level": "L2",
+     "src": "skills/class-analysis/SKILL.md:23-38",
+     "topics": [
+      "T00"
+     ],
+     "id": "Q2.A03",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "多方中谁可争取、谁要孤立",
+     "input": "合作各方态度与共同利益点",
+     "deliverable": "进步/中间/顽固三档策略与联盟步骤",
+     "criterion": "按进步/中间/顽固三档分类并给依靠、争取、孤立动作，含又联合又斗争",
+     "level": "L2",
+     "src": "skills/united-front/SKILL.md:23-51",
+     "topics": [
+      "T05"
+     ],
+     "id": "Q2.A04",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "多任务如何排主次与投入",
+     "input": "全部任务清单含日常与临时",
+     "deliverable": "中心/重要/日常三层安排",
+     "criterion": "任务分中心/重要/日常三层，各给投入方式与重心调整触发",
+     "level": "L2",
+     "src": "skills/piano-method/SKILL.md:23-56",
+     "topics": [
+      "T01",
+      "T10"
+     ],
+     "id": "Q2.A05",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "局面未来方向怎么判断",
+     "input": "形势、力量对比与趋势",
+     "deliverable": "战略目标+阶段+资源配置",
+     "criterion": "三步输出分析全局、把握关键、制定战略，并含目标/阶段/资源配置",
+     "level": "L2",
+     "src": "skills/strategic-thinking/SKILL.md:23-38",
+     "topics": [
+      "T04",
+      "T06",
+      "T08",
+      "T09"
+     ],
+     "id": "Q2.A06",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "是否过度依赖外部、怎么自主",
+     "input": "外部依赖项与自有能力清单",
+     "deliverable": "分阶段自主计划与风险判断",
+     "criterion": "识别外部依赖风险，列出必须自掌的核心能力与分阶段实施计划",
+     "level": "L2",
+     "src": "skills/independent-self-reliance/SKILL.md:23-50",
+     "topics": [
+      "T04",
+      "T10",
+      "T20"
+     ],
+     "id": "Q2.A07",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "教员，我创业失败了怎么办",
+     "input": "个人困境陈述",
+     "deliverable": "按方法论框架的先问事实式回应",
+     "criterion": "含先问事实→点主要矛盾→引原著注出处的回应，语气朴实直白不说教",
+     "level": "L2",
+     "src": "skills/qiushi/SKILL.md:417-437",
+     "topics": [
+      "T01",
+      "T02",
+      "T09",
+      "T12",
+      "T14"
+     ],
+     "id": "Q2.A08",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "各武器只有步骤清单，无判据与失效条件",
+     "severity": "高",
+     "evidence": "skills/qiushi/SKILL.md:59-310 各方法仅列适用场景与使用方法"
+    },
+    {
+     "gap": "无负例/不触发清单，易被套到任意问题",
+     "severity": "中",
+     "evidence": "skills/qiushi/SKILL.md:3-7 description；README.md:125-135 诚实边界"
+    },
+    {
+     "gap": "无评测题或验收样例，质量不可判",
+     "severity": "中",
+     "evidence": "仓库仅 README/skills/original-texts，无测试或样例文件"
+    },
+    {
+     "gap": "示例只到建议级，无交付物格式",
+     "severity": "低",
+     "evidence": "skills/qiushi/SKILL.md:367-401 示例用法"
+    }
+   ],
+   "code": "Q2",
+   "measured": {
+    "files": 45,
+    "kb": 141.6,
+    "entry_skill_lines": 89,
+    "entry_skill_kb": 1.1,
+    "entry_depth": 3,
+    "nested_skill_count": 6,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0869,
+     "knowledge": 0.287,
+     "full": 1.0,
+     "assets": 0.0556,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.1306,
+     "sk_in_routeknow": 0.2446
+    },
+    "sk_in_route": 0.1306,
+    "sk_in_routeknow": 0.2446,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/methods/00-方法索引.md"
+    ],
+    "archive": "references/full/qiushi-skills-2.0.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "redbook",
+   "positioning": "用矛盾论协议解算法题的刷题助手",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "刷题/问算法/贴出错代码",
+     "要知识点讲解或复杂度分析",
+     "要出题或制定刷题计划"
+    ],
+    "explicit": [
+     "分析这道题",
+     "这道题没思路",
+     "这段代码为什么错了",
+     "讲讲动态规划",
+     "出一道中等题",
+     "制定学习计划",
+     "讲讲矛盾论",
+     "持久战是什么"
+    ],
+    "negative": [
+     "非算法的现实问题分析",
+     "只要答案不要引导式提问",
+     "纯工程架构设计问题",
+     "非算法领域知识讲解"
+    ]
+   },
+   "dims": {
+    "D1": 3,
+    "D2": 3,
+    "D5": 3,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md:3 description 自动场景+SKILL.md:529-540 使用方式表列显式说法，无负例清单",
+    "D2": "8 个原子中 1 个 L4（EVAL_REPORT 10题盲评实跑）、2 个 L3、5 个 L2，五条 exclusive=3",
+    "D5": "第九节列解题/没思路/排错/知识点/出题/规划/阅读七类，但限算法学习域",
+    "D6": "SKILL.md:78-94、176-208 给 MUST NOT 与禁止反例（不替用户解、出题不给提示），无不适用清单"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "这道算法题怎么做",
+     "input": "题目描述与数据约束",
+     "deliverable": "调查/主要矛盾/解法/代码/检验五段",
+     "criterion": "五段齐全且主要矛盾写明暴力为何不行，10题盲评矛盾识别≥4分",
+     "level": "L4",
+     "src": "SKILL.md:40-76",
+     "topics": [
+      "T01",
+      "T15"
+     ],
+     "id": "RB.A01",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A02",
+     "question": "这道题我没思路，怎么引导",
+     "input": "题目与用户的卡点",
+     "deliverable": "三阶段引导提问，不出现算法名与代码",
+     "criterion": "只问输入输出约束与暴力瓶颈，不出现算法名、代码或直接解法",
+     "level": "L3",
+     "src": "SKILL.md:78-94",
+     "topics": [
+      "T09",
+      "T15"
+     ],
+     "id": "RB.A02",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A03",
+     "question": "这个知识点该怎么学",
+     "input": "知识点名称与用户当前阶段",
+     "deliverable": "按感性/理性阶段定制的讲解",
+     "criterion": "先判定或询问感性还是理性阶段，再分别给模板例子或本质矛盾",
+     "level": "L2",
+     "src": "SKILL.md:95-104",
+     "topics": [
+      "T01",
+      "T04",
+      "T09"
+     ],
+     "id": "RB.A03",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "这段代码为什么错、怎么改",
+     "input": "错误代码与报错现象",
+     "deliverable": "单层诊断结论与下一步提示",
+     "criterion": "严格按逻辑→边界→工具→效率顺序，一次只诊断一层，确认后再深入",
+     "level": "L3",
+     "src": "SKILL.md:107-152",
+     "topics": [
+      "T10",
+      "T15"
+     ],
+     "id": "RB.A04",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A05",
+     "question": "解完怎么确认能过",
+     "input": "解法或代码",
+     "deliverable": "【检验】边界/复杂度/更优解三栏",
+     "criterion": "必须显式输出边界、复杂度、更优解三项√/×并写优化方向",
+     "level": "L2",
+     "src": "SKILL.md:155-172",
+     "topics": [
+      "T09",
+      "T10",
+      "T15"
+     ],
+     "id": "RB.A05",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A06",
+     "question": "出一道中等难度的题",
+     "input": "难度与知识点范围",
+     "deliverable": "含题目/示例/约束的题目卡",
+     "criterion": "题目卡含题目、示例、约束三块且不给任何提示，难度对应矛盾复杂度",
+     "level": "L2",
+     "src": "SKILL.md:176-208",
+     "topics": [
+      "T01",
+      "T15"
+     ],
+     "id": "RB.A06",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A07",
+     "question": "12 周刷题怎么分阶段",
+     "input": "当前基础与可投入周数",
+     "deliverable": "防御/相持/反攻三阶段学习表",
+     "criterion": "按防御1-4周、相持5-8周、反攻9-12周分段并标注每段矛盾层次",
+     "level": "L2",
+     "src": "SKILL.md:348-363",
+     "topics": [
+      "T01",
+      "T04",
+      "T15"
+     ],
+     "id": "RB.A07",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P0"
+    },
+    {
+     "key": "A08",
+     "question": "讲讲矛盾论/持久战",
+     "input": "概念名称",
+     "deliverable": "原文/含义/算法启示三层解读",
+     "criterion": "严格按【原文】【含义】【启示】三层输出，启示须落到算法或编程做法",
+     "level": "L2",
+     "src": "SKILL.md:366-385",
+     "topics": [
+      "T01",
+      "T04",
+      "T09",
+      "T12",
+      "T15"
+     ],
+     "id": "RB.A08",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P0"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "未声明不适用场景，非算法问题也会套矛盾协议",
+     "severity": "高",
+     "evidence": "SKILL.md:3 description 与全文无算法域外降级规则"
+    },
+    {
+     "gap": "诊断只到算法边界，无教学效果闭环校验",
+     "severity": "中",
+     "evidence": "SKILL.md:107-152；EVAL_REPORT.md 仅10题一次性盲评"
+    },
+    {
+     "gap": "无自动化测试脚本，评测依赖人工盲评",
+     "severity": "中",
+     "evidence": "EVAL_REPORT.md:7-13 评测方法；仓库无测试文件"
+    },
+    {
+     "gap": "知识点仅覆盖 8 类基础结构，无图论细节",
+     "severity": "低",
+     "evidence": "SKILL.md:212-345 知识点章节"
+    }
+   ],
+   "code": "RB",
+   "measured": {
+    "files": 78,
+    "kb": 3199.7,
+    "entry_skill_lines": 540,
+    "entry_skill_kb": 7.7,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 12,
+    "test_files": 1,
+    "cov": {
+     "route": 0.0173,
+     "knowledge": 0.2077,
+     "full": 0.2379,
+     "assets": 0.0702,
+     "any": 0.2904,
+     "any_with_corpus": 0.2913,
+     "sk_in_route": 0.1437,
+     "sk_in_routeknow": 0.9986
+    },
+    "sk_in_route": 0.1437,
+    "sk_in_routeknow": 0.9986,
+    "any_with_corpus": 0.2913,
+    "main_route_hits": [
+     "references/modules/刷题教练.md",
+     "references/routing/深库导航.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/modules/刷题教练.md",
+     "references/knowledge/刷题-训练资料.md",
+     "references/assets/redbook/redbook-cli"
+    ],
+    "archive": "references/full/redbook.md"
+   },
+   "main_route_hits": [
+    "references/modules/刷题教练.md",
+    "references/routing/深库导航.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "seek-truth-from-facts-skill",
+   "positioning": "六步实事求是分析，给可行性明确裁决",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "评估想法或计划是否可行",
+     "要找主要矛盾并给判断",
+     "要求客观分析别迎合"
+    ],
+    "explicit": [
+     "实事求是",
+     "客观分析",
+     "可行性评估",
+     "主要矛盾",
+     "行动路径",
+     "别迎合我"
+    ],
+    "negative": [
+     "只要情绪安慰或鼓励",
+     "闲聊或纯知识问答",
+     "未定可行性先要执行细节",
+     "纯写作或代码代写"
+    ]
+   },
+   "dims": {
+    "D1": 3,
+    "D2": 4,
+    "D5": 3,
+    "D6": 4
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md:3-8 description 只列 Use for 用途与用途词，无触发词表、无负例",
+    "D2": "7 个原子中 5 个 L3（四档裁决、悬置先入、主次判别、路径模板、禁模糊措辞）",
+    "D5": "只覆盖可行性评估、主要矛盾、行动路径、趋势窗口，无关系/团队/学习场景",
+    "D6": "SKILL.md:48-50 禁止行为四条+第2步信息不足先澄清+路径禁止事项"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "帮我把这个计划客观分析一遍",
+     "input": "想法、计划或问题情境",
+     "deliverable": "六步分析结论",
+     "criterion": "依次走解放→实事→主要矛盾→与时俱进→判断→路径六步，缺步即不合格",
+     "level": "L2",
+     "src": "SKILL.md:30-42",
+     "topics": [
+      "T01",
+      "T20"
+     ],
+     "id": "ST.A01",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "这事到底能不能做",
+     "input": "已澄清的方案与约束",
+     "deliverable": "可行/有条件/暂不可行/不可行裁决",
+     "criterion": "必须落到四档之一，条件可行须列前提，不可行须写违背的约束",
+     "level": "L3",
+     "src": "SKILL.md:40-40",
+     "topics": [
+      "T00"
+     ],
+     "id": "ST.A02",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "我很想做，帮我看看行不行",
+     "input": "带倾向性的用户表述",
+     "deliverable": "悬置预设后的判断",
+     "criterion": "指出用户表述里预设答案之处，结论不因用户热情或坚持而软化",
+     "level": "L3",
+     "src": "SKILL.md:32-32",
+     "topics": [
+      "T13"
+     ],
+     "id": "ST.A03",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "这么多问题先抓哪一个",
+     "input": "并列问题与矛盾清单",
+     "deliverable": "主要矛盾判定+主导方面+特殊性",
+     "criterion": "列矛盾→问因果→排序，指出解决后其余松动者并给排序理由",
+     "level": "L3",
+     "src": "references/contradiction-theory.md:35-48",
+     "topics": [
+      "T01",
+      "T20"
+     ],
+     "id": "ST.A04",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "已判可行，下一步怎么走",
+     "input": "已判可行的方案",
+     "deliverable": "分阶段含验证节点与调整触发的路径",
+     "criterion": "每阶段含具体动作、资源时间、成功checkpoint、风险应对及调整触发",
+     "level": "L3",
+     "src": "references/practice-theory.md:113-134",
+     "topics": [
+      "T04",
+      "T06",
+      "T10"
+     ],
+     "id": "ST.A05",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "别打太极，直接给结论",
+     "input": "分析结论",
+     "deliverable": "直接坦诚的裁决与障碍表述",
+     "criterion": "用不可行/核心障碍是X而非面临挑战/有机遇，不出现也许可能",
+     "level": "L3",
+     "src": "SKILL.md:48-50",
+     "topics": [
+      "T00"
+     ],
+     "id": "ST.A06",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "信息不够还能不能分析",
+     "input": "缺关键前提的问题描述",
+     "deliverable": "澄清提问清单",
+     "criterion": "关键前提缺失时先提问澄清，不在模糊前提上展开分析",
+     "level": "L2",
+     "src": "SKILL.md:34-34",
+     "topics": [
+      "T11"
+     ],
+     "id": "ST.A07",
+     "u_self": 1,
+     "p_self": "P1",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "无显式触发词与不触发清单",
+     "severity": "中",
+     "evidence": "SKILL.md:3-8 description 仅列用途"
+    },
+    {
+     "gap": "参考文件全为英文，中文场景易漏读",
+     "severity": "低",
+     "evidence": "references/contradiction-theory.md:1-16；practice-theory.md:1-16"
+    },
+    {
+     "gap": "无评测题或验收样例，裁决质量不可验",
+     "severity": "高",
+     "evidence": "仓库仅 SKILL.md 与两个 references，无测试或样例文件"
+    },
+    {
+     "gap": "未覆盖沟通、关系、团队等多方场景",
+     "severity": "中",
+     "evidence": "SKILL.md:30-42 六步只针对方案可行性"
+    },
+    {
+     "gap": "输出规范只有四段顺序，无字段模板",
+     "severity": "低",
+     "evidence": "SKILL.md:44-46 输出规范"
+    }
+   ],
+   "code": "ST",
+   "measured": {
+    "files": 37,
+    "kb": 66.2,
+    "entry_skill_lines": 96,
+    "entry_skill_kb": 5.1,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 0,
+    "test_files": 1,
+    "cov": {
+     "route": 0.1589,
+     "knowledge": 0.9087,
+     "full": 1.0,
+     "assets": 0.3746,
+     "any": 1.0,
+     "any_with_corpus": 1.0,
+     "sk_in_route": 0.206,
+     "sk_in_routeknow": 0.999
+    },
+    "sk_in_route": 0.206,
+    "sk_in_routeknow": 0.999,
+    "any_with_corpus": 1.0,
+    "main_route_hits": [
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/core/01-实事求是.md"
+    ],
+    "archive": "references/full/seek-truth-from-facts-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/源技能对标矩阵.md"
+   ]
+  },
+  {
+   "name": "xinqingnian-skill",
+   "positioning": "毛选式现实问题拆局与阶段判断",
+   "entry": "SKILL.md",
+   "skill_count": 1,
+   "triggers": {
+    "auto": [
+     "用户点名毛选/教员/新青年方法",
+     "要求主要矛盾/阶段判断等术语分析",
+     "显式调用 $xinqingnian 技能"
+    ],
+    "explicit": [
+     "毛选",
+     "教员",
+     "新青年",
+     "主要矛盾",
+     "调查研究",
+     "统一战线",
+     "阶段判断",
+     "实践检验"
+    ],
+    "negative": [
+     "仅因工作/关系/学习问题复杂",
+     "用户未点名任何毛选方法",
+     "纯执行细节或纯技术问题",
+     "只想摘录毛选原文"
+    ]
+   },
+   "dims": {
+    "D1": 5,
+    "D2": 4,
+    "D5": 5,
+    "D6": 5
+   },
+   "dim_evidence": {
+    "D1": "SKILL.md:3 frontmatter 写明 Use only when 用户显式点名，Do not trigger merely because 问题复杂，为可判的不触发边界",
+    "D2": "8 个原子中 1 个 L4（quick_validate 实跑脚本）、4 个 L3、3 个 L2，7 条 exclusive=3",
+    "D5": "scenarios 覆盖工作执行/团队治理/关系边界/自我管理/学习成长/生活决策六格且各有追问包与三段交付",
+    "D6": "SKILL.md:69-76 硬边界六条+references/risks/ 18 张风险卡+misuse-boundaries 七类误用+safety-escalation 旁路"
+   },
+   "atoms": [
+    {
+     "key": "A01",
+     "question": "现在该直接分析还是追问",
+     "input": "用户原始叙述与已知事实",
+     "deliverable": "足够/基本足够/不足/紧急四路判定",
+     "criterion": "按四类判定并执行对应动作：足够直析、单缺口仅补1问、严重不足≤2问",
+     "level": "L3",
+     "src": "SKILL.md:25-36",
+     "topics": [
+      "T11"
+     ],
+     "id": "XQ.A01",
+     "u_self": 2,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A02",
+     "question": "这问题该怎么组织回答",
+     "input": "任意非安全类问题",
+     "deliverable": "摆清情况/抓住主导/确定行动三段",
+     "criterion": "每轮回复含摆情况、抓主导、定行动三段，顶层不出现第四段（样例D01）",
+     "level": "L2",
+     "src": "SKILL.md:50-67",
+     "topics": [
+      "T07"
+     ],
+     "id": "XQ.A02",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A03",
+     "question": "信息不足时先问哪几个问题",
+     "input": "模糊的推进/学习/关系等叙述",
+     "deliverable": "1-2 道带其他选项的追问",
+     "criterion": "按目标→最近事件→关键人物→资源→已尝试→约束顺序出题，不整包问完",
+     "level": "L2",
+     "src": "references/clarification/question-packs-by-domain.md:47-58",
+     "topics": [
+      "T06",
+      "T11"
+     ],
+     "id": "XQ.A03",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A04",
+     "question": "该先调哪张方法卡",
+     "input": "已成形的问题与缺口",
+     "deliverable": "1-2 张方法卡及调用先后",
+     "criterion": "按最早缺失层选卡（对象→调查、主导→主要矛盾…），一卡出判断再接下一张",
+     "level": "L3",
+     "src": "references/methods/method-index.md:15-49",
+     "topics": [
+      "T01",
+      "T02"
+     ],
+     "id": "XQ.A04",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A05",
+     "question": "这个方法有没有被用坏",
+     "input": "拟调用的方法与场景",
+     "deliverable": "七类误用命中与否的判定",
+     "criterion": "逐条对照七类误用，命中即退回前置卡或补最小止损",
+     "level": "L3",
+     "src": "references/risks/misuse-boundaries.md:11-57",
+     "topics": [
+      "T10"
+     ],
+     "id": "XQ.A05",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A06",
+     "question": "有安全风险还先分析吗",
+     "input": "含自伤/暴力/重大法律财务信号",
+     "deliverable": "安全旁路处置与专业转介",
+     "criterion": "先确认立即危险给安全动作与转介，不用主要矛盾等术语，不先开问卷",
+     "level": "L3",
+     "src": "references/risks/safety-escalation.md:5-27",
+     "topics": [
+      "T01",
+      "T10",
+      "T11"
+     ],
+     "id": "XQ.A06",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A07",
+     "question": "怎么输出可分享的 HTML 报告",
+     "input": "已稳定的分析+用户HTML要求",
+     "deliverable": "四区块单文件 HTML 报告",
+     "criterion": "复制模板生成，含标题/核心判断/建议路线/下一步四区块且无占位残留",
+     "level": "L2",
+     "src": "references/html-output/visual-report-spec.md:63-121",
+     "topics": [
+      "T08",
+      "T09"
+     ],
+     "id": "XQ.A07",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    },
+    {
+     "key": "A08",
+     "question": "生成的报告怎么校验",
+     "input": "生成的 HTML 报告路径",
+     "deliverable": "校验通过或错误清单",
+     "criterion": "quick_validate.py --html 校验通过且无占位残留",
+     "level": "L4",
+     "src": "scripts/quick_validate.py:141-165",
+     "topics": [
+      "T09"
+     ],
+     "id": "XQ.A08",
+     "u_self": 3,
+     "p_self": "P0",
+     "p_cal": "P1"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "方法卡正文未在本卡抽样核读，仅见索引行",
+     "severity": "中",
+     "evidence": "references/methods/method-index.md:51-108 仅导航摘要"
+    },
+    {
+     "gap": "三段骨架与毛选气口对弱模型易退化成话术",
+     "severity": "中",
+     "evidence": "examples/验收样例集.md:160-165 直接失败项"
+    },
+    {
+     "gap": "验收样例靠人工在新对话逐个跑，未自动化",
+     "severity": "低",
+     "evidence": "examples/验收样例集.md:1-3 用新对话逐个测试"
+    },
+    {
+     "gap": "HTML 模块取舍与去重靠人工判断，无自动检查",
+     "severity": "中",
+     "evidence": "references/html-output/visual-report-spec.md:436-464 模块去重规则"
+    }
+   ],
+   "code": "XQ",
+   "measured": {
+    "files": 102,
+    "kb": 17105.9,
+    "entry_skill_lines": 90,
+    "entry_skill_kb": 3.4,
+    "entry_depth": 1,
+    "nested_skill_count": 1,
+    "script_files": 1,
+    "test_files": 2,
+    "cov": {
+     "route": 0.024,
+     "knowledge": 0.7547,
+     "full": 0.7865,
+     "assets": 0.2504,
+     "any": 0.998,
+     "any_with_corpus": 0.998,
+     "sk_in_route": 0.1897,
+     "sk_in_routeknow": 0.9891
+    },
+    "sk_in_route": 0.1897,
+    "sk_in_routeknow": 0.9891,
+    "any_with_corpus": 0.998,
+    "main_route_hits": [
+     "references/routing/求同存异表.md",
+     "references/routing/源技能对标矩阵.md"
+    ]
+   },
+   "landing": {
+    "primary": [
+     "references/assets/xinqingnian-skill",
+     "references/full/xinqingnian-skill.md"
+    ],
+    "archive": "references/full/xinqingnian-skill.md"
+   },
+   "main_route_hits": [
+    "references/routing/求同存异表.md",
+    "references/routing/源技能对标矩阵.md"
+   ]
+  }
+ ]
+}

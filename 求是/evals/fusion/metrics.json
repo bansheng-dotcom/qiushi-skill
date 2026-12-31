@@ -1,0 +1,1304 @@
+{
+ "version": "2.7.0",
+ "params": {
+  "k": 5,
+  "sample": 20000,
+  "seed": 20261231,
+  "text_ext": [
+   ".csv",
+   ".html",
+   ".js",
+   ".json",
+   ".jsonl",
+   ".md",
+   ".mjs",
+   ".ps1",
+   ".py",
+   ".sh",
+   ".ts",
+   ".tsv",
+   ".tsx",
+   ".txt",
+   ".xml",
+   ".yaml",
+   ".yml"
+  ]
+ },
+ "budget": {
+  "skill_md_lines": 357,
+  "lines_max": 400,
+  "lines_ratio": 0.892,
+  "skill_md_bytes": 32094,
+  "bytes_max": 40960,
+  "bytes_ratio": 0.784,
+  "ok": true
+ },
+ "pointers": {
+  "cross-disciplinary-models": {
+   "main_route_hits": 3,
+   "landing_missing": [],
+   "ok": true
+  },
+  "karl-marx-skill": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "karlmarx-skill": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mao-chiang-wisdom-skills": {
+   "main_route_hits": 2,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mao-dialectics-skill": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mao-selected-works-skill": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mao-situation-coach": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mao-skill-chinapathbreaker": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mao-skill": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "Mao-thought-Skill": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mao-zedong-perspective": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mao-zedong-skill-full": {
+   "main_route_hits": 2,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mao-zedong-wisdom": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "Maoxuan-Changzheng": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "maoxuan-Numberreport": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "maoxuan-product-agent": {
+   "main_route_hits": 2,
+   "landing_missing": [],
+   "ok": true
+  },
+  "maoxuan-skill-tocekuma": {
+   "main_route_hits": 2,
+   "landing_missing": [],
+   "ok": true
+  },
+  "maoxuan-skill": {
+   "main_route_hits": 2,
+   "landing_missing": [],
+   "ok": true
+  },
+  "maoxuanwisdom": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "MaoZeDongAnthology": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "mindwiki-skills": {
+   "main_route_hits": 2,
+   "landing_missing": [],
+   "ok": true
+  },
+  "MZT-analysis-skill": {
+   "main_route_hits": 2,
+   "landing_missing": [],
+   "ok": true
+  },
+  "qiushi-skill": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "qiushi-skills-2.0": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "redbook": {
+   "main_route_hits": 3,
+   "landing_missing": [],
+   "ok": true
+  },
+  "seek-truth-from-facts-skill": {
+   "main_route_hits": 1,
+   "landing_missing": [],
+   "ok": true
+  },
+  "xinqingnian-skill": {
+   "main_route_hits": 2,
+   "landing_missing": [],
+   "ok": true
+  }
+ },
+ "duplicates_alias": {
+  "alias": {
+   "xinqingnian-maoxuan-skill": "xinqingnian-skill"
+  },
+  "auto_detected": [
+   [
+    "xinqingnian-maoxuan-skill",
+    "xinqingnian-skill",
+    78,
+    0.963
+   ]
+  ]
+ },
+ "template_hashes": {
+  "shared_by_ge_10_sources": 18,
+  "total_hashes": 2555
+ },
+ "overlap_pairs_excl_template": [
+  {
+   "a": "MaoZeDongAnthology",
+   "b": "maoxuan-Numberreport",
+   "shared_files": 153,
+   "containment_min": 0.624
+  },
+  {
+   "a": "MaoZeDongAnthology",
+   "b": "seek-truth-from-facts-skill",
+   "shared_files": 2,
+   "containment_min": 0.111
+  },
+  {
+   "a": "maoxuan-Numberreport",
+   "b": "seek-truth-from-facts-skill",
+   "shared_files": 2,
+   "containment_min": 0.111
+  },
+  {
+   "a": "mindwiki-skills",
+   "b": "seek-truth-from-facts-skill",
+   "shared_files": 2,
+   "containment_min": 0.111
+  },
+  {
+   "a": "karlmarx-skill",
+   "b": "maoxuan-skill",
+   "shared_files": 1,
+   "containment_min": 0.059
+  },
+  {
+   "a": "mao-selected-works-skill",
+   "b": "maoxuan-skill",
+   "shared_files": 1,
+   "containment_min": 0.059
+  },
+  {
+   "a": "mao-zedong-perspective",
+   "b": "maoxuan-skill",
+   "shared_files": 1,
+   "containment_min": 0.059
+  },
+  {
+   "a": "maoxuan-skill",
+   "b": "maoxuan-skill-tocekuma",
+   "shared_files": 1,
+   "containment_min": 0.059
+  },
+  {
+   "a": "maoxuan-skill",
+   "b": "seek-truth-from-facts-skill",
+   "shared_files": 1,
+   "containment_min": 0.059
+  },
+  {
+   "a": "MaoZeDongAnthology",
+   "b": "mindwiki-skills",
+   "shared_files": 2,
+   "containment_min": 0.056
+  },
+  {
+   "a": "karlmarx-skill",
+   "b": "seek-truth-from-facts-skill",
+   "shared_files": 1,
+   "containment_min": 0.056
+  },
+  {
+   "a": "mao-selected-works-skill",
+   "b": "seek-truth-from-facts-skill",
+   "shared_files": 1,
+   "containment_min": 0.056
+  },
+  {
+   "a": "mao-zedong-perspective",
+   "b": "seek-truth-from-facts-skill",
+   "shared_files": 1,
+   "containment_min": 0.056
+  },
+  {
+   "a": "maoxuan-Numberreport",
+   "b": "mindwiki-skills",
+   "shared_files": 2,
+   "containment_min": 0.056
+  },
+  {
+   "a": "maoxuan-skill-tocekuma",
+   "b": "seek-truth-from-facts-skill",
+   "shared_files": 1,
+   "containment_min": 0.056
+  }
+ ],
+ "layers": {
+  "route": 143788,
+  "knowledge": 1413942,
+  "full": 1566512,
+  "assets": 98166,
+  "corpus": 1497762,
+  "route+knowledge": 1529255,
+  "any": 2201616,
+  "any+corpus": 3128096
+ },
+ "layer_files": {
+  "route": 63,
+  "knowledge": 36,
+  "full": 28,
+  "assets": 98,
+  "corpus": 403
+ },
+ "coverage": {
+  "cross-disciplinary-models": {
+   "text_5gram": 122259,
+   "route": 0.0969,
+   "knowledge": 0.5262,
+   "full": 0.8547,
+   "assets": 0.2079,
+   "any": 0.9575,
+   "any+corpus": 0.9575,
+   "skill_md_in_route": 0.4553,
+   "skill_md_in_route+knowledge": 0.4947
+  },
+  "karl-marx-skill": {
+   "text_5gram": 26924,
+   "route": 0.0485,
+   "knowledge": 0.6969,
+   "full": 1.0,
+   "assets": 0.1242,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.0218,
+   "skill_md_in_route+knowledge": 0.999
+  },
+  "karlmarx-skill": {
+   "text_5gram": 35563,
+   "route": 0.0708,
+   "knowledge": 0.8188,
+   "full": 0.996,
+   "assets": 0.2584,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.1956,
+   "skill_md_in_route+knowledge": 0.9992
+  },
+  "mao-chiang-wisdom-skills": {
+   "text_5gram": 173213,
+   "route": 0.0277,
+   "knowledge": 0.5356,
+   "full": 0.8928,
+   "assets": 0.1066,
+   "any": 0.9123,
+   "any+corpus": 0.9134,
+   "skill_md_in_route": 0.0714,
+   "skill_md_in_route+knowledge": 1.0
+  },
+  "mao-dialectics-skill": {
+   "text_5gram": 13508,
+   "route": 0.1062,
+   "knowledge": 0.1435,
+   "full": 0.8747,
+   "assets": 0.0392,
+   "any": 0.8772,
+   "any+corpus": 0.8777,
+   "skill_md_in_route": 0.1879,
+   "skill_md_in_route+knowledge": 0.2612
+  },
+  "mao-selected-works-skill": {
+   "text_5gram": 112999,
+   "route": 0.1071,
+   "knowledge": 0.1398,
+   "full": 1.0,
+   "assets": 0.0197,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.5302,
+   "skill_md_in_route+knowledge": 0.6024
+  },
+  "mao-situation-coach": {
+   "text_5gram": 55881,
+   "route": 0.0373,
+   "knowledge": 0.7296,
+   "full": 0.9836,
+   "assets": 0.1079,
+   "any": 0.9912,
+   "any+corpus": 0.9912,
+   "skill_md_in_route": 0.0768,
+   "skill_md_in_route+knowledge": 0.9985
+  },
+  "mao-skill-chinapathbreaker": {
+   "text_5gram": 1436445,
+   "route": 0.008,
+   "knowledge": 0.3851,
+   "full": 0.1633,
+   "assets": 0.0018,
+   "any": 0.4692,
+   "any+corpus": 0.9971,
+   "skill_md_in_route": 0.4508,
+   "skill_md_in_route+knowledge": 0.5666
+  },
+  "mao-skill": {
+   "text_5gram": 697512,
+   "route": 0.0092,
+   "knowledge": 0.7954,
+   "full": 0.2597,
+   "assets": 0.0455,
+   "any": 0.9316,
+   "any+corpus": 0.9319,
+   "skill_md_in_route": 0.1478,
+   "skill_md_in_route+knowledge": 0.2654
+  },
+  "Mao-thought-Skill": {
+   "text_5gram": 7418,
+   "route": 0.1068,
+   "knowledge": 0.9867,
+   "full": 1.0,
+   "assets": 0.0584,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.2167,
+   "skill_md_in_route+knowledge": 0.9936
+  },
+  "mao-zedong-perspective": {
+   "text_5gram": 11728,
+   "route": 0.0635,
+   "knowledge": 0.6716,
+   "full": 1.0,
+   "assets": 0.0537,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.1038,
+   "skill_md_in_route+knowledge": 0.9938
+  },
+  "mao-zedong-skill-full": {
+   "text_5gram": 490279,
+   "route": 0.016,
+   "knowledge": 0.9717,
+   "full": 0.9846,
+   "assets": 0.0067,
+   "any": 0.9856,
+   "any+corpus": 0.9857,
+   "skill_md_in_route": 0.2415,
+   "skill_md_in_route+knowledge": 0.9951
+  },
+  "mao-zedong-wisdom": {
+   "text_5gram": 2643,
+   "route": 0.1907,
+   "knowledge": 0.8392,
+   "full": 1.0,
+   "assets": 0.118,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.2175,
+   "skill_md_in_route+knowledge": 0.9943
+  },
+  "Maoxuan-Changzheng": {
+   "text_5gram": 118503,
+   "route": 0.029,
+   "knowledge": 0.1119,
+   "full": 0.8072,
+   "assets": 0.1004,
+   "any": 0.8353,
+   "any+corpus": 0.8357,
+   "skill_md_in_route": 0.201,
+   "skill_md_in_route+knowledge": 0.3254
+  },
+  "maoxuan-Numberreport": {
+   "text_5gram": 914836,
+   "route": 0.0046,
+   "knowledge": 0.5699,
+   "full": 0.1302,
+   "assets": 0.0008,
+   "any": 0.5926,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.2348,
+   "skill_md_in_route+knowledge": 0.972
+  },
+  "maoxuan-product-agent": {
+   "text_5gram": 66793,
+   "route": 0.0475,
+   "knowledge": 0.3034,
+   "full": 0.6331,
+   "assets": 0.4936,
+   "any": 0.9035,
+   "any+corpus": 0.9036,
+   "skill_md_in_route": 0.4384,
+   "skill_md_in_route+knowledge": 0.5033
+  },
+  "maoxuan-skill-tocekuma": {
+   "text_5gram": 28730,
+   "route": 0.0659,
+   "knowledge": 0.9628,
+   "full": 1.0,
+   "assets": 0.0192,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.1854,
+   "skill_md_in_route+knowledge": 0.9995
+  },
+  "maoxuan-skill": {
+   "text_5gram": 13444,
+   "route": 0.0927,
+   "knowledge": 0.8244,
+   "full": 1.0,
+   "assets": 0.0406,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.1347,
+   "skill_md_in_route+knowledge": 0.9883
+  },
+  "maoxuanwisdom": {
+   "text_5gram": 90317,
+   "route": 0.0682,
+   "knowledge": 0.6937,
+   "full": 0.9709,
+   "assets": 0.0188,
+   "any": 0.9922,
+   "any+corpus": 0.9933,
+   "skill_md_in_route": 0.2109,
+   "skill_md_in_route+knowledge": 0.368
+  },
+  "MaoZeDongAnthology": {
+   "text_5gram": 881702,
+   "route": 0.0034,
+   "knowledge": 0.597,
+   "full": 0.1353,
+   "assets": 0.001,
+   "any": 0.6232,
+   "any+corpus": 1.0,
+   "skill_md_in_route": null,
+   "skill_md_in_route+knowledge": null
+  },
+  "mindwiki-skills": {
+   "text_5gram": 19783,
+   "route": 0.0871,
+   "knowledge": 0.7829,
+   "full": 1.0,
+   "assets": 0.0413,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.3673,
+   "skill_md_in_route+knowledge": 0.9961
+  },
+  "MZT-analysis-skill": {
+   "text_5gram": 966544,
+   "route": 0.024,
+   "knowledge": 0.5394,
+   "full": 0.1734,
+   "assets": 0.0055,
+   "any": 0.606,
+   "any+corpus": 0.9517,
+   "skill_md_in_route": 0.3727,
+   "skill_md_in_route+knowledge": 0.4116
+  },
+  "qiushi-skill": {
+   "text_5gram": 39756,
+   "route": 0.0725,
+   "knowledge": 0.2956,
+   "full": 0.793,
+   "assets": 0.2099,
+   "any": 0.8407,
+   "any+corpus": 0.8408,
+   "skill_md_in_route": 0.4234,
+   "skill_md_in_route+knowledge": 0.5422
+  },
+  "qiushi-skills-2.0": {
+   "text_5gram": 17748,
+   "route": 0.0869,
+   "knowledge": 0.287,
+   "full": 1.0,
+   "assets": 0.0556,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.1306,
+   "skill_md_in_route+knowledge": 0.2446
+  },
+  "redbook": {
+   "text_5gram": 223930,
+   "route": 0.0173,
+   "knowledge": 0.2077,
+   "full": 0.2379,
+   "assets": 0.0702,
+   "any": 0.2904,
+   "any+corpus": 0.2913,
+   "skill_md_in_route": 0.1437,
+   "skill_md_in_route+knowledge": 0.9986
+  },
+  "seek-truth-from-facts-skill": {
+   "text_5gram": 8422,
+   "route": 0.1589,
+   "knowledge": 0.9087,
+   "full": 1.0,
+   "assets": 0.3746,
+   "any": 1.0,
+   "any+corpus": 1.0,
+   "skill_md_in_route": 0.206,
+   "skill_md_in_route+knowledge": 0.999
+  },
+  "xinqingnian-skill": {
+   "text_5gram": 80162,
+   "route": 0.024,
+   "knowledge": 0.7547,
+   "full": 0.7865,
+   "assets": 0.2504,
+   "any": 0.998,
+   "any+corpus": 0.998,
+   "skill_md_in_route": 0.1897,
+   "skill_md_in_route+knowledge": 0.9891
+  }
+ },
+ "residual_files": {
+  "cross-disciplinary-models": [
+   {
+    "file": "test/output.js",
+    "kb": 2.8,
+    "coverage": 0.486,
+    "shingles": 897,
+    "ext": ".js"
+   },
+   {
+    "file": "test/engine.js",
+    "kb": 6.0,
+    "coverage": 0.546,
+    "shingles": 1809,
+    "ext": ".js"
+   },
+   {
+    "file": "test/recommend.js",
+    "kb": 3.3,
+    "coverage": 0.613,
+    "shingles": 1275,
+    "ext": ".js"
+   },
+   {
+    "file": "test/review.js",
+    "kb": 4.7,
+    "coverage": 0.648,
+    "shingles": 1755,
+    "ext": ".js"
+   },
+   {
+    "file": "test/mcp.js",
+    "kb": 6.9,
+    "coverage": 0.659,
+    "shingles": 2341,
+    "ext": ".js"
+   },
+   {
+    "file": "test/check.js",
+    "kb": 3.1,
+    "coverage": 0.673,
+    "shingles": 1065,
+    "ext": ".js"
+   },
+   {
+    "file": "test/extensions.js",
+    "kb": 4.6,
+    "coverage": 0.721,
+    "shingles": 1330,
+    "ext": ".js"
+   },
+   {
+    "file": "test/map.js",
+    "kb": 4.1,
+    "coverage": 0.721,
+    "shingles": 1640,
+    "ext": ".js"
+   },
+   {
+    "file": "test/benchmark.js",
+    "kb": 3.5,
+    "coverage": 0.731,
+    "shingles": 1430,
+    "ext": ".js"
+   },
+   {
+    "file": "test/models.js",
+    "kb": 4.0,
+    "coverage": 0.749,
+    "shingles": 1408,
+    "ext": ".js"
+   },
+   {
+    "file": "test/recommend-cli.js",
+    "kb": 2.9,
+    "coverage": 0.753,
+    "shingles": 1208,
+    "ext": ".js"
+   },
+   {
+    "file": "test/engine-cli.js",
+    "kb": 1.4,
+    "coverage": 0.765,
+    "shingles": 537,
+    "ext": ".js"
+   },
+   {
+    "file": "test/install.js",
+    "kb": 4.2,
+    "coverage": 0.771,
+    "shingles": 1490,
+    "ext": ".js"
+   },
+   {
+    "file": "test/sdk.js",
+    "kb": 3.8,
+    "coverage": 0.778,
+    "shingles": 1151,
+    "ext": ".js"
+   },
+   {
+    "file": "index.js",
+    "kb": 1.7,
+    "coverage": 0.822,
+    "shingles": 768,
+    "ext": ".js"
+   }
+  ],
+  "mao-chiang-wisdom-skills": [
+   {
+    "file": "evaluations/mao-zedong/dilogue_test_opus4.6.md",
+    "kb": 60.2,
+    "coverage": 0.142,
+    "shingles": 17734,
+    "ext": ".md"
+   },
+   {
+    "file": "tests/test_debate_arena.py",
+    "kb": 6.0,
+    "coverage": 0.833,
+    "shingles": 1417,
+    "ext": ".py"
+   }
+  ],
+  "mao-dialectics-skill": [
+   {
+    "file": "evals/evals.json",
+    "kb": 9.2,
+    "coverage": 0.29,
+    "shingles": 2328,
+    "ext": ".json"
+   }
+  ],
+  "mao-skill": [
+   {
+    "file": "internal/reports/concept_relations/concept_cooccurrence.json",
+    "kb": 5.4,
+    "coverage": 0.073,
+    "shingles": 618,
+    "ext": ".json"
+   },
+   {
+    "file": "internal/testing/user_test_plan.md",
+    "kb": 6.5,
+    "coverage": 0.157,
+    "shingles": 1729,
+    "ext": ".md"
+   },
+   {
+    "file": "internal/tests/test_reports/optimization_comparison_20260409.md",
+    "kb": 2.3,
+    "coverage": 0.169,
+    "shingles": 510,
+    "ext": ".md"
+   },
+   {
+    "file": "internal/reports/concept_relations/concept_relation_analysis_report.md",
+    "kb": 3.9,
+    "coverage": 0.18,
+    "shingles": 1138,
+    "ext": ".md"
+   },
+   {
+    "file": "internal/reports/concept_relations/concept_graph_stats.json",
+    "kb": 1.3,
+    "coverage": 0.188,
+    "shingles": 458,
+    "ext": ".json"
+   },
+   {
+    "file": "internal/tests/test_reports/optimization_comparison_20260408.md",
+    "kb": 1.8,
+    "coverage": 0.194,
+    "shingles": 448,
+    "ext": ".md"
+   },
+   {
+    "file": "internal/testing/test_tasks.md",
+    "kb": 7.2,
+    "coverage": 0.211,
+    "shingles": 1634,
+    "ext": ".md"
+   },
+   {
+    "file": "internal/testing/user_test_cases.md",
+    "kb": 4.4,
+    "coverage": 0.221,
+    "shingles": 1112,
+    "ext": ".md"
+   },
+   {
+    "file": "internal/reports/concept_relations/basic_concept_stats.json",
+    "kb": 3.6,
+    "coverage": 0.235,
+    "shingles": 737,
+    "ext": ".json"
+   },
+   {
+    "file": "internal/reports/concept_relations/concept_categories.json",
+    "kb": 1.9,
+    "coverage": 0.252,
+    "shingles": 322,
+    "ext": ".json"
+   },
+   {
+    "file": "internal/tests/performance_results/performance_benchmark_20260409_142935.json",
+    "kb": 4.6,
+    "coverage": 0.258,
+    "shingles": 1399,
+    "ext": ".json"
+   },
+   {
+    "file": "internal/tests/test_results/boundary_test_results_20260409_143245.json",
+    "kb": 3.8,
+    "coverage": 0.26,
+    "shingles": 766,
+    "ext": ".json"
+   },
+   {
+    "file": "internal/tests/performance_results/current_performance_benchmark.json",
+    "kb": 4.6,
+    "coverage": 0.261,
+    "shingles": 1400,
+    "ext": ".json"
+   },
+   {
+    "file": "internal/tests/performance_results/performance_benchmark_20260409_143244.json",
+    "kb": 4.6,
+    "coverage": 0.261,
+    "shingles": 1400,
+    "ext": ".json"
+   },
+   {
+    "file": "internal/tests/test_results/boundary_test_results_20260409_142937.json",
+    "kb": 3.9,
+    "coverage": 0.261,
+    "shingles": 737,
+    "ext": ".json"
+   }
+  ],
+  "Maoxuan-Changzheng": [
+   {
+    "file": "app/src/sections/HeroSection.tsx",
+    "kb": 16.5,
+    "coverage": 0.49,
+    "shingles": 3655,
+    "ext": ".tsx"
+   },
+   {
+    "file": "test.html",
+    "kb": 72.4,
+    "coverage": 0.506,
+    "shingles": 15762,
+    "ext": ".html"
+   },
+   {
+    "file": "app/src/sections/AboutSection.tsx",
+    "kb": 6.1,
+    "coverage": 0.508,
+    "shingles": 1723,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/Navigation.tsx",
+    "kb": 5.4,
+    "coverage": 0.558,
+    "shingles": 1492,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/sections/ChatSection.tsx",
+    "kb": 14.6,
+    "coverage": 0.572,
+    "shingles": 3703,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/ui/kbd.tsx",
+    "kb": 0.8,
+    "coverage": 0.575,
+    "shingles": 339,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/ui/drawer.tsx",
+    "kb": 4.2,
+    "coverage": 0.58,
+    "shingles": 878,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/ui/input-group.tsx",
+    "kb": 4.9,
+    "coverage": 0.581,
+    "shingles": 1418,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/ui/calendar.tsx",
+    "kb": 7.6,
+    "coverage": 0.583,
+    "shingles": 1943,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/sections/ContactSection.tsx",
+    "kb": 7.8,
+    "coverage": 0.592,
+    "shingles": 1887,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/ui/sidebar.tsx",
+    "kb": 21.1,
+    "coverage": 0.594,
+    "shingles": 3980,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/ui/button.tsx",
+    "kb": 2.2,
+    "coverage": 0.603,
+    "shingles": 897,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/ui/card.tsx",
+    "kb": 1.9,
+    "coverage": 0.603,
+    "shingles": 461,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/ui/navigation-menu.tsx",
+    "kb": 6.5,
+    "coverage": 0.604,
+    "shingles": 1538,
+    "ext": ".tsx"
+   },
+   {
+    "file": "app/src/components/ui/empty.tsx",
+    "kb": 2.3,
+    "coverage": 0.609,
+    "shingles": 647,
+    "ext": ".tsx"
+   }
+  ],
+  "maoxuan-product-agent": [
+   {
+    "file": "design/brand-assets.html",
+    "kb": 12.6,
+    "coverage": 0.544,
+    "shingles": 3547,
+    "ext": ".html"
+   },
+   {
+    "file": "docs/index.html",
+    "kb": 26.1,
+    "coverage": 0.575,
+    "shingles": 5709,
+    "ext": ".html"
+   },
+   {
+    "file": "docs/404.html",
+    "kb": 0.8,
+    "coverage": 0.693,
+    "shingles": 420,
+    "ext": ".html"
+   },
+   {
+    "file": "scripts/validate.sh",
+    "kb": 0.7,
+    "coverage": 0.703,
+    "shingles": 364,
+    "ext": ".sh"
+   },
+   {
+    "file": "scripts/install.sh",
+    "kb": 1.1,
+    "coverage": 0.734,
+    "shingles": 421,
+    "ext": ".sh"
+   },
+   {
+    "file": "docs/app.js",
+    "kb": 3.5,
+    "coverage": 0.74,
+    "shingles": 1127,
+    "ext": ".js"
+   },
+   {
+    "file": "scripts/check_publication.py",
+    "kb": 21.4,
+    "coverage": 0.768,
+    "shingles": 4829,
+    "ext": ".py"
+   },
+   {
+    "file": "docs/en/index.html",
+    "kb": 25.0,
+    "coverage": 0.809,
+    "shingles": 6556,
+    "ext": ".html"
+   },
+   {
+    "file": "docs/sitemap.xml",
+    "kb": 3.1,
+    "coverage": 0.815,
+    "shingles": 449,
+    "ext": ".xml"
+   }
+  ],
+  "MZT-analysis-skill": [
+   {
+    "file": "mzt/evals/fixtures/17-market/01-expansion-plan.md",
+    "kb": 1.0,
+    "coverage": 0.016,
+    "shingles": 312,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/17-market/03-hearing-record.md",
+    "kb": 0.9,
+    "coverage": 0.024,
+    "shingles": 250,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/17-market/02-contract-and-register.md",
+    "kb": 0.9,
+    "coverage": 0.026,
+    "shingles": 273,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/15-library/02-service-draft.md",
+    "kb": 0.9,
+    "coverage": 0.028,
+    "shingles": 287,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/15-library/01-budget-notice.md",
+    "kb": 0.9,
+    "coverage": 0.029,
+    "shingles": 276,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/16-reservations/01-pricing-notice.md",
+    "kb": 0.4,
+    "coverage": 0.031,
+    "shingles": 129,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/15-library/04-meeting-record.md",
+    "kb": 0.7,
+    "coverage": 0.055,
+    "shingles": 218,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/16-reservations/04-follow-up.md",
+    "kb": 0.7,
+    "coverage": 0.055,
+    "shingles": 199,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/16-reservations/02-proposal.md",
+    "kb": 0.5,
+    "coverage": 0.058,
+    "shingles": 155,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/15-library/03-public-discussion.md",
+    "kb": 0.9,
+    "coverage": 0.059,
+    "shingles": 270,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/17-market/04-post.md",
+    "kb": 0.4,
+    "coverage": 0.059,
+    "shingles": 119,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/validation-plan.md",
+    "kb": 32.5,
+    "coverage": 0.062,
+    "shingles": 9990,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/fixtures/16-reservations/03-comment.md",
+    "kb": 0.3,
+    "coverage": 0.062,
+    "shingles": 96,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/reports/2026-09-26-round-2.md",
+    "kb": 11.8,
+    "coverage": 0.07,
+    "shingles": 3602,
+    "ext": ".md"
+   },
+   {
+    "file": "mzt/evals/reports/2026-09-26-round-1.md",
+    "kb": 11.8,
+    "coverage": 0.071,
+    "shingles": 3583,
+    "ext": ".md"
+   }
+  ],
+  "qiushi-skill": [
+   {
+    "file": "docs/index.html",
+    "kb": 31.2,
+    "coverage": 0.581,
+    "shingles": 6911,
+    "ext": ".html"
+   },
+   {
+    "file": "hooks/session-start.ps1",
+    "kb": 2.6,
+    "coverage": 0.661,
+    "shingles": 805,
+    "ext": ".ps1"
+   },
+   {
+    "file": "tests/validate.sh",
+    "kb": 5.0,
+    "coverage": 0.67,
+    "shingles": 1752,
+    "ext": ".sh"
+   },
+   {
+    "file": "bin/lib/detect-platform.mjs",
+    "kb": 5.9,
+    "coverage": 0.692,
+    "shingles": 1499,
+    "ext": ".mjs"
+   },
+   {
+    "file": "bin/qiushi-skill.mjs",
+    "kb": 8.9,
+    "coverage": 0.742,
+    "shingles": 2409,
+    "ext": ".mjs"
+   },
+   {
+    "file": "bin/lib/install.mjs",
+    "kb": 9.3,
+    "coverage": 0.764,
+    "shingles": 1852,
+    "ext": ".mjs"
+   },
+   {
+    "file": "tests/validate.test.mjs",
+    "kb": 5.6,
+    "coverage": 0.772,
+    "shingles": 1754,
+    "ext": ".mjs"
+   },
+   {
+    "file": "tests/cli-install.test.mjs",
+    "kb": 3.5,
+    "coverage": 0.778,
+    "shingles": 953,
+    "ext": ".mjs"
+   },
+   {
+    "file": "tests/validate.ps1",
+    "kb": 6.2,
+    "coverage": 0.779,
+    "shingles": 1974,
+    "ext": ".ps1"
+   },
+   {
+    "file": "bin/lib/validate.mjs",
+    "kb": 11.4,
+    "coverage": 0.787,
+    "shingles": 2932,
+    "ext": ".mjs"
+   },
+   {
+    "file": "skills/mass-line/original-texts.md",
+    "kb": 1.5,
+    "coverage": 0.867,
+    "shingles": 452,
+    "ext": ".md"
+   }
+  ],
+  "redbook": [
+   {
+    "file": "finetune/training_data_qwen.jsonl",
+    "kb": 1057.6,
+    "coverage": 0.102,
+    "shingles": 153883,
+    "ext": ".jsonl"
+   },
+   {
+    "file": "finetune/training_data.jsonl",
+    "kb": 489.4,
+    "coverage": 0.12,
+    "shingles": 101103,
+    "ext": ".jsonl"
+   },
+   {
+    "file": "local-finetune/README.md",
+    "kb": 2.5,
+    "coverage": 0.315,
+    "shingles": 911,
+    "ext": ".md"
+   },
+   {
+    "file": "finetune/README.md",
+    "kb": 2.2,
+    "coverage": 0.355,
+    "shingles": 769,
+    "ext": ".md"
+   },
+   {
+    "file": "demo/index.html",
+    "kb": 15.6,
+    "coverage": 0.518,
+    "shingles": 4931,
+    "ext": ".html"
+   },
+   {
+    "file": "chat/index.html",
+    "kb": 30.8,
+    "coverage": 0.58,
+    "shingles": 7431,
+    "ext": ".html"
+   },
+   {
+    "file": "local-model/setup.ps1",
+    "kb": 3.4,
+    "coverage": 0.59,
+    "shingles": 1108,
+    "ext": ".ps1"
+   },
+   {
+    "file": "index.html",
+    "kb": 6.0,
+    "coverage": 0.611,
+    "shingles": 2399,
+    "ext": ".html"
+   },
+   {
+    "file": "en/training_data_en.jsonl",
+    "kb": 49.6,
+    "coverage": 0.649,
+    "shingles": 14934,
+    "ext": ".jsonl"
+   },
+   {
+    "file": "local-model/server.py",
+    "kb": 8.2,
+    "coverage": 0.652,
+    "shingles": 3100,
+    "ext": ".py"
+   },
+   {
+    "file": "extension/content.js",
+    "kb": 10.0,
+    "coverage": 0.653,
+    "shingles": 2518,
+    "ext": ".js"
+   },
+   {
+    "file": "finetune/run_finetune.py",
+    "kb": 3.0,
+    "coverage": 0.667,
+    "shingles": 1047,
+    "ext": ".py"
+   },
+   {
+    "file": "extension/popup.html",
+    "kb": 1.3,
+    "coverage": 0.713,
+    "shingles": 635,
+    "ext": ".html"
+   },
+   {
+    "file": "bot/bot.py",
+    "kb": 5.2,
+    "coverage": 0.716,
+    "shingles": 1531,
+    "ext": ".py"
+   },
+   {
+    "file": "extension/popup.js",
+    "kb": 0.8,
+    "coverage": 0.717,
+    "shingles": 286,
+    "ext": ".js"
+   }
+  ]
+ }
+}

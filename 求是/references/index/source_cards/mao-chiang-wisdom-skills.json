@@ -1,0 +1,185 @@
+{
+ "name": "mao-chiang-wisdom-skills",
+ "positioning": "毛蒋双人格决策框架＋辩论场，弱势方博弈与修身",
+ "entry": "skills/chiang-kai-shek-wisdom/SKILL.md",
+ "skill_count": 4,
+ "triggers": {
+  "auto": [
+   "描述弱势博弈或是否忍耐待机",
+   "团队经历失败求退省重建",
+   "个人修身自律或决策困境"
+  ],
+  "explicit": [
+   "蒋介石",
+   "蒋介石智慧",
+   "chiang-kai-shek-wisdom",
+   "毛泽东",
+   "毛泽东智慧",
+   "mao-zedong-wisdom"
+  ],
+  "negative": [
+   "已处压倒性优势时",
+   "需要快速试错创新时",
+   "纯技术或情感咨询问题",
+   "要求评价在世政治人物",
+   "希望核验实时数据或法条"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 4,
+  "D5": 4,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "chiang SKILL.md 头部 Triggers 列触发词，第308行 When NOT to use 与第667行『不宜使用此 Skill 的场景』给出负例",
+  "D2": "8 个能力点中 7 个含决策规则＋应用示例＋边界，独占性≥2 的有 6 个",
+  "D5": "覆盖弱势方博弈、失败复盘、修身自律、不对称谈判、内部整顿五类场景并各给决策框架",
+  "D6": "第290-308行 Known Blind Spots & Limitations 为 5 类盲区配缓解办法，并附不宜使用清单"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "还要忍多久，何时该出手？",
+   "input": "当前力量对比与外部压力",
+   "deliverable": "含可观测触发条件的忍耐或出手方案",
+   "criterion": "写出≥3条可观测的『时机成熟』条件；未达则继续忍耐，达到即全力投入",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/chiang-kai-shek-wisdom/SKILL.md:463-474"
+  },
+  {
+   "key": "A02",
+   "question": "外援能不能当地基用？",
+   "input": "对外部支持/资本的依赖结构",
+   "deliverable": "外援消失预案＋自力建设投入优先序",
+   "criterion": "凡依赖外援的方案必须附『援助消失预案』，且内部能力建设投入优先于联盟维系",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/chiang-kai-shek-wisdom/SKILL.md:476-487"
+  },
+  {
+   "key": "A03",
+   "question": "惨败之后第一步做什么？",
+   "input": "一次重大失败的事实与团队状态",
+   "deliverable": "撤退—制度化复盘—改革—反攻四阶计划",
+   "criterion": "计划含固定频率公开复盘、改革项与反攻前置条件，缺复盘环节即不合格",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/chiang-kai-shek-wisdom/SKILL.md:489-500"
+  },
+  {
+   "key": "A04",
+   "question": "在这一层打不过怎么办？",
+   "input": "劣势所在层级与可用上位手段",
+   "deliverable": "上位层补偿方案＋分阶段全押计划",
+   "criterion": "不再在同层加投入，须指出上一层补偿杠杆并把目标拆成可独立验证的阶段",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/chiang-kai-shek-wisdom/SKILL.md:515-526"
+  },
+  {
+   "key": "A05",
+   "question": "先治内乱还是先对外？",
+   "input": "内部分裂证据与外部威胁清单",
+   "deliverable": "先内后外的威胁排序与改革次序",
+   "criterion": "把内部不诚/派系定为比外敌更紧迫，并给出『先整人心、后改制度』次序",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/chiang-kai-shek-wisdom/SKILL.md:528-539"
+  },
+  {
+   "key": "A06",
+   "question": "最近决策失序，病灶在哪？",
+   "input": "近期情绪与行为自述",
+   "deliverable": "四诊（逆来/恋往/杂念/慌忙）诊断＋对治",
+   "criterion": "逐项判四诊并点名主病灶，且须指定第三方按行为指标复核",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/chiang-kai-shek-wisdom/SKILL.md:541-552"
+  },
+  {
+   "key": "A07",
+   "question": "这个问题该先补事实还是先定打法？",
+   "input": "待决策事项的现有材料",
+   "deliverable": "按查-解-定-择-算-行验七关过闸的结论",
+   "criterion": "逐关写是/否；任一关为否必须退回前一步（如步骤2并列两个重点即判违规）",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/mao-zedong-wisdom/SKILL.md:146-173"
+  },
+  {
+   "key": "A08",
+   "question": "这局用歼灭话术还是合作话术？",
+   "input": "矛盾性质判定（对抗/非对抗）",
+   "deliverable": "同一动作的零和版/正和版措辞对照",
+   "criterion": "判为对抗性才可用『集中优势兵力』类表述；非对抗性必须切右栏语域并禁歼灭话术",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/mao-zedong-wisdom/SKILL.md:191-202"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "优势方与快速试错场景不适用却易被硬套",
+   "severity": "高",
+   "evidence": "skills/chiang-kai-shek-wisdom/SKILL.md:667"
+  },
+  {
+   "gap": "数据法条与在世人物一律拒评，事实核验缺位",
+   "severity": "中",
+   "evidence": "skills/chiang-kai-shek-wisdom/SKILL.md:53-54"
+  },
+  {
+   "gap": "两套人格技能无自动路由，须用户自选",
+   "severity": "中",
+   "evidence": "README.md:34-35"
+  },
+  {
+   "gap": "附件缺失即悬空引用，单文件不自足",
+   "severity": "中",
+   "evidence": "skills/mao-zedong-wisdom/SKILL.md:8"
+  },
+  {
+   "gap": "质量审查仍标『待审』，无验收结论",
+   "severity": "低",
+   "evidence": "skills/chiang-kai-shek-wisdom/SKILL.md:744-746"
+  }
+ ],
+ "code": "MC",
+ "measured": {
+  "files": 105,
+  "kb": 7307.7,
+  "entry_skill_lines": 747,
+  "entry_skill_kb": 54.8,
+  "entry_depth": 3,
+  "nested_skill_count": 4,
+  "script_files": 14,
+  "test_files": 3,
+  "cov": {
+   "route": 0.0277,
+   "knowledge": 0.5356,
+   "full": 0.8928,
+   "assets": 0.1066,
+   "any": 0.9123,
+   "any_with_corpus": 0.9134,
+   "sk_in_route": 0.0714,
+   "sk_in_routeknow": 1.0
+  },
+  "sk_in_route": 0.0714,
+  "sk_in_routeknow": 1.0,
+  "any_with_corpus": 0.9134,
+  "main_route_hits": [
+   "references/modules/毛蒋辩论场.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

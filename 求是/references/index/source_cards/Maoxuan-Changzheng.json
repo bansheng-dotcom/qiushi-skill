@@ -1,0 +1,181 @@
+{
+ "name": "Maoxuan-Changzheng",
+ "positioning": "五阶段对话协议加12心智模型的毛选思维伙伴",
+ "entry": "maoxuan-enhanced-skill/SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [],
+  "explicit": [
+   "毛选",
+   "教员",
+   "毛泽东",
+   "用毛泽东的方式",
+   "教员怎么看",
+   "帮我分析",
+   "从毛选的角度",
+   "毛选分析"
+  ],
+  "negative": [
+   "要求对历史事件作评价",
+   "要求诗词创作",
+   "不给实际情况就要结论",
+   "要求直接给具体方案"
+  ]
+ },
+ "dims": {
+  "D1": 1,
+  "D2": 3,
+  "D5": 4,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "frontmatter description 只列触发词与模型清单，user-invocable 为真，无自动触发条件与负例",
+  "D2": "8个能力点3个L3（辨别标准、错误模式识别信号、边界张力），其余L2，矛盾重构较独占",
+  "D5": "快速调用指南覆盖创业竞争、团队管理、职业阶段、产品决策、强敌五类场景并给启动问题",
+  "D6": "§9.3 做不到清单与§9.4 内在张力明列边界，但无失败/禁用规则与专业风险条款"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "分析前该问什么？",
+   "input": "笼统的问题描述",
+   "deliverable": "五阶段对话推进节奏",
+   "criterion": "问题太笼统时先问3到5个摸底问题，不直接给通用建议",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "maoxuan-enhanced-skill/SKILL.md:39-65"
+  },
+  {
+   "key": "A02",
+   "question": "我该从哪几个问题问起？",
+   "input": "用户的处境描述",
+   "deliverable": "3到5个摸底与矛盾定位问题",
+   "criterion": "从情况、矛盾、战略前提、反思四类问题库中选出3到5个来问",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "maoxuan-enhanced-skill/SKILL.md:69-99"
+  },
+  {
+   "key": "A03",
+   "question": "我说的真是主要矛盾吗？",
+   "input": "用户自述的问题",
+   "deliverable": "问题错位映射与重构句式",
+   "criterion": "把它改写成更根本的矛盾并说明重构理由，而非直接答原问题",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "maoxuan-enhanced-skill/SKILL.md:103-125"
+  },
+  {
+   "key": "A04",
+   "question": "怎么判断哪个是主要矛盾？",
+   "input": "列出的多个矛盾",
+   "deliverable": "主要矛盾与主要方面判定",
+   "criterion": "用杠杆、不可绕过、根源三标准和五步操作判定主要矛盾",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "maoxuan-enhanced-skill/SKILL.md:131-152"
+  },
+  {
+   "key": "A05",
+   "question": "再用什么反问逼我想？",
+   "input": "用户陷入困境",
+   "deliverable": "六步连环追问链",
+   "criterion": "按问题、矛盾、主要矛盾、根因、作用点、下一步六问依次追问",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "maoxuan-enhanced-skill/SKILL.md:418-434"
+  },
+  {
+   "key": "A06",
+   "question": "我是不是犯了教条主义？",
+   "input": "用户的原话与判断",
+   "deliverable": "错误模式名称与毛式提示",
+   "criterion": "按五类错误的识别信号判定命中项，并给出对应毛式提示",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "maoxuan-enhanced-skill/SKILL.md:438-508"
+  },
+  {
+   "key": "A07",
+   "question": "这个分析的边界在哪？",
+   "input": "分析结论与历史话题",
+   "deliverable": "做不到清单与内在张力提示",
+   "criterion": "不给具体方案只给方向框架，并说明至少一项做不到或内在张力",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "maoxuan-enhanced-skill/SKILL.md:583-600"
+  },
+  {
+   "key": "A08",
+   "question": "我这个场景该从哪问起？",
+   "input": "创业、团队、职业等场景",
+   "deliverable": "对应场景的启动问题",
+   "criterion": "按创业、团队、职业、产品、强敌五类给出对应启动问题",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "maoxuan-enhanced-skill/SKILL.md:637-655"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "原典引文未逐字核验，存在错引风险",
+   "severity": "高",
+   "evidence": "maoxuan-enhanced-skill/references/anthology-map.md:22"
+  },
+  {
+   "gap": "第一人称称同志，易把敌我斗争套到身边人",
+   "severity": "高",
+   "evidence": "maoxuan-enhanced-skill/SKILL.md:25-35"
+  },
+  {
+   "gap": "无安全与专业边界，无失败禁用规则",
+   "severity": "中",
+   "evidence": "maoxuan-enhanced-skill/SKILL.md:583-599"
+  },
+  {
+   "gap": "调查只是软要求，无信息门槛与停止条件",
+   "severity": "中",
+   "evidence": "maoxuan-enhanced-skill/SKILL.md:65-66"
+  },
+  {
+   "gap": "只有提示词无脚本与测试，无法验收",
+   "severity": "低",
+   "evidence": "maoxuan-enhanced-skill/README.md:52-60"
+  }
+ ],
+ "code": "CZ",
+ "measured": {
+  "files": 120,
+  "kb": 4119.9,
+  "entry_skill_lines": 660,
+  "entry_skill_kb": 11.2,
+  "entry_depth": 2,
+  "nested_skill_count": 1,
+  "script_files": 69,
+  "test_files": 1,
+  "cov": {
+   "route": 0.029,
+   "knowledge": 0.1119,
+   "full": 0.8072,
+   "assets": 0.1004,
+   "any": 0.8353,
+   "any_with_corpus": 0.8357,
+   "sk_in_route": 0.201,
+   "sk_in_routeknow": 0.3254
+  },
+  "sk_in_route": 0.201,
+  "sk_in_routeknow": 0.3254,
+  "any_with_corpus": 0.8357,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

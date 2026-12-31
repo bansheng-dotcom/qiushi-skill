@@ -1,0 +1,180 @@
+{
+ "name": "mao-zedong-wisdom",
+ "positioning": "毛式七大框架清单加分析模板的速查卡",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "怎么分析问题、看待当前形势",
+   "团队有矛盾或分歧",
+   "要不要做调研、靠外部资源"
+  ],
+  "explicit": [
+   "怎么分析问题",
+   "如何做调研",
+   "怎么处理矛盾",
+   "战略思维",
+   "群众路线",
+   "要不要先做调研",
+   "失败了怎么总结",
+   "要不要坚持"
+  ],
+  "negative": []
+ },
+ "dims": {
+  "D1": 1,
+  "D2": 2,
+  "D5": 3,
+  "D6": 0
+ },
+ "dim_evidence": {
+  "D1": "description 只有 Trigger 词组，Agent Instructions 有『问题类型到框架』映射表，全文无负例或降级情形",
+  "D2": "8个能力点5个L1、3个L2，全部是通用框架改写，独占性均为1",
+  "D5": "覆盖问题分析、调研、团队分歧、战略判断、批评总结七类提问，并附输出模板",
+  "D6": "全文无边界、免责或失效条件章节，仅 frontmatter 标 license 供学习研究"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "核心矛盾和主要方面是什么？",
+   "input": "一个复杂问题描述",
+   "deliverable": "三步矛盾分析结论",
+   "criterion": "按找主要矛盾、分主要次要方面、判断对抗性三步输出",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:33-48"
+  },
+  {
+   "key": "A02",
+   "question": "怎么做一次靠谱的调研？",
+   "input": "待调研的问题",
+   "deliverable": "调查研究五步清单",
+   "criterion": "五步齐全：明确目的、开调查会、亲自出马、定性定量、迭代验证",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:59-66"
+  },
+  {
+   "key": "A03",
+   "question": "怎么把群众发动起来？",
+   "input": "组织动员场景",
+   "deliverable": "群众路线四环节口径",
+   "criterion": "能列出发动、依靠、从群众中来、到群众中去四环节即达标",
+   "level": "L1",
+   "exclusive": 1,
+   "priority": "P2",
+   "src": "SKILL.md:83-89"
+  },
+  {
+   "key": "A04",
+   "question": "战略上该怎么看问题？",
+   "input": "困难或弱小处境",
+   "deliverable": "战略三原则判断要点",
+   "criterion": "能按全局观、长远观、发展观三条给出判断要点",
+   "level": "L1",
+   "exclusive": 1,
+   "priority": "P2",
+   "src": "SKILL.md:105-111"
+  },
+  {
+   "key": "A05",
+   "question": "认识是怎么形成的？",
+   "input": "实践与经验材料",
+   "deliverable": "感性到理性的检验说明",
+   "criterion": "能按感性认识、理性认识、实践检验三阶段描述过程",
+   "level": "L1",
+   "exclusive": 1,
+   "priority": "P2",
+   "src": "SKILL.md:128-132"
+  },
+  {
+   "key": "A06",
+   "question": "要不要依赖外部资源？",
+   "input": "资源依赖处境",
+   "deliverable": "独立自主三要素口径",
+   "criterion": "能说出立足自身、学习借鉴不照搬、创造发展三要素",
+   "level": "L1",
+   "exclusive": 1,
+   "priority": "P2",
+   "src": "SKILL.md:147-152"
+  },
+  {
+   "key": "A07",
+   "question": "团队有分歧怎么批评？",
+   "input": "团队冲突情境",
+   "deliverable": "批评三原则口径",
+   "criterion": "能说出动机效果统一、团结批评团结、惩前毖后三条",
+   "level": "L1",
+   "exclusive": 1,
+   "priority": "P2",
+   "src": "SKILL.md:167-171"
+  },
+  {
+   "key": "A08",
+   "question": "能不能给我一份分析稿？",
+   "input": "用户问题与已知事实",
+   "deliverable": "五段式问题分析模板",
+   "criterion": "输出含矛盾分析、调查核实、群众视角、战略判断、行动建议五段",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:223-252"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "把『实践是检验真理的唯一标准』当毛的核心命题",
+   "severity": "高",
+   "evidence": "SKILL.md:22、125"
+  },
+  {
+   "gap": "无边界与免责，斗争话语可直接套现代关系",
+   "severity": "高",
+   "evidence": "SKILL.md:181-193"
+  },
+  {
+   "gap": "只有框架清单，无判据与失效条件",
+   "severity": "中",
+   "evidence": "SKILL.md:33-48"
+  },
+  {
+   "gap": "引文只列语录，无出处与核验方式",
+   "severity": "中",
+   "evidence": "SKILL.md:44-48"
+  },
+  {
+   "gap": "无触发负例，任何问题都套七大框架",
+   "severity": "低",
+   "evidence": "SKILL.md:183-193"
+  }
+ ],
+ "code": "MW",
+ "measured": {
+  "files": 32,
+  "kb": 44.8,
+  "entry_skill_lines": 264,
+  "entry_skill_kb": 3.4,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.1907,
+   "knowledge": 0.8392,
+   "full": 1.0,
+   "assets": 0.118,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.2175,
+   "sk_in_routeknow": 0.9943
+  },
+  "sk_in_route": 0.2175,
+  "sk_in_routeknow": 0.9943,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

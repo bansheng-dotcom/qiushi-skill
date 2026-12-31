@@ -1,0 +1,181 @@
+{
+ "name": "maoxuan-Numberreport",
+ "positioning": "毛选六大思维框架+242篇全文检索",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "现实处境/取舍/战略判断",
+   "创业、交易、运营等现实问题",
+   "犹豫卡住想不清主次"
+  ],
+  "explicit": [
+   "用毛主席的思路",
+   "用毛选的思维",
+   "换毛泽东的角度想",
+   "用矛盾分析法梳理",
+   "毛选里怎么说的"
+  ],
+  "negative": [
+   "纯事实查询",
+   "纯文件或代码机械操作",
+   "纯图片/视频生成"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 3,
+  "D5": 3,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "description 与「触发条件」列出必须/主动加载场景，并排除纯事实、纯代码、纯生成任务（SKILL.md:3、23-37）",
+  "D2": "6 个框架均有步骤与关键金句，以 L2 操作流程为主，缺反例与可跑验收（SKILL.md:45-138）",
+  "D5": "覆盖战略判断、决策取舍、矛盾梳理、资源分配、人际合作与原文检索，但无场景化交付模板（SKILL.md:142-158）",
+  "D6": "「注意事项」声明不生搬硬套、引用须查原文、静火版第七卷仅2篇且含OCR错误（SKILL.md:200-206）"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这个局面的主要矛盾是什么？",
+   "input": "复杂局面描述",
+   "deliverable": "主要矛盾+主要方面+转化条件",
+   "criterion": "列出矛盾对，点明主要矛盾、主要方面及使其转化的条件",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:47-59"
+  },
+  {
+   "key": "A02",
+   "question": "这个判断怎么落地验证？",
+   "input": "一个分析或方案",
+   "deliverable": "实践-认识-再实践验证步骤",
+   "criterion": "写出从事实出发、提炼规律、回实践检验的具体动作",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:68-78"
+  },
+  {
+   "key": "A03",
+   "question": "各方立场和力量对比如何？",
+   "input": "局面中的各方角色",
+   "deliverable": "敌我友与可争取力量清单",
+   "criterion": "逐方标注经济利益、政治立场与结盟可能性",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:88-98"
+  },
+  {
+   "key": "A04",
+   "question": "这是从实际出发的判断吗？",
+   "input": "一个结论及其依据",
+   "deliverable": "事实依据+教条/经验主义检查",
+   "criterion": "指出所凭事实材料，并点明是否犯教条主义或经验主义",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:104-113"
+  },
+  {
+   "key": "A05",
+   "question": "决策怎么回到一线检验？",
+   "input": "一项决策或方案",
+   "deliverable": "集中-宣传-检验循环动作",
+   "criterion": "给出集中分散意见、回到受众、检验修正三步动作",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:115-126"
+  },
+  {
+   "key": "A06",
+   "question": "资源有限该集中打哪一点？",
+   "input": "资源与对手情况",
+   "deliverable": "主攻突破口与放弃项",
+   "criterion": "指明集中资源的唯一突破口，并列出主动放弃的点",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:128-138"
+  },
+  {
+   "key": "A07",
+   "question": "按毛选思路系统分析一遍",
+   "input": "决策背景描述",
+   "deliverable": "七步分析结论",
+   "criterion": "输出覆盖背景到风险的七步，且最后落到行动方针",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:144-158"
+  },
+  {
+   "key": "A08",
+   "question": "毛选里对这事怎么说的？",
+   "input": "主题或关键词",
+   "deliverable": "带卷篇名的原文引用",
+   "criterion": "检索原文后按《毛选》第X卷《篇名》格式引用，不凭记忆",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:164-182"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "无场景playbook，各领域共用一套流程",
+   "severity": "中",
+   "evidence": "SKILL.md:142-158"
+  },
+  {
+   "gap": "检索路径写死 ~/.hermes 目录",
+   "severity": "中",
+   "evidence": "SKILL.md:169"
+  },
+  {
+   "gap": "静火版第七卷仅2篇且含OCR错误",
+   "severity": "低",
+   "evidence": "SKILL.md:206"
+  },
+  {
+   "gap": "普通问题只给1-3句，无验收判据",
+   "severity": "中",
+   "evidence": "SKILL.md:19-21"
+  },
+  {
+   "gap": "无测试或质检脚本，质量不可实测",
+   "severity": "中",
+   "evidence": "references/publishing-checklist.md（仅发布检查）"
+  }
+ ],
+ "code": "NR",
+ "measured": {
+  "files": 276,
+  "kb": 5283.2,
+  "entry_skill_lines": 211,
+  "entry_skill_kb": 4.7,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0046,
+   "knowledge": 0.5699,
+   "full": 0.1302,
+   "assets": 0.0008,
+   "any": 0.5926,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.2348,
+   "sk_in_routeknow": 0.972
+  },
+  "sk_in_route": 0.2348,
+  "sk_in_routeknow": 0.972,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

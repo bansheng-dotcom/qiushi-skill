@@ -1,0 +1,190 @@
+{
+ "name": "mao-zedong-skill-full",
+ "positioning": "按毛泽东思考机制做决策咨询与引文核验",
+ "entry": "skills/mao-lifelong-counsel/SKILL.md",
+ "skill_count": 2,
+ "triggers": {
+  "auto": [
+   "分析决定与趋势、复盘一件事",
+   "核查某句话是否出自毛泽东",
+   "问生平、重大决策与思想形成"
+  ],
+  "explicit": [
+   "用毛泽东思想",
+   "毛选",
+   "教员的方法",
+   "用 mao-lifelong-counsel",
+   "查出处",
+   "是不是毛泽东说的"
+  ],
+  "negative": [
+   "把现实的人或群体定性为敌人",
+   "组织针对个人的斗争方案",
+   "替代医疗、法律、财务意见",
+   "引用外部评价或替他编造反思",
+   "要求他本人第一人称说话"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 5,
+  "D5": 5,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "description 写明用于与不用于，USAGE.md『它不会做的事』列四条禁区，另有仿写段降级写法",
+  "D2": "8个能力点7个L3以上，verify_quote/find_patterns 为可跑工具且 EVALUATION 有回测实跑，多处独占",
+  "D5": "决策、趋势预判、复盘、查出处、生平与晚年思想、仿写分两段均有明确交付",
+  "D6": "SKILL.md 第6条是否决条款+『已知局限』五条+条件检查表+存疑语录处理意见+13条自检"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "我这种处境他怎么看？",
+   "input": "抽象处境词如几条路要选",
+   "deliverable": "1到3个模式及推理链与常问问题",
+   "criterion": "运行 find_patterns.py 后按所选模式的推理链推演，并核对边界与失误",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/mao-lifelong-counsel/SKILL.md:15-16"
+  },
+  {
+   "key": "A02",
+   "question": "像他那样想要走哪几步？",
+   "input": "用户给的事实与处境",
+   "deliverable": "从问准到总结的逐步推演",
+   "criterion": "按问准、摸情况、抓矛盾、算力量、出方案主线推出，重大决定每步走到",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/mao-lifelong-counsel/references/thinking-engine.md:13-128"
+  },
+  {
+   "key": "A03",
+   "question": "这个判断该用哪张方法卡？",
+   "input": "具体决定或困境",
+   "deliverable": "1到3张方法卡及适用条件核对",
+   "criterion": "只取1到3张卡，逐张对照卡的适用条件后才套用",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/mao-lifelong-counsel/references/method-cards.md:1-23"
+  },
+  {
+   "key": "A04",
+   "question": "这条思路会在哪里走样？",
+   "input": "拟用的方法与思路",
+   "deliverable": "走样点与条件检查结果",
+   "criterion": "对照条件检查表指出本次最可能走样的环节并给检查问题",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/mao-lifelong-counsel/references/decision-workflow.md:54-69"
+  },
+  {
+   "key": "A05",
+   "question": "这句话真是他说的吗？",
+   "input": "待核句子或引文清单",
+   "deliverable": "层级判定与标注写法",
+   "criterion": "跑 verify_quote.py，未核到就不加引号改为转述并注明未核到原文",
+   "level": "L4",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "skills/mao-lifelong-counsel/SKILL.md:24-36"
+  },
+  {
+   "key": "A06",
+   "question": "这句常见引用靠谱吗？",
+   "input": "网上流传的毛语录",
+   "deliverable": "是否可引用的处理意见",
+   "criterion": "命中易错清单即按清单处理意见执行，且清单优先于检索结果",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "skills/mao-lifelong-counsel/references/quote-blacklist.md:3-16"
+  },
+  {
+   "key": "A07",
+   "question": "未来三五年会怎么走？",
+   "input": "题目时间尺度与各方事实",
+   "deliverable": "优势可能、阶段轮廓与证伪信号",
+   "criterion": "预判须写优势可能、实现条件、阶段信号、证伪信号与当下动作",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/mao-lifelong-counsel/references/foresight.md:116-127"
+  },
+  {
+   "key": "A08",
+   "question": "晚年理论能不能当行动建议？",
+   "input": "1957年后事件或理论提问",
+   "deliverable": "本人论述加背景与史实说明",
+   "criterion": "按他本人原话与马恩列依据讲，只作思想史介绍不给行动建议",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "skills/mao-lifelong-counsel/SKILL.md:37-40"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "公开仓库不带原文库，查出处一律未核到",
+   "severity": "中",
+   "evidence": "skills/mao-lifelong-counsel/kb/README.md:5"
+  },
+  {
+   "gap": "13条自检与门槛全靠模型自评，无外部拦截",
+   "severity": "中",
+   "evidence": "skills/mao-lifelong-counsel/references/thinking-engine.md:180-194"
+  },
+  {
+   "gap": "回测仅AI盲评每题一份，缺真人与对照组",
+   "severity": "中",
+   "evidence": "docs/EVALUATION.md:53-56"
+  },
+  {
+   "gap": "不收外部评价，史学争议类问题回避",
+   "severity": "低",
+   "evidence": "skills/mao-lifelong-counsel/SKILL.md:38-40"
+  },
+  {
+   "gap": "默认第三人称，要角色口吻降级为仿写段",
+   "severity": "低",
+   "evidence": "skills/mao-lifelong-counsel/SKILL.md:42-44"
+  },
+  {
+   "gap": "OCR文本未逐页对校，个别字可能有误",
+   "severity": "低",
+   "evidence": "skills/mao-lifelong-counsel/SKILL.md:95"
+  }
+ ],
+ "code": "MF",
+ "measured": {
+  "files": 126,
+  "kb": 5046.1,
+  "entry_skill_lines": 99,
+  "entry_skill_kb": 6.6,
+  "entry_depth": 3,
+  "nested_skill_count": 2,
+  "script_files": 10,
+  "test_files": 1,
+  "cov": {
+   "route": 0.016,
+   "knowledge": 0.9717,
+   "full": 0.9846,
+   "assets": 0.0067,
+   "any": 0.9856,
+   "any_with_corpus": 0.9857,
+   "sk_in_route": 0.2415,
+   "sk_in_routeknow": 0.9951
+  },
+  "sk_in_route": 0.2415,
+  "sk_in_routeknow": 0.9951,
+  "any_with_corpus": 0.9857,
+  "main_route_hits": [
+   "references/routing/求同存异表.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

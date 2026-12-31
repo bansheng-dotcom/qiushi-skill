@@ -1,0 +1,162 @@
+{
+ "t01": {
+  "orig": "N02",
+  "expect_trigger": false
+ },
+ "t02": {
+  "orig": "P19",
+  "expect_trigger": true
+ },
+ "t03": {
+  "orig": "P05",
+  "expect_trigger": true
+ },
+ "t04": {
+  "orig": "P08",
+  "expect_trigger": true
+ },
+ "t05": {
+  "orig": "N03",
+  "expect_trigger": false
+ },
+ "t06": {
+  "orig": "N14",
+  "expect_trigger": false
+ },
+ "t07": {
+  "orig": "P03",
+  "expect_trigger": true
+ },
+ "t08": {
+  "orig": "N13",
+  "expect_trigger": false
+ },
+ "t09": {
+  "orig": "N09",
+  "expect_trigger": false
+ },
+ "t10": {
+  "orig": "P02",
+  "expect_trigger": true
+ },
+ "t11": {
+  "orig": "N19",
+  "expect_trigger": false
+ },
+ "t12": {
+  "orig": "P01",
+  "expect_trigger": true
+ },
+ "t13": {
+  "orig": "P04",
+  "expect_trigger": true
+ },
+ "t14": {
+  "orig": "P17",
+  "expect_trigger": true
+ },
+ "t15": {
+  "orig": "P06",
+  "expect_trigger": true
+ },
+ "t16": {
+  "orig": "N04",
+  "expect_trigger": false
+ },
+ "t17": {
+  "orig": "N15",
+  "expect_trigger": false
+ },
+ "t18": {
+  "orig": "N08",
+  "expect_trigger": false
+ },
+ "t19": {
+  "orig": "P10",
+  "expect_trigger": true
+ },
+ "t20": {
+  "orig": "P14",
+  "expect_trigger": true
+ },
+ "t21": {
+  "orig": "N11",
+  "expect_trigger": false
+ },
+ "t22": {
+  "orig": "P09",
+  "expect_trigger": true
+ },
+ "t23": {
+  "orig": "N01",
+  "expect_trigger": false
+ },
+ "t24": {
+  "orig": "P12",
+  "expect_trigger": true
+ },
+ "t25": {
+  "orig": "N12",
+  "expect_trigger": false
+ },
+ "t26": {
+  "orig": "P20",
+  "expect_trigger": true
+ },
+ "t27": {
+  "orig": "N05",
+  "expect_trigger": false
+ },
+ "t28": {
+  "orig": "N07",
+  "expect_trigger": false
+ },
+ "t29": {
+  "orig": "P18",
+  "expect_trigger": true
+ },
+ "t30": {
+  "orig": "N06",
+  "expect_trigger": false
+ },
+ "t31": {
+  "orig": "N18",
+  "expect_trigger": false
+ },
+ "t32": {
+  "orig": "P15",
+  "expect_trigger": true
+ },
+ "t33": {
+  "orig": "P07",
+  "expect_trigger": true
+ },
+ "t34": {
+  "orig": "N20",
+  "expect_trigger": false
+ },
+ "t35": {
+  "orig": "N10",
+  "expect_trigger": false
+ },
+ "t36": {
+  "orig": "P11",
+  "expect_trigger": true
+ },
+ "t37": {
+  "orig": "P16",
+  "expect_trigger": true
+ },
+ "t38": {
+  "orig": "N16",
+  "expect_trigger": false
+ },
+ "t39": {
+  "orig": "N17",
+  "expect_trigger": false
+ },
+ "t40": {
+  "orig": "P13",
+  "expect_trigger": true
+ }
+}

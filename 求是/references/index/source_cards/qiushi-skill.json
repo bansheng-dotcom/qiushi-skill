@@ -1,0 +1,186 @@
+{
+ "name": "qiushi-skill",
+ "positioning": "实事求是总原则+九大方法论武器+工作流编排",
+ "entry": "skills/arming-thought/SKILL.md",
+ "skill_count": 11,
+ "triggers": {
+  "auto": [
+   "问题复杂多头不知从哪下手",
+   "事实不足却要下判断",
+   "交付前复盘或收到批评"
+  ],
+  "explicit": [
+   "矛盾分析法",
+   "实践认识论",
+   "调查研究",
+   "群众路线",
+   "批评与自我批评",
+   "持久战略",
+   "集中兵力",
+   "/workflows"
+  ],
+  "negative": [
+   "直接执行类任务不触发下游",
+   "用户已指定方案只需实现",
+   "答案可直接跑一下验证",
+   "任务当前会话内可完成",
+   "单一任务无资源竞争"
+  ]
+ },
+ "dims": {
+  "D1": 5,
+  "D2": 4,
+  "D5": 4,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "入口含路由表与“直接执行类任务不触发任何下游 skill”（skills/arming-thought/SKILL.md:25-27），各子技能均有“用/不用”清单",
+  "D2": "8 个能力点取自 7 个子技能，均带操作规程+输出模板+纪律，多数 L2，缺少 L4 行为评测",
+  "D5": "九大武器+workflows 覆盖调查、冲突、迭代、复盘、长任务、优先级、从零启动（README.md:96-110）",
+  "D6": "各子技能有“不用”边界与“纪律”禁止项，workflows 有中断处理（skills/workflows/SKILL.md:70-74）"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "结论依据在哪，哪些是未知？",
+   "input": "任意带判断的输出",
+   "deliverable": "标依据+分三类话+验证动作",
+   "criterion": "判断标出读了/跑了什么，未知处写“不知道，需确认”",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/arming-thought/SKILL.md:14-23"
+  },
+  {
+   "key": "A02",
+   "question": "这任务该调哪件武器？",
+   "input": "任务类型描述",
+   "deliverable": "单一主 skill 与交接指向",
+   "criterion": "按路由表命中一个主 skill，直接执行类任务不触发下游",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/arming-thought/SKILL.md:25-46"
+  },
+  {
+   "key": "A03",
+   "question": "下判断前要查清什么？",
+   "input": "目标+可读材料",
+   "deliverable": "事实/推断/未知三栏报告",
+   "criterion": "未知栏非空且关系结论时不下定论，事实逐条附来源",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/investigation-first/SKILL.md:27-64"
+  },
+  {
+   "key": "A04",
+   "question": "这么多矛盾哪个是主要的？",
+   "input": "多头牵制的问题现象",
+   "deliverable": "矛盾清单+⭐主矛盾+性质+监控",
+   "criterion": "主矛盾唯一且过因果/根源/阶段检验，六项输出缺一不可",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/contradiction-analysis/SKILL.md:29-61"
+  },
+  {
+   "key": "A05",
+   "question": "假说怎么验证并迭代？",
+   "input": "假说+可执行验证动作",
+   "deliverable": "阶段声明+终止条件+可证伪假说",
+   "criterion": "开始前写明可观测终止条件与最多轮数，缺之不得进入循环",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/practice-cognition/SKILL.md:27-51"
+  },
+  {
+   "key": "A06",
+   "question": "交付前怎么自查与接批评？",
+   "input": "已完成制品/外来批评",
+   "deliverable": "三级问题表+改进建议",
+   "criterion": "每条问题含步骤或文件、根因与改进，空表须写未发现原因",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/criticism-self-criticism/SKILL.md:27-66"
+  },
+  {
+   "key": "A07",
+   "question": "长期任务现在在哪个阶段？",
+   "input": "资源/成果/障碍现状",
+   "deliverable": "阶段+核心任务+局部进攻点",
+   "criterion": "只选防御/相持/反攻之一并给出当前就能做的局部进攻点",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/protracted-strategy/SKILL.md:27-49"
+  },
+  {
+   "key": "A08",
+   "question": "这任务要几个方法接力？",
+   "input": "任务所处阶段特征",
+   "deliverable": "模式选定+各步交接物与终止条件",
+   "criterion": "四模式之一命中并逐步骤写交接物，超声明轮数即停下汇报",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/workflows/SKILL.md:14-74"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "只有结构校验脚本，无行为评测题集",
+   "severity": "中",
+   "evidence": "tests/validate.ps1:124-126"
+  },
+  {
+   "gap": "硬性要求唯一主要矛盾，易抹平多因并存",
+   "severity": "高",
+   "evidence": "skills/contradiction-analysis/SKILL.md:60"
+  },
+  {
+   "gap": "子技能仅约50行，缺失效条件与反例",
+   "severity": "中",
+   "evidence": "skills/mass-line/SKILL.md:37-66"
+  },
+  {
+   "gap": "无毛选全文，只有原著摘录片段",
+   "severity": "低",
+   "evidence": "README.md:188-189"
+  },
+  {
+   "gap": "未规定抗站队施压与价值变化的区分",
+   "severity": "中",
+   "evidence": "skills/arming-thought/SKILL.md:14-23"
+  }
+ ],
+ "code": "QS",
+ "measured": {
+  "files": 93,
+  "kb": 2598.6,
+  "entry_skill_lines": 53,
+  "entry_skill_kb": 1.5,
+  "entry_depth": 3,
+  "nested_skill_count": 11,
+  "script_files": 10,
+  "test_files": 6,
+  "cov": {
+   "route": 0.0725,
+   "knowledge": 0.2956,
+   "full": 0.793,
+   "assets": 0.2099,
+   "any": 0.8407,
+   "any_with_corpus": 0.8408,
+   "sk_in_route": 0.4234,
+   "sk_in_routeknow": 0.5422
+  },
+  "sk_in_route": 0.4234,
+  "sk_in_routeknow": 0.5422,
+  "any_with_corpus": 0.8408,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

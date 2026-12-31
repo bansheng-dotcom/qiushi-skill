@@ -1,0 +1,179 @@
+{
+ "name": "karlmarx-skill",
+ "positioning": "马克思主义结构分析：抓矛盾找杠杆点",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "产品/组织/制度的系统性问题",
+   "局部修补反复失效的局面",
+   "政策、媒体、意识形态分析"
+  ],
+  "explicit": [
+   "Marxist analysis",
+   "structural analysis",
+   "contradiction analysis",
+   "历史唯物主义分析",
+   "system map",
+   "leverage point"
+  ],
+  "negative": [
+   "纯数学题",
+   "无制度背景的窄技术调试",
+   "自然科学机制问题",
+   "临床诊断",
+   "无授权的法律解释"
+  ]
+ },
+ "dims": {
+  "D1": 5,
+  "D2": 4,
+  "D5": 4,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md:45-76 分 strong/medium/weak fit 三档，weak 时不用或只用最小子集",
+  "D2": "8个能力点覆盖路由与五引擎，输出清单可逐项核对，独占适用性降级与置信标注",
+  "D5": "SKILL.md:47-66 强适配9类场景（产品/组织/制度/政策/媒体/AI/教育），个人类仅中等",
+  "D6": "SKILL.md:278-293 Hard Guardrails，另有 references/methods/non_applicability_and_misuse.md 列7种误用"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这个问题该不该用马克思框架",
+   "input": "待分析问题及其领域",
+   "deliverable": "strong/medium/weak 适配判定",
+   "criterion": "先给适配档位；weak 时明说不用或只用约束/激励/框架批判最小子集",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:45-76"
+  },
+  {
+   "key": "A02",
+   "question": "分析从哪一步起步",
+   "input": "问题背景与材料",
+   "deliverable": "七步运行序列记录",
+   "criterion": "按类型→适用性→基础范畴→引擎→对手解释→确定性→杠杆点顺序跑完",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:141-211"
+  },
+  {
+   "key": "A03",
+   "question": "哪些辩证范畴该上场",
+   "input": "问题的主要失真点",
+   "deliverable": "选定≤4个基础范畴",
+   "criterion": "只选真正加分的范畴，并对应避免原子化/冻结/表象当机制等7类错误",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:103-137"
+  },
+  {
+   "key": "A04",
+   "question": "系统里哪股矛盾最要命",
+   "input": "系统内互相对立的压力",
+   "deliverable": "主要矛盾与转化条件",
+   "criterion": "指出互依对立压力、为何共存、何者为主要，及何种改变能转化而非管理",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:215-231"
+  },
+  {
+   "key": "A05",
+   "question": "局部行为为何理性却自毁",
+   "input": "局部行为与周边结构",
+   "deliverable": "总体性系统图",
+   "criterion": "输出行动者图、资源/信息/控制不对称、反馈回路及局部优化反噬点",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:232-242"
+  },
+  {
+   "key": "A06",
+   "question": "现状是怎么被历史造出来的",
+   "input": "现存制度或惯例",
+   "deliverable": "历史化由来与维持条件",
+   "criterion": "写出起源条件、制度沉积、路径依赖，并指出哪些是偶然而非自然",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:243-253"
+  },
+  {
+   "key": "A07",
+   "question": "哪种叙事在替现状遮丑",
+   "input": "主流说法或指标口径",
+   "deliverable": "意识形态批判要点",
+   "criterion": "点出主导叙事揭示什么、隐藏什么、谁受益，并给更贴机制的替代描述",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:254-264"
+  },
+  {
+   "key": "A08",
+   "question": "怎么验证诊断对不对",
+   "input": "诊断结论与可干预点",
+   "deliverable": "最小干预与确认/否证条件",
+   "criterion": "给出最小有效干预、可观测指标、阻力方，及确认或否证后的修订规则",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:265-275"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "检索表指向的 methods 文件缺载时引擎退化",
+   "severity": "中",
+   "evidence": "SKILL.md:313-331"
+  },
+  {
+   "gap": "评测只有维度与人工协议，无实跑成绩",
+   "severity": "中",
+   "evidence": "references/validation/validation_protocol.md:52-68"
+  },
+  {
+   "gap": "基础范畴15对易只报菜名，仅一句提醒",
+   "severity": "中",
+   "evidence": "SKILL.md:136-137"
+  },
+  {
+   "gap": "临床诊断/纯技术调试等主动退出不覆盖",
+   "severity": "低",
+   "evidence": "SKILL.md:68-76"
+  }
+ ],
+ "code": "KM2",
+ "measured": {
+  "files": 103,
+  "kb": 507.9,
+  "entry_skill_lines": 340,
+  "entry_skill_kb": 10.1,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0708,
+   "knowledge": 0.8188,
+   "full": 0.996,
+   "assets": 0.2584,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.1956,
+   "sk_in_routeknow": 0.9992
+  },
+  "sk_in_route": 0.1956,
+  "sk_in_routeknow": 0.9992,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

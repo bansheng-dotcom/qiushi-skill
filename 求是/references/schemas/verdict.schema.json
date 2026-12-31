@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "qiushi/verdict.schema.json",
+  "title": "求是 · 四档判决",
+  "description": "对应 references/protocols/verdict.md。四选一，不许骑墙。",
+  "type": "object",
+  "required": ["verdict", "confidence", "why", "invalidation"],
+  "properties": {
+    "verdict": {
+      "type": "string",
+      "enum": ["可行", "有条件可行", "暂不可行", "不可行"]
+    },
+    "confidence": {"type": "string", "enum": ["高", "中", "低"]},
+    "why": {"type": "array", "minItems": 2, "items": {"type": "string"}},
+    "condition": {"type": "string", "description": "有条件可行时：缺的那个条件"},
+    "invalidation": {"type": "string", "minLength": 1, "description": "何时翻盘"},
+    "next_action": {"type": "string"},
+    "alternative": {"type": "string", "description": "不可行时的替代方案"}
+  }
+}

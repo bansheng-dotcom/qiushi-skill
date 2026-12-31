@@ -1,0 +1,171 @@
+{
+ "name": "MaoZeDongAnthology",
+ "positioning": "毛选五卷全文仓库，供篇目定位与原文核对",
+ "entry": null,
+ "skill_count": 0,
+ "triggers": {
+  "auto": [
+   "需要引用毛选原文出处",
+   "核对某篇写作时间卷次",
+   "调取名篇原文全文"
+  ],
+  "explicit": [
+   "毛选原文",
+   "查原文",
+   "第几卷",
+   "全文",
+   "出处",
+   "毛泽东选集"
+  ],
+  "negative": [
+   "需要方法论步骤或模板",
+   "需要分析结论与方案",
+   "检索非毛选文本"
+  ]
+ },
+ "dims": {
+  "D1": 0,
+  "D2": 3,
+  "D5": 2,
+  "D6": 0
+ },
+ "dim_evidence": {
+  "D1": "仓库无 SKILL.md 与 description，仅 README.md 目录（README.md:1-245），无法自动触发",
+  "D2": "7 个能力点均为原文调取/定位/校验类，最高到 L2，无判据层",
+  "D5": "只覆盖“查原文、核出处”一类任务，分析、决策、复盘均无交付物",
+  "D6": "全仓库无任何限制、边界或失败规则声明（book.toml 仅 mdbook 构建配置）"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "《论持久战》在第几卷哪篇？",
+   "input": "篇名或篇名关键词",
+   "deliverable": "卷次、篇号与 src 相对路径",
+   "criterion": "按 README 卷次表给出篇号与路径，如论持久战=026（第二卷）",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "README.md:3-36"
+  },
+  {
+   "key": "A02",
+   "question": "把《实践论》原文完整调出来",
+   "input": "篇名",
+   "deliverable": "含日期与注释的整篇原文",
+   "criterion": "输出与 src 原文逐段一致，并保留文首日期与文末注释",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "src/016-实践论.md:1-48"
+  },
+  {
+   "key": "A03",
+   "question": "“没有调查没有发言权”出自哪篇？",
+   "input": "原句或半句引文",
+   "deliverable": "篇名+小节+命中行号",
+   "criterion": "指认《反对本本主义》第一节标题即该句，并给出命中行号",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "src/006-反对本本主义.md:6-9"
+  },
+  {
+   "key": "A04",
+   "question": "《矛盾论》有哪几节，主题分别是什么？",
+   "input": "篇名+要查的议题",
+   "deliverable": "各节标题清单与议题所在节",
+   "criterion": "列出七节标题，并把“主要的矛盾方面”定位到第四节",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "src/017-矛盾论.md:9-135"
+  },
+  {
+   "key": "A05",
+   "question": "《论持久战》何时何场合讲的？",
+   "input": "篇名",
+   "deliverable": "日期、场合与所在卷次",
+   "criterion": "答出1938年5月延安抗日战争研究会讲演，并标第二卷",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "src/026-论持久战.md:1-6"
+  },
+  {
+   "key": "A06",
+   "question": "《实践论》注释里引文出自哪里？",
+   "input": "篇名+注释序号",
+   "deliverable": "注释原文与出处卷次页码",
+   "criterion": "给出注释〔1〕原文及其列宁全集卷次、页码",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "src/016-实践论.md:37-48"
+  },
+  {
+   "key": "A07",
+   "question": "《论十大关系》收在哪版第几页？",
+   "input": "篇名",
+   "deliverable": "版次与起止页码脚注",
+   "criterion": "给出第五卷1977年4月第1版第267-288页",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "src/209-论十大关系.md:184-191"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "无 SKILL.md，不会被自动加载或触发",
+   "severity": "中",
+   "evidence": "仓库仅有 README.md、book.toml、src，无任何 SKILL.md"
+  },
+  {
+   "gap": "只有原文，无方法论提炼与提问模板",
+   "severity": "高",
+   "evidence": "src/ 下 229 篇均无使用说明或适用边界"
+  },
+  {
+   "gap": "长段落无句序，引用难以精确到句",
+   "severity": "中",
+   "evidence": "src/017-矛盾论.md:15"
+  },
+  {
+   "gap": "无检索脚本，只能靠全文匹配",
+   "severity": "低",
+   "evidence": "book.toml 仅 mdbook 站点配置"
+  },
+  {
+   "gap": "历史政治语境无边界提示，易被直接类比",
+   "severity": "高",
+   "evidence": "README.md:3-245 仅卷次目录，无适用限制"
+  }
+ ],
+ "code": "AN",
+ "measured": {
+  "files": 264,
+  "kb": 5116.2,
+  "entry_skill_lines": 0,
+  "entry_skill_kb": 0.0,
+  "entry_depth": null,
+  "nested_skill_count": 0,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0034,
+   "knowledge": 0.597,
+   "full": 0.1353,
+   "assets": 0.001,
+   "any": 0.6232,
+   "any_with_corpus": 1.0,
+   "sk_in_route": null,
+   "sk_in_routeknow": null
+  },
+  "sk_in_route": null,
+  "sk_in_routeknow": null,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "name": "mao-skill-chinapathbreaker",
+ "positioning": "毛选18个RIA++技能，含检查点与Darwin实跑评分",
+ "entry": "skills/f01-矛盾分析法/SKILL.md",
+ "skill_count": 18,
+ "triggers": {
+  "auto": [
+   "多问题纠缠不知先解决哪个",
+   "判断趋势能否逆转或翻盘",
+   "决策前查事实或做调研"
+  ],
+  "explicit": [
+   "矛盾分析法",
+   "主要矛盾识别",
+   "调查研究七步法",
+   "实事求是核查表",
+   "群众路线决策法",
+   "整风反思诊断法",
+   "有理有利有节",
+   "星星之火评估法"
+  ],
+  "negative": [
+   "单一问题或纯信息查询",
+   "紧急危机来不及走流程",
+   "日常小决策",
+   "纯技术问题",
+   "个人情绪宣泄"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 4,
+  "D5": 4,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "各 SKILL.md 的 description 给『典型信号』『不适用于』，并配 test-prompts.json 的 should_not_trigger 诱饵",
+  "D2": "8 个能力点中 7 个到 L3（带检查点/判停条件），1 个有 Darwin 实跑评分记录到 L4",
+  "D5": "18 个技能覆盖矛盾、敌友、调查、持久战、群众、统战、执行七类场景，每步带完成标准",
+  "D6": "每技能 B 段列不要使用场景与失败模式，并附检查点判停，但依赖交互确认"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "多个问题纠缠，先动哪个？",
+   "input": "当前局面的参与方与冲突关系",
+   "deliverable": "矛盾清单＋主要矛盾与主要方面判断",
+   "criterion": "列≥3条『A vs B—核心冲突』式矛盾，过检查点确认唯一主要矛盾与强弱趋势",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/f01-矛盾分析法/SKILL.md:95-116"
+  },
+  {
+   "key": "A02",
+   "question": "这个对手什么时候会转弱？",
+   "input": "双方优劣势与近6个月变化",
+   "deliverable": "力量对比＋转折点与催化条件",
+   "criterion": "各列≥2条增强/减弱因素，并说出量变到质变的触发条件与加速动作",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/f03-矛盾转化法/SKILL.md:93-112"
+  },
+  {
+   "key": "A03",
+   "question": "进新领域前怎么系统调研？",
+   "input": "决策问题与信息缺口",
+   "deliverable": "七步调研计划＋可执行方案",
+   "criterion": "七步齐备（定问题→定范围→实地→多维→量化→规律→方案），访问≥3个不同立场者",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/f06-调查研究七步法/SKILL.md:92-117"
+  },
+  {
+   "key": "A04",
+   "question": "这个判断能直接拿去决策吗？",
+   "input": "待核查的结论及来源",
+   "deliverable": "3题速查结果＋未验证假设标注",
+   "criterion": "答数据来源/对立证据/错误代价三题，任一答不出即标『未验证假设』不得作依据",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/f07-实事求是核查表/SKILL.md:142-150"
+  },
+  {
+   "key": "A05",
+   "question": "方案推不动，怎么让执行层认同？",
+   "input": "各方意见与方案草案",
+   "deliverable": "意见收集-集中研究-回到群众-反馈循环",
+   "criterion": "收集≥3个不同立场意见；意见冲突时先判利益基础而非投票取平均",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/f10-群众路线决策法/SKILL.md:100-113"
+  },
+  {
+   "key": "A06",
+   "question": "团队哪里出了毛病？",
+   "input": "近3次决策/讨论/沟通记录",
+   "deliverable": "主观主义/宗派主义/党八股三项评分",
+   "criterion": "按阈值逐项判通过（如近3决策≥2基于一手事实），最高分项出纠偏措施",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/f11-整风反思诊断法/SKILL.md:93-99"
+  },
+  {
+   "key": "A07",
+   "question": "谈判让步让到哪算合适？",
+   "input": "谈判目标与对方底线线索",
+   "deliverable": "有理/有利/有节三项自评与条件",
+   "criterion": "三问可判定：30秒向第三方讲清立场、列出可量化收获、是否给对手台阶",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skills/f16-有理有利有节/SKILL.md:94-108"
+  },
+  {
+   "key": "A08",
+   "question": "这个skill跑过验收吗？",
+   "input": "目标 skill 目录",
+   "deliverable": "8维评分表＋压力测试逐用例结果",
+   "criterion": "8维加权总分与6条用例(含诱饵)逐条 pass/fail 可查，未过线须进下一轮",
+   "level": "L4",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skills/f01-矛盾分析法/test-results-v2.md:5-40"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "检查点需用户输入继续，自动化会直接跳过",
+   "severity": "高",
+   "evidence": "skills/f01-矛盾分析法/SKILL.md:91-92"
+  },
+  {
+   "gap": "关联技能指错编号且写死外部绝对路径",
+   "severity": "中",
+   "evidence": "skills/f07-实事求是核查表/SKILL.md:162-164"
+  },
+  {
+   "gap": "审计栏写『测试通过率待测试』与宣称矛盾",
+   "severity": "中",
+   "evidence": "skills/f01-矛盾分析法/SKILL.md:146-151"
+  },
+  {
+   "gap": "18个技能无统一路由，跨技能编排靠人工",
+   "severity": "中",
+   "evidence": "INDEX.md:150-191"
+  },
+  {
+   "gap": "README与INDEX的技能编号错位",
+   "severity": "低",
+   "evidence": "README.md:26"
+  }
+ ],
+ "code": "CP",
+ "measured": {
+  "files": 559,
+  "kb": 16333.6,
+  "entry_skill_lines": 153,
+  "entry_skill_kb": 3.2,
+  "entry_depth": 3,
+  "nested_skill_count": 18,
+  "script_files": 2,
+  "test_files": 1,
+  "cov": {
+   "route": 0.008,
+   "knowledge": 0.3851,
+   "full": 0.1633,
+   "assets": 0.0018,
+   "any": 0.4692,
+   "any_with_corpus": 0.9971,
+   "sk_in_route": 0.4508,
+   "sk_in_routeknow": 0.5666
+  },
+  "sk_in_route": 0.4508,
+  "sk_in_routeknow": 0.5666,
+  "any_with_corpus": 0.9971,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

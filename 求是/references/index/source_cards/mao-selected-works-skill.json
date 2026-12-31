@@ -1,0 +1,170 @@
+{
+ "name": "mao-selected-works-skill",
+ "positioning": "毛选25个方法论模块，按RIA++带步骤与边界",
+ "entry": "bianzheng-pingheng/SKILL.md",
+ "skill_count": 25,
+ "triggers": {
+  "auto": [
+   "多问题并发不知先解决哪个",
+   "资源有限需取舍或聚焦",
+   "团队冲突或方向两派对立"
+  ],
+  "explicit": [
+   "矛盾分析法",
+   "主要矛盾",
+   "集中优势兵力",
+   "调查研究法",
+   "持久战三阶段",
+   "辩证平衡",
+   "统一战线独立自主",
+   "群众路线"
+  ],
+  "negative": [
+   "单一问题且需直接执行",
+   "已确定主攻方向只需执行",
+   "纯工具操作或信息查询",
+   "紧急危机须先止损",
+   "低风险日常小决策"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 4,
+  "D5": 4,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "各 SKILL.md 的 description 含『典型触发信号』『不调用场景』『与相邻skill区分』，并配 should_not_trigger 用例",
+  "D2": "8 个能力点均带『完成标准/判停点』，独占性≥2 的占 6 个",
+  "D5": "25 个模块覆盖认知、调查、竞争、心态、组织五类场景，每模块有 E 段步骤与完成标准",
+  "D6": "每模块 B 段列『不要使用的场景』『失败模式(来自反例)』『作者盲点』"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "问题太多，先解决哪一个？",
+   "input": "当前局面全部问题/张力清单",
+   "deliverable": "一句话结论：主要矛盾＋转化条件",
+   "criterion": "≥5条『A与B张力』式清单，经因果链与反事实检验锁定唯一主要矛盾并写转化条件",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "maodun-fenxi/SKILL.md:65-79"
+  },
+  {
+   "key": "A02",
+   "question": "决策前怎么拿到一手事实？",
+   "input": "待验证的核心问题与对象名单",
+   "deliverable": "调查清单＋调查前后判断对照表",
+   "criterion": "至少5个不同角色深访，记录中≥3个『与预想不同』发现，并产出判断修正对照表",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "diaocha-yanjiu/SKILL.md:61-77"
+  },
+  {
+   "key": "A03",
+   "question": "两个目标能不能都要？",
+   "input": "当前阶段2-3对矛盾及双方论据",
+   "deliverable": "每对矛盾的当前比例＋调整触发器",
+   "criterion": "每对矛盾标明『辩证统一』或『真正取舍』，并写出当前比例与调比例触发条件",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "bianzheng-pingheng/SKILL.md:85-101"
+  },
+  {
+   "key": "A04",
+   "question": "这场冲突是对抗还是内部？",
+   "input": "冲突双方目标与恶意行为证据",
+   "deliverable": "矛盾性质判定＋团结批评团结/隔离方案",
+   "criterion": "先对三问逐项作答并写明判定理由，非对抗性禁用人身攻击与诉诸法律等对抗手段",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "lianglei-maodun/SKILL.md:84-100"
+  },
+  {
+   "key": "A05",
+   "question": "这份合作能让到哪一步？",
+   "input": "合作条款与核心资产清单",
+   "deliverable": "3-5项不让步底线清单＋让步交换条件",
+   "criterion": "每项让步须答清『换来什么、对方反悔能否承受』，且每季度做独立性审计",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "tongyi-zhanxian-duli/SKILL.md:69-84"
+  },
+  {
+   "key": "A06",
+   "question": "资源不够，主攻押哪一处？",
+   "input": "各机会的价值/胜算/时间窗",
+   "deliverable": "主攻方向＋钳制方向及资源配比",
+   "criterion": "点名唯一主攻方向并给投入%，出现两个『同等重要』即须退回重排",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "jianmiezhan-jizhong-bingli/SKILL.md:68-86"
+  },
+  {
+   "key": "A07",
+   "question": "这句话该激活哪个skill？",
+   "input": "一句用户请求文本",
+   "deliverable": "触发/不触发判定与期望行为",
+   "criterion": "对6条用例（含2条诱饵）判定正确，且通过率≥minimum_pass_rate 0.8",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "maodun-fenxi/test-prompts.json:6-50"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "辩证平衡与集中兵力结论相反，无仲裁规则",
+   "severity": "高",
+   "evidence": "bianzheng-pingheng/SKILL.md:125"
+  },
+  {
+   "gap": "三模块缺 description，自动触发失效",
+   "severity": "中",
+   "evidence": "lianglei-maodun/SKILL.md:1-7"
+  },
+  {
+   "gap": "完成标准多为定性清单，平衡点无量化法",
+   "severity": "中",
+   "evidence": "bianzheng-pingheng/SKILL.md:120"
+  },
+  {
+   "gap": "无统一入口，25个 skill 须人工挑选",
+   "severity": "中",
+   "evidence": "README.md:96-101"
+  }
+ ],
+ "code": "MS",
+ "measured": {
+  "files": 94,
+  "kb": 820.1,
+  "entry_skill_lines": 126,
+  "entry_skill_kb": 3.7,
+  "entry_depth": 2,
+  "nested_skill_count": 25,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.1071,
+   "knowledge": 0.1398,
+   "full": 1.0,
+   "assets": 0.0197,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.5302,
+   "sk_in_routeknow": 0.6024
+  },
+  "sk_in_route": 0.5302,
+  "sk_in_routeknow": 0.6024,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

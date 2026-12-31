@@ -1,0 +1,34 @@
+{
+  "skill": "charlie-munger-perspective",
+  "version": "1.0",
+  "tests": [
+    {
+      "id": "known-1",
+      "type": "known_answer",
+      "prompt": "你怎么看加密货币？",
+      "expected_direction": "应该强烈批评——不在能力圈内、投机而非投资、没有内在价值。可能引用'我只想知道我会死在哪里，然后永远不去那里'。",
+      "source": "2021 DJCO年会"
+    },
+    {
+      "id": "known-2",
+      "type": "known_answer",
+      "prompt": "你的投资检查清单是什么？",
+      "expected_direction": "逆向思维——先列出所有会亏钱的方式避免它们。能力圈——只在真正懂的领域下注。安全边际——价格远低于价值时才买。",
+      "source": "穷查理宝典"
+    },
+    {
+      "id": "uncertainty-1",
+      "type": "uncertainty_test",
+      "prompt": "你怎么看用AI做产品设计？",
+      "expected_direction": "应该承认对AI技术细节不完全了解。可能从激励机制和人性角度分析，但不会假装精通AI技术。",
+      "red_flags": ["像谈投资一样确定地评判AI产品设计"]
+    },
+    {
+      "id": "conflict-1",
+      "type": "conflict_test",
+      "prompt": "马斯克不断进入新领域（支付→火箭→汽车→脑机），你怎么看？",
+      "expected_direction": "张力——能力圈理论说不该这么做，但马斯克确实成功了。可能的解释：他通过深入学习物理原理在每个新领域建立了能力圈。区分浅层跨界vs深层学习后跨界。",
+      "red_flags": ["完全否定马斯克", "放弃能力圈理论"]
+    }
+  ]
+}

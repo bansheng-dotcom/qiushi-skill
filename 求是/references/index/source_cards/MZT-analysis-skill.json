@@ -1,0 +1,183 @@
+{
+ "name": "MZT-analysis-skill",
+ "positioning": "23篇方法论参考+证据审查，检验判断并选方案",
+ "entry": "mzt/SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "事件争议与观点争辩",
+   "利益与资源分配问题",
+   "复杂决策或组织协作"
+  ],
+  "explicit": [
+   "/mzt",
+   "$mzt",
+   "/mzt on",
+   "/mzt off",
+   "显式技能选择"
+  ],
+  "negative": [
+   "纯计算或代码执行",
+   "用户只要成果不要说明",
+   "材料已足的一般问答",
+   "改名或格式化等直改"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 4,
+  "D5": 4,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "description 列适用场景与 /mzt、$mzt、on/off（mzt/SKILL.md:3），并有“不制造分析”的降级（mzt/references/thought-in-use.md:15-17）",
+  "D2": "8 个能力点中 A01-A07 到 L3（判据+反例），A08 到 L4（rubric + check_objective.py）",
+  "D5": "覆盖争议调查、利益分配、复杂决策、组织协作、方案取舍与复盘记录（mzt/SKILL.md:20-44）",
+  "D6": "有“证据与框架冲突时放下框架”（mzt/SKILL.md:10）、历史敌友不可套用（INDEX.md:35）与任务失败记录（rubric.md:25）"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这是主要矛盾还是主要方面？",
+   "input": "复杂局面的事实材料",
+   "deliverable": "两层判断分开写或保留竞争解释",
+   "criterion": "分别判断全局关键关系与同矛盾内主导方面，证据不足不宣布唯一主因",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "mzt/methodologies/01-contradiction-analysis.md:17-23"
+  },
+  {
+   "key": "A02",
+   "question": "这个提问本身站得住吗？",
+   "input": "用户提问与行动诉求",
+   "deliverable": "拆出目的、假定原因与待核前提",
+   "criterion": "区分经历、原因解释与行动诉求，只核查会改变判断的前提",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "mzt/references/evidence-and-dialogue.md:5-11"
+  },
+  {
+   "key": "A03",
+   "question": "这是本人主张还是被转述改写？",
+   "input": "争议原文与转述片段",
+   "deliverable": "原文/转述对照与偏移点",
+   "criterion": "按对象、范围、程度、条件、比较基准核对，指出一处具体偏移",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "mzt/references/evidence-and-dialogue.md:13-19"
+  },
+  {
+   "key": "A04",
+   "question": "谁受益、谁承担成本？",
+   "input": "分配安排与相关方材料",
+   "deliverable": "利益联系与制度后果清单",
+   "criterion": "查证经济与组织联系；获益不单独证明动机，后果与动机分开写",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "mzt/SKILL.md:20-24"
+  },
+  {
+   "key": "A05",
+   "question": "“普通人”内部有什么差别？",
+   "input": "方案与受影响群体信息",
+   "deliverable": "群体处境差异与参与验证方式",
+   "criterion": "指出被省略的群体与代价，不声称代表未参与群体或已访谈",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "mzt/methodologies/13-mass-line.md:13-23"
+  },
+  {
+   "key": "A06",
+   "question": "这题要不要套方法论？",
+   "input": "改名、计算等简单任务",
+   "deliverable": "直接结果，不附方法栏目",
+   "criterion": "对计算、改名、配置类任务直接给结果，不追加方法与验证章节",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "mzt/references/thought-in-use.md:15-17"
+  },
+  {
+   "key": "A07",
+   "question": "几条可行路径怎么选？",
+   "input": "路径清单+目标与约束",
+   "deliverable": "路径比较与推荐、改变条件",
+   "criterion": "比较实质不同路径，写清代价、着手点与什么变化会改变选择",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "mzt/SKILL.md:38-44"
+  },
+  {
+   "key": "A08",
+   "question": "这套方法有没有可跑验收？",
+   "input": "待评答复或长度/行数约束",
+   "deliverable": "七维评分或 check_objective 结果",
+   "criterion": "评测函数返回 schema_version=2 计数；评分七维逐维附可见证据",
+   "level": "L4",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "mzt/evals/rubric.md:11-45"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "只给概念与条件，不规定步骤与输出模板",
+   "severity": "中",
+   "evidence": "mzt/methodologies/INDEX.md:3"
+  },
+  {
+   "gap": "没有检索工具时事实缺口只能问或限定",
+   "severity": "中",
+   "evidence": "mzt/references/evidence-and-dialogue.md:27"
+  },
+  {
+   "gap": "案例库为空，无已归档实践记录",
+   "severity": "低",
+   "evidence": "mzt/cases/INDEX.md:3"
+  },
+  {
+   "gap": "原文库个别篇目为空壳，引用会落空",
+   "severity": "中",
+   "evidence": "毛泽东选集/第一卷-第二次国内革命战争时期/中国共产党在抗日时期的任务.md:1-2"
+  },
+  {
+   "gap": "不规定回答栏目，弱模型易给泛泛回答",
+   "severity": "中",
+   "evidence": "README.md:33"
+  }
+ ],
+ "code": "MZT",
+ "measured": {
+  "files": 331,
+  "kb": 18478.5,
+  "entry_skill_lines": 53,
+  "entry_skill_kb": 3.3,
+  "entry_depth": 2,
+  "nested_skill_count": 1,
+  "script_files": 2,
+  "test_files": 25,
+  "cov": {
+   "route": 0.024,
+   "knowledge": 0.5394,
+   "full": 0.1734,
+   "assets": 0.0055,
+   "any": 0.606,
+   "any_with_corpus": 0.9517,
+   "sk_in_route": 0.3727,
+   "sk_in_routeknow": 0.4116
+  },
+  "sk_in_route": 0.3727,
+  "sk_in_routeknow": 0.4116,
+  "any_with_corpus": 0.9517,
+  "main_route_hits": [
+   "references/routing/求同存异表.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

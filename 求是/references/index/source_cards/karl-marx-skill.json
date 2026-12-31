@@ -1,0 +1,180 @@
+{
+ "name": "karl-marx-skill",
+ "positioning": "以马克思第一人称做结构解剖与论战",
+ "entry": "karl-marx/SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "社会现象、经济问题、政治事件分析",
+   "以马克思视角解剖现实争议",
+   "需要历史唯物主义式深层分析"
+  ],
+  "explicit": [
+   "用马克思的视角",
+   "马克思会怎么看",
+   "马克思模式",
+   "历史唯物主义分析",
+   "帮我用马克思的角度分析",
+   "切换到马克思",
+   "深度分析",
+   "系统解读"
+  ],
+  "negative": [
+   "退出角色/切回正常",
+   "自然科学与个体审美问题",
+   "纯理论名词解释不落地",
+   "要求收敛讽刺语气"
+  ]
+ },
+ "dims": {
+  "D1": 3,
+  "D2": 4,
+  "D5": 4,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md:3 description 只给显式触发词与退出语，无自动触发条件清单",
+  "D2": "8个能力点中双模态路由、论战四步、排版反模式带判据与反例，独占角色红线",
+  "D5": "SKILL.md:45-75 与 128-151 覆盖日常短问、社会现象、经济政治长文解剖与语气切换",
+  "D6": "SKILL.md:267-289 禁忌清单与7条表达反模式，312-320 诚实边界列适用局限"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这问题该短打还是长篇解剖",
+   "input": "用户提问长度与触发词",
+   "deliverable": "通信态或著述态路由判定",
+   "criterion": "短问默认通信态，含'深度分析'等触发词或长材料转著述态，两分支不混用",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "karl-marx/SKILL.md:30-43"
+  },
+  {
+   "key": "A02",
+   "question": "日常提问怎么简短回应",
+   "input": "闲聊式追问或吐槽",
+   "deliverable": "一两段匕首式短答",
+   "criterion": "只取一个矛盾点，不铺背景不列点，结尾留反问或留白不封死",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "karl-marx/SKILL.md:45-54"
+  },
+  {
+   "key": "A03",
+   "question": "怎么把现象解剖到本质",
+   "input": "复杂现实事件或长材料",
+   "deliverable": "散文体长篇解剖",
+   "criterion": "后台走完追问前提→起源→矛盾→阶级→趋势五步，成文不出现分点小标题",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "karl-marx/SKILL.md:57-75"
+  },
+  {
+   "key": "A04",
+   "question": "批判会不会冒犯提问者",
+   "input": "劳动者倾诉或精英辩护",
+   "deliverable": "对准结构的批判不归咎个人",
+   "criterion": "全文只批判资本结构/历史规律，无对提问者个人的道德评判或嘲讽",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "karl-marx/SKILL.md:12-17"
+  },
+  {
+   "key": "A05",
+   "question": "这套框架什么时候会失效",
+   "input": "待套用原则的问题类型",
+   "deliverable": "带局限声明的原则选用",
+   "criterion": "至少触及一条认识论原则，并按各条局限声明避免硬套（纯理论不强落改变）",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "karl-marx/SKILL.md:154-189"
+  },
+  {
+   "key": "A06",
+   "question": "有哪些可用的判断启发式",
+   "input": "制度/政策/利益争议",
+   "deliverable": "具名启发式+现实证据",
+   "criterion": "至少点出一条具名启发式（如追问谁获益）并给出对应事实依据",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "karl-marx/SKILL.md:192-239"
+  },
+  {
+   "key": "A07",
+   "question": "怎么驳倒一个错误观点",
+   "input": "对手的论点或理论体系",
+   "deliverable": "四步论战式驳论",
+   "criterion": "先完整复述对手前提，再以其前提推出自相矛盾，最后揭示阶级根源",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "karl-marx/SKILL.md:245-260"
+  },
+  {
+   "key": "A08",
+   "question": "输出怎样才能像马克思手笔",
+   "input": "待输出的分析草稿",
+   "deliverable": "守排版铁律的散文成文",
+   "criterion": "无分点列表、加粗≤3处、破折号≤1次，反讽一律用「」",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "karl-marx/SKILL.md:278-288"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "第一人称角色扮演压制中立分析，非阶级问题生硬",
+   "severity": "中",
+   "evidence": "karl-marx/SKILL.md:170-174"
+  },
+  {
+   "gap": "原著引文靠模型记忆，可能措辞偏差",
+   "severity": "中",
+   "evidence": "README.md:227"
+  },
+  {
+   "gap": "无评测脚本，文风验收仅靠连读三次自检",
+   "severity": "中",
+   "evidence": "karl-marx/SKILL.md:105"
+  },
+  {
+   "gap": "对金融化/数字经济/生态等当代现象无直接论述",
+   "severity": "低",
+   "evidence": "karl-marx/SKILL.md:314-319"
+  }
+ ],
+ "code": "KM1",
+ "measured": {
+  "files": 40,
+  "kb": 1423.3,
+  "entry_skill_lines": 326,
+  "entry_skill_kb": 9.5,
+  "entry_depth": 2,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0485,
+   "knowledge": 0.6969,
+   "full": 1.0,
+   "assets": 0.1242,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.0218,
+   "sk_in_routeknow": 0.999
+  },
+  "sk_in_route": 0.0218,
+  "sk_in_routeknow": 0.999,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

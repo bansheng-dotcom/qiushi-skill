@@ -1,0 +1,185 @@
+{
+ "name": "mindwiki-skills",
+ "positioning": "10位专家思维模型+多视角决策追问系统",
+ "entry": "SKILL.md",
+ "skill_count": 11,
+ "triggers": {
+  "auto": [
+   "做产品/创业/人生方向决策",
+   "用户纠结要不要做某事",
+   "需要多视角冲突分析"
+  ],
+  "explicit": [
+   "用多专家分析",
+   "帮我想清楚",
+   "mindwiki",
+   "专家怎么看",
+   "决策追问",
+   "用毛泽东视角",
+   "让两个人辩论"
+  ],
+  "negative": [
+   "需要单一确定答案",
+   "纯事实查询或计算",
+   "需要写代码实现",
+   "具体买卖投资建议"
+  ]
+ },
+ "dims": {
+  "D1": 3,
+  "D2": 3,
+  "D5": 3,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "description 同时给自动场景（做产品/创业/战略/人生决策）与显式触发词（SKILL.md:3-9），但无负例清单",
+  "D2": "8 个能力点跨入口与 3 位专家子技能，均到 L2 模板/步骤层，无 L3-L4 判据与实跑",
+  "D5": "覆盖产品、创业、投资、组织、增长、人生方向等决策类场景（SKILL.md:32-43 专家阵容表）",
+  "D6": "有 5 条诚实边界（SKILL.md:195-201）、6 条反模式（173-180）与各专家模型局限"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "术语不明时怎么先澄清？",
+   "input": "含未定义术语的请求",
+   "deliverable": "一句澄清问句+假设下分析",
+   "criterion": "先问“它给谁解决什么问题”，澄清后仍基于假设给出后续分析",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:62-69"
+  },
+  {
+   "key": "A02",
+   "question": "评具体产品前要先查什么？",
+   "input": "产品/公司/技术名",
+   "deliverable": "真实数据要点再给判断",
+   "criterion": "涉具体产品先 WebSearch 取数，缺真实数据不评判具体产品",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:73-94"
+  },
+  {
+   "key": "A03",
+   "question": "两位专家相反判断怎么写？",
+   "input": "同一问题的两个方向",
+   "deliverable": "⚔冲突核心段（A说/B说/分歧/站谁）",
+   "criterion": "输出含两位专家相反判断与一句话根本分歧，无冲突视为不合格",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:132-151"
+  },
+  {
+   "key": "A04",
+   "question": "帮我把纠结的问题问透",
+   "input": "用户的决策纠结",
+   "deliverable": "3-4位专家追问+push until",
+   "criterion": "每条追问附→push until 标准，并点出至少一个自欺模式",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:110-121"
+  },
+  {
+   "key": "A05",
+   "question": "把这次决策记下来复盘",
+   "input": "问题+专家+冲突+表态",
+   "deliverable": "decision-log.md 一条记录",
+   "criterion": "按问题/匹配专家/核心冲突/用户表态/待验证假设五栏写入用户目录",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:155-169"
+  },
+  {
+   "key": "A06",
+   "question": "用毛泽东战略视角看竞争",
+   "input": "竞争/资源/组织问题",
+   "deliverable": "5个模型套用判断与各自局限",
+   "criterion": "至少命中1个模型的应用动作，并写出该模型自带的局限",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "experts/mao-zedong/SKILL.md:28-53"
+  },
+  {
+   "key": "A07",
+   "question": "用芒格视角看这笔投入",
+   "input": "投资/风险/商业判断",
+   "deliverable": "逆向思维与能力圈判断+证据",
+   "criterion": "先列失败路径或做能力圈自检，并注明该模型可能过于保守的局限",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "experts/charlie-munger/SKILL.md:28-45"
+  },
+  {
+   "key": "A08",
+   "question": "乔布斯视角怎么保持第一人称？",
+   "input": "产品/设计问题",
+   "deliverable": "第一人称回答+退出角色规则",
+   "criterion": "用“我”而非“乔布斯会认为”，用户说退出即切回正常模式",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P2",
+   "src": "experts/steve-jobs/SKILL.md:15-25"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "毛视角仅5张模型卡，无原著原文与判据",
+   "severity": "中",
+   "evidence": "experts/mao-zedong/SKILL.md:28-64"
+  },
+  {
+   "gap": "test-prompts 只是比对题，无评测脚本",
+   "severity": "中",
+   "evidence": "test-prompts.json:1-101，仓库无评测脚本"
+  },
+  {
+   "gap": "无“不触发”负例清单，非决策任务易硬套",
+   "severity": "中",
+   "evidence": "SKILL.md:49-58 只有路由表，无负例"
+  },
+  {
+   "gap": "依赖 WebSearch，缺工具时会凭印象评判",
+   "severity": "高",
+   "evidence": "SKILL.md:73-79"
+  },
+  {
+   "gap": "声明不涉意识形态但未给替代降级路径",
+   "severity": "低",
+   "evidence": "experts/mao-zedong/SKILL.md:7,17"
+  }
+ ],
+ "code": "MWK",
+ "measured": {
+  "files": 55,
+  "kb": 2760.4,
+  "entry_skill_lines": 213,
+  "entry_skill_kb": 3.7,
+  "entry_depth": 1,
+  "nested_skill_count": 11,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0871,
+   "knowledge": 0.7829,
+   "full": 1.0,
+   "assets": 0.0413,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.3673,
+   "sk_in_routeknow": 0.9961
+  },
+  "sk_in_route": 0.3673,
+  "sk_in_routeknow": 0.9961,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/modules/多专家会诊.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

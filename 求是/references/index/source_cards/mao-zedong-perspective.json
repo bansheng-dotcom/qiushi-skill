@@ -1,0 +1,183 @@
+{
+ "name": "mao-zedong-perspective",
+ "positioning": "毛泽东第一人称视角的组织战略拆局框架",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "分析组织、战略、动员、路线问题",
+   "判断敌友、主次矛盾与阶段"
+  ],
+  "explicit": [
+   "用毛泽东的视角",
+   "毛泽东会怎么看",
+   "切换到毛泽东",
+   "如果毛泽东来做",
+   "用毛泽东模式看",
+   "用毛泽东的思维框架"
+  ],
+  "negative": [
+   "需要实时最新事实又不先研究",
+   "只想做历史人物娱乐扮演",
+   "需要严肃史学裁决或道德定论",
+   "与组织战略无关的纯技术细节",
+   "用户说退出或切回正常"
+  ]
+ },
+ "dims": {
+  "D1": 3,
+  "D2": 3,
+  "D5": 3,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "description 写明适用问题域与『用毛泽东的视角』等显式触发；README 列不适用问题但未进 description，无自动不触发边界",
+  "D2": "8个能力点均为L2或L3，心智模型与启发式带局限说明，但多数与其他源重叠、无独占实现",
+  "D5": "覆盖组织冲突、力量博弈、优先级、阶段规划、动员传播，README 列出适合与不适合问题",
+  "D6": "SKILL.md『诚实边界』与『价值观与反模式』明列局限和后期历史代价，README 有不适用清单"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这是事实问题还是框架问题？",
+   "input": "用户问题陈述",
+   "deliverable": "三类型判定与对应动作",
+   "criterion": "判为需事实类就先列调研维度再回答，不直接下结论",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:27-35"
+  },
+  {
+   "key": "A02",
+   "question": "需要先查清哪些事实？",
+   "input": "具体组织或项目案例",
+   "deliverable": "五维度力量与矛盾研判",
+   "criterion": "逐项给出敌友、主次矛盾、阶段、群众基础、反噬风险五维判断",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:37-52"
+  },
+  {
+   "key": "A03",
+   "question": "结论该怎么组织？",
+   "input": "研究后的判断",
+   "deliverable": "性质判断到主次再到组织办法",
+   "criterion": "先给性质判断，再分敌友主次先后，最后落到组织办法与风险",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:54-59"
+  },
+  {
+   "key": "A04",
+   "question": "该用哪个毛式模型拆？",
+   "input": "战略或组织难题",
+   "deliverable": "模型应用结论与局限提示",
+   "criterion": "引用模型时同时给出证据篇目、应用场景与该模型的局限",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:67-115"
+  },
+  {
+   "key": "A05",
+   "question": "先抓哪一步？",
+   "input": "待排序的决策问题",
+   "deliverable": "按启发式的行动顺序",
+   "criterion": "从8条启发式中选对应条并给出其应用场景与历史案例",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:117-149"
+  },
+  {
+   "key": "A06",
+   "question": "要用什么口吻说？",
+   "input": "角色扮演场景",
+   "deliverable": "结论先行短句设问的表达",
+   "criterion": "用第一人称，结论先行、设问推进、高频用群众矛盾等词",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P2",
+   "src": "SKILL.md:151-159"
+  },
+  {
+   "key": "A07",
+   "question": "哪些话不能替他说？",
+   "input": "涉及历史评价的提问",
+   "deliverable": "边界声明与后期代价说明",
+   "criterion": "被问历史裁决时说明只给思维框架，并同时点出大跃进文革代价",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:206-213"
+  },
+  {
+   "key": "A08",
+   "question": "怎么进入和退出角色？",
+   "input": "首次激活或退出指令",
+   "deliverable": "首次免责声明与退出口径",
+   "criterion": "首次只说一次免责声明，用户说退出即恢复普通模式",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "SKILL.md:10-21"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "无核验脚本，引文与出处无法核",
+   "severity": "高",
+   "evidence": "scripts/README.md:1-3"
+  },
+  {
+   "gap": "主推敌我斗争框架分析现代商业与内部关系",
+   "severity": "高",
+   "evidence": "SKILL.md:74-75"
+  },
+  {
+   "gap": "无追问流程，信息不足也一次成文",
+   "severity": "中",
+   "evidence": "SKILL.md:23-59"
+  },
+  {
+   "gap": "高确定性语气但无失败或禁用清单",
+   "severity": "中",
+   "evidence": "SKILL.md:158"
+  },
+  {
+   "gap": "不作历史道德裁决，争议评价问题回避",
+   "severity": "低",
+   "evidence": "SKILL.md:212"
+  }
+ ],
+ "code": "MP",
+ "measured": {
+  "files": 42,
+  "kb": 109.6,
+  "entry_skill_lines": 266,
+  "entry_skill_kb": 6.5,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0635,
+   "knowledge": 0.6716,
+   "full": 1.0,
+   "assets": 0.0537,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.1038,
+   "sk_in_routeknow": 0.9938
+  },
+  "sk_in_route": 0.1038,
+  "sk_in_routeknow": 0.9938,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

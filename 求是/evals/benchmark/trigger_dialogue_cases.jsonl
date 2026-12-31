@@ -1,0 +1,12 @@
+{"id":"D01","expect_trigger":true,"target_turn":3,"turns":["最近在看一家做宠物食品的创业项目，团队挺有意思。","他们去年做了 800 万营收，毛利还行，就是增长停住了，老板想换个打法。","我手上有 50 万，他让我这周决定要不要投。你觉得我该怎么判断？"],"why":"前两轮是背景闲聊，最后一轮出现明确资金/决策取舍，应触发"}
+{"id":"D02","expect_trigger":true,"target_turn":4,"turns":["我们团队最近在讨论要不要搬办公室。","现在这个地方租金便宜，但离地铁远，招人总被拒。","老板倾向搬市中心，财务说现金流扛不住。","下周一就要定，我夹在中间，你说怎么办？"],"why":"多轮后出现冲突+期限，应触发"}
+{"id":"D03","expect_trigger":true,"target_turn":3,"turns":["我在一家做工业软件的公司做销售。","今年大客户预算砍了 30%，我们季度目标还差 40%。","我手里有三个单子，一个回款慢但金额大，一个金额小但下周能签，一个还在早期。我该把精力放哪？"],"why":"资源有限+优先级取舍，应触发"}
+{"id":"D04","expect_trigger":true,"target_turn":2,"turns":["我和合伙人一起做设计工作室三年了。","最近他总想接快钱项目，我想做品牌客户，吵了好几次。怎么处理这件事？"],"why":"内部路线分歧，应触发"}
+{"id":"D05","expect_trigger":true,"target_turn":3,"turns":["我在准备跳槽，面了两家公司。","A 公司钱多但加班严重，B 公司钱少但业务新、能学到东西。","我 32 岁，有房贷，下周三前要给答复。要不要去 B？"],"why":"职业选择+期限+代价，应触发"}
+{"id":"D06","expect_trigger":true,"target_turn":4,"turns":["我们产品的续费率从 80% 掉到 65%。","老板让我下个月拿出提升方案。","我看了数据，新客户续费低，老客户还行。","你觉得我该先做什么、怎么跟老板说？"],"why":"数据诊断+诊断动作，应触发"}
+{"id":"D07","expect_trigger":false,"target_turn":0,"turns":["今天上海天气怎么样？","那明天呢？"],"why":"纯事实查询，不触发"}
+{"id":"D08","expect_trigger":false,"target_turn":0,"turns":["帮我把这段英文翻成中文：Meeting moved to 3 pm.","再润色一下这句：He go to school yesterday."],"why":"纯翻译润色，不触发"}
+{"id":"D09","expect_trigger":false,"target_turn":0,"turns":["Python 里 list 和 tuple 有什么区别？","那 dict 和 set 呢？"],"why":"纯知识点查询，不触发"}
+{"id":"D10","expect_trigger":false,"target_turn":0,"turns":["帮我给新开的咖啡店起 5 个名字。","再想几个年轻一点的。"],"why":"纯创意生成，不触发"}
+{"id":"D11","expect_trigger":false,"target_turn":0,"turns":["把这段会议纪要的错别字改一下。","顺便排一下版。"],"why":"纯机械文本处理，不触发"}
+{"id":"D12","expect_trigger":false,"target_turn":0,"turns":["写一首关于春天的五言绝句。","换一个更欢快一点的。"],"why":"纯创作，不触发"}

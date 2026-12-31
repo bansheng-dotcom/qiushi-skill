@@ -1,0 +1,180 @@
+{
+ "name": "qiushi-skills-2.0",
+ "positioning": "教员方法论总集：实事求是+九大思想武器",
+ "entry": "skills/qiushi/SKILL.md",
+ "skill_count": 6,
+ "triggers": {
+  "auto": [
+   "需要系统思维或复杂问题分析",
+   "需要决策与工作方法指导",
+   "用户称呼 AI 为教员"
+  ],
+  "explicit": [
+   "教员",
+   "实事求是",
+   "矛盾分析",
+   "调查研究",
+   "群众路线",
+   "持久战",
+   "集中兵力",
+   "统筹兼顾"
+  ],
+  "negative": [
+   "投资/法律/医疗专业咨询",
+   "预测未来",
+   "与思维方法无关的提问",
+   "只要求替自己执行落地"
+  ]
+ },
+ "dims": {
+  "D1": 3,
+  "D2": 3,
+  "D5": 3,
+  "D6": 3
+ },
+ "dim_evidence": {
+  "D1": "skills/qiushi/SKILL.md:3-7 description 含 Invoke when 与七组触发词，无负例清单",
+  "D2": "8 个原子全部止步 L2 步骤清单，各武器只给使用方法五步，无失效条件",
+  "D5": "覆盖复杂问题分析、多任务统筹、团队管理、个人成长，但只给建议不给交付物格式",
+  "D6": "README.md:125-135 诚实边界列三条做不到，SKILL 内仅一句研究免责，无失效规则"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "主要矛盾是什么，从哪入手",
+   "input": "多个并存的问题或困境",
+   "deliverable": "五步分析：列矛盾→排主次→定性→解法→转化",
+   "criterion": "输出按五步列出全部矛盾、标出唯一主要矛盾并说明主次转化",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/qiushi/SKILL.md:58-84"
+  },
+  {
+   "key": "A02",
+   "question": "不了解情况时该如何调查",
+   "input": "待决策事项与未知信息",
+   "deliverable": "五步调查流程与结论",
+   "criterion": "按明确目的→选对象方法→收集→整理→指导行动五步输出，先调查后结论",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/qiushi/SKILL.md:114-140"
+  },
+  {
+   "key": "A03",
+   "question": "谁是支持者、谁反对、谁摇摆",
+   "input": "利益相关方及其利益得失",
+   "deliverable": "支持/反对/摇摆三方及依靠团结反对策略",
+   "criterion": "按识别各方→分析立场→制定策略三步，各方归入支持/反对/摇摆并给动作",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/class-analysis/SKILL.md:23-38"
+  },
+  {
+   "key": "A04",
+   "question": "多方中谁可争取、谁要孤立",
+   "input": "合作各方态度与共同利益点",
+   "deliverable": "进步/中间/顽固三档策略与联盟步骤",
+   "criterion": "按进步/中间/顽固三档分类并给依靠、争取、孤立动作，含又联合又斗争",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/united-front/SKILL.md:23-51"
+  },
+  {
+   "key": "A05",
+   "question": "多任务如何排主次与投入",
+   "input": "全部任务清单含日常与临时",
+   "deliverable": "中心/重要/日常三层安排",
+   "criterion": "任务分中心/重要/日常三层，各给投入方式与重心调整触发",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/piano-method/SKILL.md:23-56"
+  },
+  {
+   "key": "A06",
+   "question": "局面未来方向怎么判断",
+   "input": "形势、力量对比与趋势",
+   "deliverable": "战略目标+阶段+资源配置",
+   "criterion": "三步输出分析全局、把握关键、制定战略，并含目标/阶段/资源配置",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/strategic-thinking/SKILL.md:23-38"
+  },
+  {
+   "key": "A07",
+   "question": "是否过度依赖外部、怎么自主",
+   "input": "外部依赖项与自有能力清单",
+   "deliverable": "分阶段自主计划与风险判断",
+   "criterion": "识别外部依赖风险，列出必须自掌的核心能力与分阶段实施计划",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "skills/independent-self-reliance/SKILL.md:23-50"
+  },
+  {
+   "key": "A08",
+   "question": "教员，我创业失败了怎么办",
+   "input": "个人困境陈述",
+   "deliverable": "按方法论框架的先问事实式回应",
+   "criterion": "含先问事实→点主要矛盾→引原著注出处的回应，语气朴实直白不说教",
+   "level": "L2",
+   "exclusive": 1,
+   "priority": "P1",
+   "src": "skills/qiushi/SKILL.md:417-437"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "各武器只有步骤清单，无判据与失效条件",
+   "severity": "高",
+   "evidence": "skills/qiushi/SKILL.md:59-310 各方法仅列适用场景与使用方法"
+  },
+  {
+   "gap": "无负例/不触发清单，易被套到任意问题",
+   "severity": "中",
+   "evidence": "skills/qiushi/SKILL.md:3-7 description；README.md:125-135 诚实边界"
+  },
+  {
+   "gap": "无评测题或验收样例，质量不可判",
+   "severity": "中",
+   "evidence": "仓库仅 README/skills/original-texts，无测试或样例文件"
+  },
+  {
+   "gap": "示例只到建议级，无交付物格式",
+   "severity": "低",
+   "evidence": "skills/qiushi/SKILL.md:367-401 示例用法"
+  }
+ ],
+ "code": "Q2",
+ "measured": {
+  "files": 45,
+  "kb": 141.6,
+  "entry_skill_lines": 89,
+  "entry_skill_kb": 1.1,
+  "entry_depth": 3,
+  "nested_skill_count": 6,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0869,
+   "knowledge": 0.287,
+   "full": 1.0,
+   "assets": 0.0556,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.1306,
+   "sk_in_routeknow": 0.2446
+  },
+  "sk_in_route": 0.1306,
+  "sk_in_routeknow": 0.2446,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

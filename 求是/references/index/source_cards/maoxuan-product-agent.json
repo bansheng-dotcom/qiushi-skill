@@ -1,0 +1,183 @@
+{
+ "name": "maoxuan-product-agent",
+ "positioning": "中文互联网产品决策Agent",
+ "entry": "product-decision-agent/SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "产品规划/需求/优先级/排期",
+   "增长/留存/转化/数据异常",
+   "协作冲突/OKR/复盘等场景"
+  ],
+  "explicit": [
+   "product-decision-agent",
+   "这个需求怎么排优先级",
+   "DAU下降了怎么查",
+   "A/B Test 要不要全量",
+   "老板插需求怎么处理",
+   "复盘怎么写"
+  ],
+  "negative": [
+   "《毛选》原文解释与引用",
+   "历史或政治研究",
+   "纯理论概念讲解"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 5,
+  "D5": 5,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "SKILL description 限定大陆互联网产品场景，README「它不是什么」列负例，前向测试 FT-03 验证不截获原文解释（README.md:58-66、evaluation/forward_test_report.md:25）",
+  "D2": "8 点中 5 个 L3 + 1 个 L4（quality_gate.py 实跑），核心阻塞判据/证据分级/主导机制/36场景playbook 为独占（reasoning-engine.md、product-playbooks.md）",
+  "D5": "product-playbooks.md 覆盖 36 类产品/运营/增长/数据/协作场景，docs/cases 另有 12 个完整案例（product-playbooks.md:44-810）",
+  "D6": "「禁止事项」+质量标准+quality_gate.py 硬禁词与失败规则，自测 36/36、前向 4 条 PASS 并记有不触发验收（SKILL.md:48-55、scripts/quality_gate.py:25-120）"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "真正的问题和核心阻塞是什么？",
+   "input": "真实工作问题描述",
+   "deliverable": "一句话问题判断+核心阻塞",
+   "criterion": "先给问题判断与核心阻塞，不平均罗列方案",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "product-decision-agent/SKILL.md:19-34"
+  },
+  {
+   "key": "A02",
+   "question": "回答按什么结构交付？",
+   "input": "任意产品工作问题",
+   "deliverable": "判断/原因/行动/风险/确认五段",
+   "criterion": "五段齐全，需要确认≤3问且给出明确下一步",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "product-decision-agent/SKILL.md:36-46"
+  },
+  {
+   "key": "A03",
+   "question": "这个问题算核心阻塞吗？",
+   "input": "候选问题或症状列表",
+   "deliverable": "合格的核心阻塞表述",
+   "criterion": "至少满足5条判据中2条，且写成具体机制而非体验不好",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "product-decision-agent/references/reasoning-engine.md:57-79"
+  },
+  {
+   "key": "A04",
+   "question": "手头证据够不够下判断？",
+   "input": "数据、反馈、汇报材料",
+   "deliverable": "证据分级+行动/验证/诊断选择",
+   "criterion": "按5级来源标注证据，冲突时先查口径不做折中",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "product-decision-agent/references/reasoning-engine.md:120-148"
+  },
+  {
+   "key": "A05",
+   "question": "真正主导结果的是哪股力量？",
+   "input": "已定位的核心阻塞",
+   "deliverable": "主导机制判断+加码/停止信号",
+   "criterion": "从5类机制中判定主导项，并写明切换或回滚的信号",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "product-decision-agent/references/reasoning-engine.md:81-101"
+  },
+  {
+   "key": "A06",
+   "question": "现在处在哪个业务阶段？",
+   "input": "业务与团队现状",
+   "deliverable": "阶段定位+优先动作+常见坑",
+   "criterion": "对照8阶段表给出阶段、优先动作与该阶段常见坑",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "product-decision-agent/references/reasoning-engine.md:103-118"
+  },
+  {
+   "key": "A07",
+   "question": "老板临时插需求怎么处理？",
+   "input": "具体业务场景描述",
+   "deliverable": "核心判断/建议/不要做",
+   "criterion": "命中对应场景小节并按先判断-建议-不要三项作答",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "product-decision-agent/references/product-playbooks.md:90-110"
+  },
+  {
+   "key": "A08",
+   "question": "这份回答合规可交付吗？",
+   "input": "一份候选回答md文件",
+   "deliverable": "PASS/FAIL+违规条目",
+   "criterion": "quality_gate.py 判PASS：无泄源词、无空话、问句≤3",
+   "level": "L4",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "product-decision-agent/scripts/quality_gate.py:159-203"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "quality_gate只查文风不查建议对错",
+   "severity": "中",
+   "evidence": "product-decision-agent/scripts/quality_gate.py:10-16"
+  },
+  {
+   "gap": "默认不复述原文，出处类追问不答",
+   "severity": "低",
+   "evidence": "product-decision-agent/SKILL.md:48-55"
+  },
+  {
+   "gap": "自测36/36为作者自评，无第三方复核",
+   "severity": "中",
+   "evidence": "evaluation/self_test_report.md:9-21"
+  },
+  {
+   "gap": "纯技术、历史等非产品问题不在范围",
+   "severity": "低",
+   "evidence": "README.md:58-64"
+  },
+  {
+   "gap": "方法来源默认隐藏，用户难核对依据",
+   "severity": "低",
+   "evidence": "product-decision-agent/SKILL.md:17"
+  }
+ ],
+ "code": "PA",
+ "measured": {
+  "files": 111,
+  "kb": 1789.8,
+  "entry_skill_lines": 75,
+  "entry_skill_kb": 2.3,
+  "entry_depth": 2,
+  "nested_skill_count": 1,
+  "script_files": 6,
+  "test_files": 7,
+  "cov": {
+   "route": 0.0475,
+   "knowledge": 0.3034,
+   "full": 0.6331,
+   "assets": 0.4936,
+   "any": 0.9035,
+   "any_with_corpus": 0.9036,
+   "sk_in_route": 0.4384,
+   "sk_in_routeknow": 0.5033
+  },
+  "sk_in_route": 0.4384,
+  "sk_in_routeknow": 0.5033,
+  "any_with_corpus": 0.9036,
+  "main_route_hits": [
+   "references/modules/产品决策.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

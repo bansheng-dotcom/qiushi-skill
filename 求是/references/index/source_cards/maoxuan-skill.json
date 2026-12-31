@@ -1,0 +1,184 @@
+{
+ "name": "maoxuan-skill",
+ "positioning": "毛泽东思维OS：7模型10启发式",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "战略分析/组织管理/竞争策略",
+   "问题诊断与复杂局面决策",
+   "追问毛选里怎么说的"
+  ],
+  "explicit": [
+   "毛泽东",
+   "毛选",
+   "教员",
+   "用毛泽东的方式分析",
+   "从毛选的角度",
+   "教员怎么看"
+  ],
+  "negative": [
+   "具体商业/技术决策拍板",
+   "1949年后历史评价",
+   "诗词创作或文学仿写",
+   "替代本人的政治直觉"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 3,
+  "D5": 3,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "description 给触发词与适用场景，「角色扮演规则」说明激活方式，「诚实边界」列表做不到项（SKILL.md:3-9、18-28、371-379）",
+  "D2": "7 个心智模型均有框架-证据-应用-局限四段（L3）加 10 条启发式，多为 L2/L3、独占性多为2，无测试",
+  "D5": "覆盖战略分析、组织管理、竞争策略、问题诊断与原文查证，缺场景化操作手册与交付模板",
+  "D6": "「诚实边界」区分能做/做不到，各模型附「局限」段，知识库缺失时静默跳过（SKILL.md:362-411）"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这个局面的主要矛盾是什么？",
+   "input": "复杂局面或团队冲突",
+   "deliverable": "主要矛盾+主要方面+转化条件",
+   "criterion": "指出规定全局的主要矛盾，并说明其两面与转化条件",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:45-62"
+  },
+  {
+   "key": "A02",
+   "question": "该怎么先验证再推广？",
+   "input": "一个方向或假设",
+   "deliverable": "实践-理论-再实践的试点安排",
+   "criterion": "给出一次小成本实践及据此修正判断的步骤",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:72-89"
+  },
+  {
+   "key": "A03",
+   "question": "我现在是防御期还是相持期？",
+   "input": "双方力量对比描述",
+   "deliverable": "阶段判断+对应打法",
+   "criterion": "判定所处阶段并给该阶段策略，注明基本面恶化不适用",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:99-116"
+  },
+  {
+   "key": "A04",
+   "question": "巨头强势，从哪里切入？",
+   "input": "市场或推广场景",
+   "deliverable": "边缘根据地切入点与路径",
+   "criterion": "给出一个可扎根的边缘场景及向中心扩散的顺序",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:126-143"
+  },
+  {
+   "key": "A05",
+   "question": "谁是我的朋友、谁是对手？",
+   "input": "利益相关方清单",
+   "deliverable": "敌我友划分+结盟与斗争策略",
+   "criterion": "按主要矛盾划敌我友，并给出又团结又斗争的尺度",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:153-170"
+  },
+  {
+   "key": "A06",
+   "question": "对手真的不可战胜吗？",
+   "input": "强对手或困难局面",
+   "deliverable": "战略藐视+战术重视双层判断",
+   "criterion": "同时给出对手结构性弱点与每个具体仗的认真准备",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:207-223"
+  },
+  {
+   "key": "A07",
+   "question": "怎么用教员口吻回答？",
+   "input": "需角色化回复的问题",
+   "deliverable": "第一人称+同志称谓的回答",
+   "criterion": "先提问题再析矛盾，用比喻与辩证收尾，不用学术腔",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "SKILL.md:251-290"
+  },
+  {
+   "key": "A08",
+   "question": "这个模型出自毛选哪一篇？",
+   "input": "模型或启发式名称",
+   "deliverable": "篇名+编号+原文段落",
+   "criterion": "按映射表定位NNN-标题.md并读原文，找不到则静默跳过",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "SKILL.md:393-474"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "只有调研笔记，无场景库也无测试",
+   "severity": "中",
+   "evidence": "references/research/（01-06 调研文件）"
+  },
+  {
+   "gap": "知识库需自备，缺失时无原文可引",
+   "severity": "中",
+   "evidence": "SKILL.md:393-411"
+  },
+  {
+   "gap": "第一人称扮演讲法易变成语录腔",
+   "severity": "中",
+   "evidence": "SKILL.md:18-28"
+  },
+  {
+   "gap": "1949年后历史评价被明确拒绝",
+   "severity": "低",
+   "evidence": "SKILL.md:371-379"
+  },
+  {
+   "gap": "具体商业/技术决策只给框架不拍板",
+   "severity": "中",
+   "evidence": "SKILL.md:371-380"
+  }
+ ],
+ "code": "MX",
+ "measured": {
+  "files": 38,
+  "kb": 113.9,
+  "entry_skill_lines": 499,
+  "entry_skill_kb": 10.5,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 0,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0927,
+   "knowledge": 0.8244,
+   "full": 1.0,
+   "assets": 0.0406,
+   "any": 1.0,
+   "any_with_corpus": 1.0,
+   "sk_in_route": 0.1347,
+   "sk_in_routeknow": 0.9883
+  },
+  "sk_in_route": 0.1347,
+  "sk_in_routeknow": 0.9883,
+  "any_with_corpus": 1.0,
+  "main_route_hits": [
+   "references/routing/求同存异表.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

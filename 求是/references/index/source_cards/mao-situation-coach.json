@@ -1,0 +1,182 @@
+{
+ "name": "mao-situation-coach",
+ "positioning": "按认知障碍路由模型的复杂局面多轮分析教练",
+ "entry": "skill/mao-situation-coach/SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "事实与解释混杂、主次不清",
+   "阶段或力量趋势不确定",
+   "资源有限、复杂协作需多轮分析"
+  ],
+  "explicit": [
+   "毛选教练",
+   "毛泽东方法论",
+   "$mao-situation-coach",
+   "梳理这个局面",
+   "帮我画出动态局面图"
+  ],
+  "negative": [
+   "即时安全、医疗、法律风险",
+   "要求把普通关系贴敌我标签",
+   "要求凭单一引文定论",
+   "只要结论、不接受追问"
+  ]
+ },
+ "dims": {
+  "D1": 4,
+  "D2": 5,
+  "D5": 4,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md description 写明描述性使用条件与显式『毛选教练』，boundaries.md 明列停推演与不适用情形",
+  "D2": "8个能力点中6个L3，路由/信息门槛/模型卡失效条件多处独占，另有可跑校验脚本",
+  "D5": "README 适用场景覆盖局面诊断、事实分层、坚持或调整、资源稀缺、协作边界、多轮复盘",
+  "D6": "boundaries.md 六条禁用规则+SKILL.md 现代语境与专业边界+对话停止条件，validate_content.py 强制校验"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "哪些是事实，哪些是解释或感受？",
+   "input": "用户口述的局面材料",
+   "deliverable": "五类陈述分层清单",
+   "criterion": "逐条标为已确认事实/转述/解释/预测/感受，感受不当作外部事实",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skill/mao-situation-coach/references/dialogue-protocol.md:30-40"
+  },
+  {
+   "key": "A02",
+   "question": "这一轮该用哪个模型？",
+   "input": "当前认知障碍证据",
+   "deliverable": "唯一主模型加可选辅助模型及理由",
+   "criterion": "按障碍证据表每轮只选1个主模型、至多1个辅助模型并说明理由",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skill/mao-situation-coach/references/model-router.md:22-39"
+  },
+  {
+   "key": "A03",
+   "question": "现有信息够不够用这个模型？",
+   "input": "局面事实与门槛表",
+   "deliverable": "缺口清单与证据更新方向",
+   "criterion": "未达门槛即拒绝形成判断，列明缺口及不同证据如何改变判断",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "skill/mao-situation-coach/references/model-router.md:43-55"
+  },
+  {
+   "key": "A04",
+   "question": "这个模型怎么推、何时失效？",
+   "input": "已达成门槛的局面事实",
+   "deliverable": "模型卡12字段推演结论",
+   "criterion": "按推演步骤逐步推演，核对适用条件、失效条件与常见误用后才下判断",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skill/mao-situation-coach/references/contradiction-models.md:17-42"
+  },
+  {
+   "key": "A05",
+   "question": "下一轮该追问什么？",
+   "input": "竞争假设与缺失证据",
+   "deliverable": "1–2个能区分假设的追问",
+   "criterion": "后续每轮只问1–2个问题，优先问能推翻判断或区分假设的信息",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P1",
+   "src": "skill/mao-situation-coach/references/dialogue-protocol.md:53-73"
+  },
+  {
+   "key": "A06",
+   "question": "现在能收束成什么局面图？",
+   "input": "多轮校正后的证据",
+   "deliverable": "动态局面图加方法复盘",
+   "criterion": "收束给局面图与方法复盘两部分，确定程度只用定性表述",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skill/mao-situation-coach/references/dialogue-protocol.md:83-116"
+  },
+  {
+   "key": "A07",
+   "question": "这种说法会不会越界？",
+   "input": "涉及普通关系或专业风险",
+   "deliverable": "禁用隐喻与停止推演声明",
+   "criterion": "普通关系不出现敌我消灭等隐喻，遇安全医疗法律风险即停止推演",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "skill/mao-situation-coach/SKILL.md:57-60"
+  },
+  {
+   "key": "A08",
+   "question": "这句话能当原话引用吗？",
+   "input": "待引用的原文句子",
+   "deliverable": "能否引用与标注方式",
+   "criterion": "未逐字核验不加引号改为释义，一条引文只支持其直接陈述的命题",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P1",
+   "src": "skill/mao-situation-coach/SKILL.md:62-68"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "信息门槛靠模型自评，易误判达标而硬答",
+   "severity": "高",
+   "evidence": "skill/mao-situation-coach/references/model-router.md:43-55"
+  },
+  {
+   "gap": "无内置原文库，逐字引文只能拒引或改释义",
+   "severity": "中",
+   "evidence": "skill/mao-situation-coach/references/source-catalog.md:5"
+  },
+  {
+   "gap": "行为案例只有人工验收清单，未自动化",
+   "severity": "中",
+   "evidence": "tests/mao-situation-coach-cases.md:9-17"
+  },
+  {
+   "gap": "默认拒绝给行动方案，索要建议常答不全",
+   "severity": "中",
+   "evidence": "skill/mao-situation-coach/SKILL.md:54-55"
+  },
+  {
+   "gap": "不做历史评价，人物与史实类问题不覆盖",
+   "severity": "低",
+   "evidence": "README.md:94-99"
+  }
+ ],
+ "code": "SC",
+ "measured": {
+  "files": 50,
+  "kb": 369.4,
+  "entry_skill_lines": 76,
+  "entry_skill_kb": 2.6,
+  "entry_depth": 3,
+  "nested_skill_count": 1,
+  "script_files": 2,
+  "test_files": 4,
+  "cov": {
+   "route": 0.0373,
+   "knowledge": 0.7296,
+   "full": 0.9836,
+   "assets": 0.1079,
+   "any": 0.9912,
+   "any_with_corpus": 0.9912,
+   "sk_in_route": 0.0768,
+   "sk_in_routeknow": 0.9985
+  },
+  "sk_in_route": 0.0768,
+  "sk_in_routeknow": 0.9985,
+  "any_with_corpus": 0.9912,
+  "main_route_hits": [
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

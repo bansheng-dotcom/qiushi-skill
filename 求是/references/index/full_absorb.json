@@ -1,0 +1,283 @@
+{
+ "generated": "周四 2026/12/31",
+ "repos": [
+  {
+   "repo": "MZT-analysis-skill",
+   "orig_kb": 3494,
+   "dup_kb": 0,
+   "gc_kb": 115,
+   "know_kb": 308,
+   "know_files": 64,
+   "out_kb": 314,
+   "ratio": 1.02
+  },
+  {
+   "repo": "Mao-thought-Skill",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 26,
+   "know_files": 7,
+   "out_kb": 27,
+   "ratio": 1.03
+  },
+  {
+   "repo": "MaoZeDongAnthology",
+   "orig_kb": 3520,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 69,
+   "know_files": 11,
+   "out_kb": 71,
+   "ratio": 1.01
+  },
+  {
+   "repo": "Maoxuan-Changzheng",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 412,
+   "know_files": 12,
+   "out_kb": 413,
+   "ratio": 1.0
+  },
+  {
+   "repo": "cross-disciplinary-models",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 539,
+   "know_files": 33,
+   "out_kb": 541,
+   "ratio": 1.0
+  },
+  {
+   "repo": "karl-marx-skill",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 82,
+   "know_files": 8,
+   "out_kb": 83,
+   "ratio": 1.01
+  },
+  {
+   "repo": "karlmarx-skill",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 135,
+   "know_files": 69,
+   "out_kb": 139,
+   "ratio": 1.03
+  },
+  {
+   "repo": "mao-chiang-wisdom-skills",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 60,
+   "know_kb": 708,
+   "know_files": 55,
+   "out_kb": 712,
+   "ratio": 1.01
+  },
+  {
+   "repo": "mao-dialectics-skill",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 9,
+   "know_kb": 43,
+   "know_files": 3,
+   "out_kb": 44,
+   "ratio": 1.01
+  },
+  {
+   "repo": "mao-selected-works-skill",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 531,
+   "know_files": 63,
+   "out_kb": 535,
+   "ratio": 1.01
+  },
+  {
+   "repo": "mao-situation-coach",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 223,
+   "know_files": 17,
+   "out_kb": 225,
+   "ratio": 1.01
+  },
+  {
+   "repo": "mao-skill",
+   "orig_kb": 3626,
+   "dup_kb": 49,
+   "gc_kb": 315,
+   "know_kb": 602,
+   "know_files": 69,
+   "out_kb": 607,
+   "ratio": 1.01
+  },
+  {
+   "repo": "mao-skill-chinapathbreaker",
+   "orig_kb": 10824,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 724,
+   "know_files": 137,
+   "out_kb": 733,
+   "ratio": 1.01
+  },
+  {
+   "repo": "mao-zedong-perspective",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 49,
+   "know_files": 11,
+   "out_kb": 51,
+   "ratio": 1.02
+  },
+  {
+   "repo": "mao-zedong-skill-full",
+   "orig_kb": 0,
+   "dup_kb": 1986,
+   "gc_kb": 4,
+   "know_kb": 2085,
+   "know_files": 50,
+   "out_kb": 2089,
+   "ratio": 1.0
+  },
+  {
+   "repo": "mao-zedong-wisdom",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 9,
+   "know_files": 3,
+   "out_kb": 10,
+   "ratio": 1.05
+  },
+  {
+   "repo": "maoxuan-Numberreport",
+   "orig_kb": 3660,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 19,
+   "know_files": 9,
+   "out_kb": 21,
+   "ratio": 1.07
+  },
+  {
+   "repo": "maoxuan-product-agent",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 9,
+   "know_kb": 144,
+   "know_files": 40,
+   "out_kb": 147,
+   "ratio": 1.02
+  },
+  {
+   "repo": "maoxuan-skill",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 53,
+   "know_files": 8,
+   "out_kb": 55,
+   "ratio": 1.02
+  },
+  {
+   "repo": "maoxuan-skill-tocekuma",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 112,
+   "know_files": 14,
+   "out_kb": 114,
+   "ratio": 1.01
+  },
+  {
+   "repo": "maoxuanwisdom",
+   "orig_kb": 15,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 424,
+   "know_files": 117,
+   "out_kb": 431,
+   "ratio": 1.01
+  },
+  {
+   "repo": "mindwiki-skills",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 75,
+   "know_files": 24,
+   "out_kb": 77,
+   "ratio": 1.02
+  },
+  {
+   "repo": "qiushi-skill",
+   "orig_kb": 1,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 100,
+   "know_files": 42,
+   "out_kb": 103,
+   "ratio": 1.03
+  },
+  {
+   "repo": "qiushi-skills-2.0",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 71,
+   "know_files": 14,
+   "out_kb": 72,
+   "ratio": 1.02
+  },
+  {
+   "repo": "redbook",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 1639,
+   "know_kb": 164,
+   "know_files": 17,
+   "out_kb": 165,
+   "ratio": 1.01
+  },
+  {
+   "repo": "seek-truth-from-facts-skill",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 0,
+   "know_kb": 22,
+   "know_files": 6,
+   "out_kb": 24,
+   "ratio": 1.03
+  },
+  {
+   "repo": "xinqingnian-maoxuan-skill",
+   "skipped": "重复库（与 xinqingnian-skill 同）"
+  },
+  {
+   "repo": "xinqingnian-skill",
+   "orig_kb": 0,
+   "dup_kb": 0,
+   "gc_kb": 10,
+   "know_kb": 253,
+   "know_files": 54,
+   "out_kb": 257,
+   "ratio": 1.01
+  }
+ ],
+ "total": {
+  "know_kb": 7993,
+  "out_kb": 8058
+ }
+}

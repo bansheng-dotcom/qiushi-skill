@@ -1,0 +1,739 @@
+{
+ "generated": "2026-12-31",
+ "counts": {
+  "core": 12,
+  "methods": 8,
+  "knowledge": 21,
+  "modules": 12,
+  "patterns": 15,
+  "protocols": 13,
+  "routing": 10,
+  "decision_trees": 3,
+  "templates": 2,
+  "schemas": 7
+ },
+ "total": 103,
+ "items": [
+  {
+   "path": "core/01-实事求是.md",
+   "kind": "core",
+   "name": "01-实事求是",
+   "bytes": 3545,
+   "lines": 64
+  },
+  {
+   "path": "core/02-矛盾论.md",
+   "kind": "core",
+   "name": "02-矛盾论",
+   "bytes": 5909,
+   "lines": 100
+  },
+  {
+   "path": "core/03-实践论与调查研究.md",
+   "kind": "core",
+   "name": "03-实践论与调查研究",
+   "bytes": 5674,
+   "lines": 84
+  },
+  {
+   "path": "core/04-持久战与力量阶段.md",
+   "kind": "core",
+   "name": "04-持久战与力量阶段",
+   "bytes": 4259,
+   "lines": 77
+  },
+  {
+   "path": "core/05-统一战线与群众路线.md",
+   "kind": "core",
+   "name": "05-统一战线与群众路线",
+   "bytes": 4529,
+   "lines": 83
+  },
+  {
+   "path": "core/06-战略战术.md",
+   "kind": "core",
+   "name": "06-战略战术",
+   "bytes": 3920,
+   "lines": 61
+  },
+  {
+   "path": "core/07-组织建设与自我批评.md",
+   "kind": "core",
+   "name": "07-组织建设与自我批评",
+   "bytes": 5118,
+   "lines": 92
+  },
+  {
+   "path": "core/08-辩证法工具箱.md",
+   "kind": "core",
+   "name": "08-辩证法工具箱",
+   "bytes": 3858,
+   "lines": 67
+  },
+  {
+   "path": "core/09-表达DNA与教员模式.md",
+   "kind": "core",
+   "name": "09-表达DNA与教员模式",
+   "bytes": 4227,
+   "lines": 71
+  },
+  {
+   "path": "core/10-边界与伦理.md",
+   "kind": "core",
+   "name": "10-边界与伦理",
+   "bytes": 5131,
+   "lines": 74
+  },
+  {
+   "path": "core/11-思维引擎与决策工作流.md",
+   "kind": "core",
+   "name": "11-思维引擎与决策工作流",
+   "bytes": 8333,
+   "lines": 103
+  },
+  {
+   "path": "core/12-名篇推理链.md",
+   "kind": "core",
+   "name": "12-名篇推理链",
+   "bytes": 5911,
+   "lines": 59
+  },
+  {
+   "path": "methods/00-方法索引.md",
+   "kind": "methods",
+   "name": "00-方法索引",
+   "bytes": 9653,
+   "lines": 70
+  },
+  {
+   "path": "methods/01-认识与事实.md",
+   "kind": "methods",
+   "name": "01-认识与事实",
+   "bytes": 37391,
+   "lines": 548
+  },
+  {
+   "path": "methods/02-矛盾与定性.md",
+   "kind": "methods",
+   "name": "02-矛盾与定性",
+   "bytes": 19914,
+   "lines": 288
+  },
+  {
+   "path": "methods/03-力量与联盟.md",
+   "kind": "methods",
+   "name": "03-力量与联盟",
+   "bytes": 41919,
+   "lines": 636
+  },
+  {
+   "path": "methods/04-战略与节奏.md",
+   "kind": "methods",
+   "name": "04-战略与节奏",
+   "bytes": 34904,
+   "lines": 543
+  },
+  {
+   "path": "methods/05-资源与突破.md",
+   "kind": "methods",
+   "name": "05-资源与突破",
+   "bytes": 13181,
+   "lines": 222
+  },
+  {
+   "path": "methods/06-组织与复盘.md",
+   "kind": "methods",
+   "name": "06-组织与复盘",
+   "bytes": 23404,
+   "lines": 336
+  },
+  {
+   "path": "methods/90-MZT专论23篇.md",
+   "kind": "methods",
+   "name": "90-MZT专论23篇",
+   "bytes": 65600,
+   "lines": 919
+  },
+  {
+   "path": "knowledge/产品-36场景手册.md",
+   "kind": "knowledge",
+   "name": "产品-36场景手册",
+   "bytes": 33028,
+   "lines": 974
+  },
+  {
+   "path": "knowledge/创业-109条详解.md",
+   "kind": "knowledge",
+   "name": "创业-109条详解",
+   "bytes": 259344,
+   "lines": 1479
+  },
+  {
+   "path": "knowledge/刷题-训练资料.md",
+   "kind": "knowledge",
+   "name": "刷题-训练资料",
+   "bytes": 157443,
+   "lines": 4899
+  },
+  {
+   "path": "knowledge/多专家-10位专家.md",
+   "kind": "knowledge",
+   "name": "多专家-10位专家",
+   "bytes": 61095,
+   "lines": 1326
+  },
+  {
+   "path": "knowledge/局面教练-四族模型.md",
+   "kind": "knowledge",
+   "name": "局面教练-四族模型",
+   "bytes": 148449,
+   "lines": 1780
+  },
+  {
+   "path": "knowledge/方法补遗-原始框架与推理.md",
+   "kind": "knowledge",
+   "name": "方法补遗-原始框架与推理",
+   "bytes": 333321,
+   "lines": 7441
+  },
+  {
+   "path": "knowledge/毛蒋-毛泽东框架.md",
+   "kind": "knowledge",
+   "name": "毛蒋-毛泽东框架",
+   "bytes": 156323,
+   "lines": 1688
+  },
+  {
+   "path": "knowledge/毛蒋-蒋介石框架.md",
+   "kind": "knowledge",
+   "name": "毛蒋-蒋介石框架",
+   "bytes": 81037,
+   "lines": 785
+  },
+  {
+   "path": "knowledge/毛蒋-辩论示例与提示词.md",
+   "kind": "knowledge",
+   "name": "毛蒋-辩论示例与提示词",
+   "bytes": 198185,
+   "lines": 2140
+  },
+  {
+   "path": "knowledge/毛选-著作摘编-原始资料附录.md",
+   "kind": "knowledge",
+   "name": "毛选-著作摘编-原始资料附录",
+   "bytes": 3816227,
+   "lines": 26162
+  },
+  {
+   "path": "knowledge/毛选-著作摘编.md",
+   "kind": "knowledge",
+   "name": "毛选-著作摘编",
+   "bytes": 3483,
+   "lines": 39
+  },
+  {
+   "path": "knowledge/终身参谋-两版技能文档.md",
+   "kind": "knowledge",
+   "name": "终身参谋-两版技能文档",
+   "bytes": 31566,
+   "lines": 218
+  },
+  {
+   "path": "knowledge/终身参谋-思考引擎与档案.md",
+   "kind": "knowledge",
+   "name": "终身参谋-思考引擎与档案",
+   "bytes": 271335,
+   "lines": 2296
+  },
+  {
+   "path": "knowledge/终身参谋-示例四篇.md",
+   "kind": "knowledge",
+   "name": "终身参谋-示例四篇",
+   "bytes": 44847,
+   "lines": 263
+  },
+  {
+   "path": "knowledge/表达与汇报-场景写法.md",
+   "kind": "knowledge",
+   "name": "表达与汇报-场景写法",
+   "bytes": 46379,
+   "lines": 1082
+  },
+  {
+   "path": "knowledge/跨学科-189模型与理论根基.md",
+   "kind": "knowledge",
+   "name": "跨学科-189模型与理论根基",
+   "bytes": 240374,
+   "lines": 2577
+  },
+  {
+   "path": "knowledge/跨学科-示例与评审.md",
+   "kind": "knowledge",
+   "name": "跨学科-示例与评审",
+   "bytes": 67250,
+   "lines": 608
+  },
+  {
+   "path": "knowledge/追问澄清-协议与方法.md",
+   "kind": "knowledge",
+   "name": "追问澄清-协议与方法",
+   "bytes": 161783,
+   "lines": 3771
+  },
+  {
+   "path": "knowledge/追问澄清-风险与场景.md",
+   "kind": "knowledge",
+   "name": "追问澄清-风险与场景",
+   "bytes": 98607,
+   "lines": 2221
+  },
+  {
+   "path": "knowledge/马克思-第一人称视角.md",
+   "kind": "knowledge",
+   "name": "马克思-第一人称视角",
+   "bytes": 50822,
+   "lines": 659
+  },
+  {
+   "path": "knowledge/马克思-结构分析引擎.md",
+   "kind": "knowledge",
+   "name": "马克思-结构分析引擎",
+   "bytes": 106756,
+   "lines": 3691
+  },
+  {
+   "path": "modules/产品决策.md",
+   "kind": "modules",
+   "name": "产品决策",
+   "bytes": 6748,
+   "lines": 100
+  },
+  {
+   "path": "modules/创业顾问-条目索引.md",
+   "kind": "modules",
+   "name": "创业顾问-条目索引",
+   "bytes": 15007,
+   "lines": 116
+  },
+  {
+   "path": "modules/创业顾问.md",
+   "kind": "modules",
+   "name": "创业顾问",
+   "bytes": 3165,
+   "lines": 49
+  },
+  {
+   "path": "modules/刷题教练.md",
+   "kind": "modules",
+   "name": "刷题教练",
+   "bytes": 4829,
+   "lines": 116
+  },
+  {
+   "path": "modules/多专家会诊-专家卡速查.md",
+   "kind": "modules",
+   "name": "多专家会诊-专家卡速查",
+   "bytes": 6022,
+   "lines": 34
+  },
+  {
+   "path": "modules/多专家会诊.md",
+   "kind": "modules",
+   "name": "多专家会诊",
+   "bytes": 6545,
+   "lines": 110
+  },
+  {
+   "path": "modules/毛蒋辩论场.md",
+   "kind": "modules",
+   "name": "毛蒋辩论场",
+   "bytes": 4688,
+   "lines": 70
+  },
+  {
+   "path": "modules/汇报与讲话.md",
+   "kind": "modules",
+   "name": "汇报与讲话",
+   "bytes": 4249,
+   "lines": 79
+  },
+  {
+   "path": "modules/终身参谋-思想库.md",
+   "kind": "modules",
+   "name": "终身参谋-思想库",
+   "bytes": 8916,
+   "lines": 122
+  },
+  {
+   "path": "modules/跨学科模型-速查表.md",
+   "kind": "modules",
+   "name": "跨学科模型-速查表",
+   "bytes": 35027,
+   "lines": 230
+  },
+  {
+   "path": "modules/跨学科模型.md",
+   "kind": "modules",
+   "name": "跨学科模型",
+   "bytes": 8151,
+   "lines": 114
+  },
+  {
+   "path": "modules/马克思结构分析.md",
+   "kind": "modules",
+   "name": "马克思结构分析",
+   "bytes": 5232,
+   "lines": 64
+  },
+  {
+   "path": "patterns/BZ.md",
+   "kind": "patterns",
+   "name": "BZ",
+   "bytes": 80615,
+   "lines": 396
+  },
+  {
+   "path": "patterns/DZ.md",
+   "kind": "patterns",
+   "name": "DZ",
+   "bytes": 123023,
+   "lines": 728
+  },
+  {
+   "path": "patterns/FP.md",
+   "kind": "patterns",
+   "name": "FP",
+   "bytes": 151079,
+   "lines": 591
+  },
+  {
+   "path": "patterns/GJ.md",
+   "kind": "patterns",
+   "name": "GJ",
+   "bytes": 156375,
+   "lines": 851
+  },
+  {
+   "path": "patterns/INDEX.md",
+   "kind": "patterns",
+   "name": "INDEX",
+   "bytes": 2310,
+   "lines": 30
+  },
+  {
+   "path": "patterns/JX.md",
+   "kind": "patterns",
+   "name": "JX",
+   "bytes": 81628,
+   "lines": 376
+  },
+  {
+   "path": "patterns/JY.md",
+   "kind": "patterns",
+   "name": "JY",
+   "bytes": 53242,
+   "lines": 298
+  },
+  {
+   "path": "patterns/LC.md",
+   "kind": "patterns",
+   "name": "LC",
+   "bytes": 167927,
+   "lines": 1028
+  },
+  {
+   "path": "patterns/LS.md",
+   "kind": "patterns",
+   "name": "LS",
+   "bytes": 142058,
+   "lines": 1181
+  },
+  {
+   "path": "patterns/RZ.md",
+   "kind": "patterns",
+   "name": "RZ",
+   "bytes": 89532,
+   "lines": 719
+  },
+  {
+   "path": "patterns/SJ.md",
+   "kind": "patterns",
+   "name": "SJ",
+   "bytes": 127026,
+   "lines": 634
+  },
+  {
+   "path": "patterns/WY.md",
+   "kind": "patterns",
+   "name": "WY",
+   "bytes": 112912,
+   "lines": 513
+  },
+  {
+   "path": "patterns/YZ.md",
+   "kind": "patterns",
+   "name": "YZ",
+   "bytes": 112764,
+   "lines": 530
+  },
+  {
+   "path": "patterns/ZR.md",
+   "kind": "patterns",
+   "name": "ZR",
+   "bytes": 55368,
+   "lines": 482
+  },
+  {
+   "path": "patterns/ZZ.md",
+   "kind": "patterns",
+   "name": "ZZ",
+   "bytes": 331488,
+   "lines": 1326
+  },
+  {
+   "path": "protocols/00-协议索引.md",
+   "kind": "protocols",
+   "name": "00-协议索引",
+   "bytes": 3503,
+   "lines": 51
+  },
+  {
+   "path": "protocols/anti-decay.md",
+   "kind": "protocols",
+   "name": "anti-decay",
+   "bytes": 1621,
+   "lines": 31
+  },
+  {
+   "path": "protocols/continuity.md",
+   "kind": "protocols",
+   "name": "continuity",
+   "bytes": 3000,
+   "lines": 60
+  },
+  {
+   "path": "protocols/converge.md",
+   "kind": "protocols",
+   "name": "converge",
+   "bytes": 3053,
+   "lines": 54
+  },
+  {
+   "path": "protocols/feedback.md",
+   "kind": "protocols",
+   "name": "feedback",
+   "bytes": 1903,
+   "lines": 57
+  },
+  {
+   "path": "protocols/gate-scan.md",
+   "kind": "protocols",
+   "name": "gate-scan",
+   "bytes": 1935,
+   "lines": 35
+  },
+  {
+   "path": "protocols/output-modes.md",
+   "kind": "protocols",
+   "name": "output-modes",
+   "bytes": 1741,
+   "lines": 37
+  },
+  {
+   "path": "protocols/precheck.md",
+   "kind": "protocols",
+   "name": "precheck",
+   "bytes": 1736,
+   "lines": 35
+  },
+  {
+   "path": "protocols/routing.md",
+   "kind": "protocols",
+   "name": "routing",
+   "bytes": 2496,
+   "lines": 46
+  },
+  {
+   "path": "protocols/session-boot.md",
+   "kind": "protocols",
+   "name": "session-boot",
+   "bytes": 2215,
+   "lines": 50
+  },
+  {
+   "path": "protocols/stop.md",
+   "kind": "protocols",
+   "name": "stop",
+   "bytes": 1755,
+   "lines": 43
+  },
+  {
+   "path": "protocols/training.md",
+   "kind": "protocols",
+   "name": "training",
+   "bytes": 2253,
+   "lines": 54
+  },
+  {
+   "path": "protocols/verdict.md",
+   "kind": "protocols",
+   "name": "verdict",
+   "bytes": 1523,
+   "lines": 37
+  },
+  {
+   "path": "routing/决策案例速查.md",
+   "kind": "routing",
+   "name": "决策案例速查",
+   "bytes": 5208,
+   "lines": 36
+  },
+  {
+   "path": "routing/原文库地图.md",
+   "kind": "routing",
+   "name": "原文库地图",
+   "bytes": 10414,
+   "lines": 125
+  },
+  {
+   "path": "routing/反模式对照表.md",
+   "kind": "routing",
+   "name": "反模式对照表",
+   "bytes": 4233,
+   "lines": 51
+  },
+  {
+   "path": "routing/口径统一表.md",
+   "kind": "routing",
+   "name": "口径统一表",
+   "bytes": 4453,
+   "lines": 31
+  },
+  {
+   "path": "routing/场景路由表.md",
+   "kind": "routing",
+   "name": "场景路由表",
+   "bytes": 5553,
+   "lines": 50
+  },
+  {
+   "path": "routing/库外引文清单.md",
+   "kind": "routing",
+   "name": "库外引文清单",
+   "bytes": 4983,
+   "lines": 55
+  },
+  {
+   "path": "routing/思维模式卡速查.md",
+   "kind": "routing",
+   "name": "思维模式卡速查",
+   "bytes": 8692,
+   "lines": 45
+  },
+  {
+   "path": "routing/求同存异表.md",
+   "kind": "routing",
+   "name": "求同存异表",
+   "bytes": 12194,
+   "lines": 59
+  },
+  {
+   "path": "routing/深库导航.md",
+   "kind": "routing",
+   "name": "深库导航",
+   "bytes": 4081,
+   "lines": 56
+  },
+  {
+   "path": "routing/终身参谋方法卡28.md",
+   "kind": "routing",
+   "name": "终身参谋方法卡28",
+   "bytes": 9315,
+   "lines": 35
+  },
+  {
+   "path": "decision_trees/decision_flow.md",
+   "kind": "decision_trees",
+   "name": "decision_flow",
+   "bytes": 2329,
+   "lines": 51
+  },
+  {
+   "path": "decision_trees/review_flow.md",
+   "kind": "decision_trees",
+   "name": "review_flow",
+   "bytes": 1727,
+   "lines": 49
+  },
+  {
+   "path": "decision_trees/triage.md",
+   "kind": "decision_trees",
+   "name": "triage",
+   "bytes": 1818,
+   "lines": 40
+  },
+  {
+   "path": "templates/写作样例.md",
+   "kind": "templates",
+   "name": "写作样例",
+   "bytes": 5308,
+   "lines": 51
+  },
+  {
+   "path": "templates/输出模板.md",
+   "kind": "templates",
+   "name": "输出模板",
+   "bytes": 5184,
+   "lines": 140
+  },
+  {
+   "path": "schemas/decision.schema.json",
+   "kind": "schemas",
+   "name": "decision.schema",
+   "bytes": 782,
+   "lines": 17
+  },
+  {
+   "path": "schemas/output.schema.json",
+   "kind": "schemas",
+   "name": "output.schema",
+   "bytes": 1347,
+   "lines": 41
+  },
+  {
+   "path": "schemas/profile.schema.json",
+   "kind": "schemas",
+   "name": "profile.schema",
+   "bytes": 607,
+   "lines": 16
+  },
+  {
+   "path": "schemas/protocol.schema.json",
+   "kind": "schemas",
+   "name": "protocol.schema",
+   "bytes": 738,
+   "lines": 15
+  },
+  {
+   "path": "schemas/review.schema.json",
+   "kind": "schemas",
+   "name": "review.schema",
+   "bytes": 683,
+   "lines": 16
+  },
+  {
+   "path": "schemas/training.schema.json",
+   "kind": "schemas",
+   "name": "training.schema",
+   "bytes": 815,
+   "lines": 24
+  },
+  {
+   "path": "schemas/verdict.schema.json",
+   "kind": "schemas",
+   "name": "verdict.schema",
+   "bytes": 900,
+   "lines": 20
+  }
+ ]
+}

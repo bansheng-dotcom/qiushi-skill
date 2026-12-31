@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "qiushi/review.schema.json",
+  "title": "求是 · 复盘记录（reviews.jsonl 一行）",
+  "description": "对应 references/protocols/feedback.md。",
+  "type": "object",
+  "required": ["id", "date", "outcome", "root_cause", "next"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^R-\\d{8}-\\d{3}$"},
+    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "decision_id": {"type": "string", "pattern": "^D-\\d{8}-\\d{3}$"},
+    "outcome": {"type": "string", "minLength": 1},
+    "root_cause": {"type": "string", "minLength": 1},
+    "next": {"type": "string", "minLength": 1}
+  }
+}

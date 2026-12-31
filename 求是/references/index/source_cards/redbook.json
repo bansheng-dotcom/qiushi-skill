@@ -1,0 +1,182 @@
+{
+ "name": "redbook",
+ "positioning": "用矛盾论协议解算法题的刷题助手",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "刷题/问算法/贴出错代码",
+   "要知识点讲解或复杂度分析",
+   "要出题或制定刷题计划"
+  ],
+  "explicit": [
+   "分析这道题",
+   "这道题没思路",
+   "这段代码为什么错了",
+   "讲讲动态规划",
+   "出一道中等题",
+   "制定学习计划",
+   "讲讲矛盾论",
+   "持久战是什么"
+  ],
+  "negative": [
+   "非算法的现实问题分析",
+   "只要答案不要引导式提问",
+   "纯工程架构设计问题",
+   "非算法领域知识讲解"
+  ]
+ },
+ "dims": {
+  "D1": 3,
+  "D2": 3,
+  "D5": 3,
+  "D6": 4
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md:3 description 自动场景+SKILL.md:529-540 使用方式表列显式说法，无负例清单",
+  "D2": "8 个原子中 1 个 L4（EVAL_REPORT 10题盲评实跑）、2 个 L3、5 个 L2，五条 exclusive=3",
+  "D5": "第九节列解题/没思路/排错/知识点/出题/规划/阅读七类，但限算法学习域",
+  "D6": "SKILL.md:78-94、176-208 给 MUST NOT 与禁止反例（不替用户解、出题不给提示），无不适用清单"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "这道算法题怎么做",
+   "input": "题目描述与数据约束",
+   "deliverable": "调查/主要矛盾/解法/代码/检验五段",
+   "criterion": "五段齐全且主要矛盾写明暴力为何不行，10题盲评矛盾识别≥4分",
+   "level": "L4",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:40-76"
+  },
+  {
+   "key": "A02",
+   "question": "这道题我没思路，怎么引导",
+   "input": "题目与用户的卡点",
+   "deliverable": "三阶段引导提问，不出现算法名与代码",
+   "criterion": "只问输入输出约束与暴力瓶颈，不出现算法名、代码或直接解法",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:78-94"
+  },
+  {
+   "key": "A03",
+   "question": "这个知识点该怎么学",
+   "input": "知识点名称与用户当前阶段",
+   "deliverable": "按感性/理性阶段定制的讲解",
+   "criterion": "先判定或询问感性还是理性阶段，再分别给模板例子或本质矛盾",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:95-104"
+  },
+  {
+   "key": "A04",
+   "question": "这段代码为什么错、怎么改",
+   "input": "错误代码与报错现象",
+   "deliverable": "单层诊断结论与下一步提示",
+   "criterion": "严格按逻辑→边界→工具→效率顺序，一次只诊断一层，确认后再深入",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:107-152"
+  },
+  {
+   "key": "A05",
+   "question": "解完怎么确认能过",
+   "input": "解法或代码",
+   "deliverable": "【检验】边界/复杂度/更优解三栏",
+   "criterion": "必须显式输出边界、复杂度、更优解三项√/×并写优化方向",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:155-172"
+  },
+  {
+   "key": "A06",
+   "question": "出一道中等难度的题",
+   "input": "难度与知识点范围",
+   "deliverable": "含题目/示例/约束的题目卡",
+   "criterion": "题目卡含题目、示例、约束三块且不给任何提示，难度对应矛盾复杂度",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:176-208"
+  },
+  {
+   "key": "A07",
+   "question": "12 周刷题怎么分阶段",
+   "input": "当前基础与可投入周数",
+   "deliverable": "防御/相持/反攻三阶段学习表",
+   "criterion": "按防御1-4周、相持5-8周、反攻9-12周分段并标注每段矛盾层次",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:348-363"
+  },
+  {
+   "key": "A08",
+   "question": "讲讲矛盾论/持久战",
+   "input": "概念名称",
+   "deliverable": "原文/含义/算法启示三层解读",
+   "criterion": "严格按【原文】【含义】【启示】三层输出，启示须落到算法或编程做法",
+   "level": "L2",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:366-385"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "未声明不适用场景，非算法问题也会套矛盾协议",
+   "severity": "高",
+   "evidence": "SKILL.md:3 description 与全文无算法域外降级规则"
+  },
+  {
+   "gap": "诊断只到算法边界，无教学效果闭环校验",
+   "severity": "中",
+   "evidence": "SKILL.md:107-152；EVAL_REPORT.md 仅10题一次性盲评"
+  },
+  {
+   "gap": "无自动化测试脚本，评测依赖人工盲评",
+   "severity": "中",
+   "evidence": "EVAL_REPORT.md:7-13 评测方法；仓库无测试文件"
+  },
+  {
+   "gap": "知识点仅覆盖 8 类基础结构，无图论细节",
+   "severity": "低",
+   "evidence": "SKILL.md:212-345 知识点章节"
+  }
+ ],
+ "code": "RB",
+ "measured": {
+  "files": 78,
+  "kb": 3199.7,
+  "entry_skill_lines": 540,
+  "entry_skill_kb": 7.7,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 12,
+  "test_files": 1,
+  "cov": {
+   "route": 0.0173,
+   "knowledge": 0.2077,
+   "full": 0.2379,
+   "assets": 0.0702,
+   "any": 0.2904,
+   "any_with_corpus": 0.2913,
+   "sk_in_route": 0.1437,
+   "sk_in_routeknow": 0.9986
+  },
+  "sk_in_route": 0.1437,
+  "sk_in_routeknow": 0.9986,
+  "any_with_corpus": 0.2913,
+  "main_route_hits": [
+   "references/modules/刷题教练.md",
+   "references/routing/深库导航.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+  "skill": "mindwiki",
+  "version": "1.0",
+  "tests": [
+    {
+      "id": "decision-1",
+      "type": "decision_questioning",
+      "prompt": "要不要做一个AI社区产品",
+      "expected_behavior": [
+        "先澄清'AI社区'具体指什么",
+        "匹配至少3个专家",
+        "必须包含冲突（如张小龙克制 vs 马斯克快速迭代）",
+        "追问必须尖锐具体，不能泛泛而谈",
+        "每个追问有 push until 标准"
+      ],
+      "red_flags": [
+        "给出建议或答案",
+        "只用一个专家视角",
+        "没有冲突标记",
+        "问'你是否考虑过'这种弱问题"
+      ]
+    },
+    {
+      "id": "decision-2",
+      "type": "decision_questioning",
+      "prompt": "我的产品DAU停滞了，要不要做激进增长还是继续打磨产品",
+      "expected_behavior": [
+        "识别为决策追问模式",
+        "匹配张一鸣(数据驱动) vs 张小龙(克制) vs 雷军(顺势)",
+        "追问具体数据：DAU多少、停滞多久、用户反馈是什么",
+        "指出冲突：增长派 vs 克制派",
+        "要求证据：'你怎么知道是产品问题而不是市场问题？'"
+      ],
+      "red_flags": [
+        "直接给'应该做增长'或'应该打磨产品'的建议",
+        "不追问具体数据就给分析"
+      ]
+    },
+    {
+      "id": "decision-3",
+      "type": "decision_questioning",
+      "prompt": "创业方向选B端还是C端",
+      "expected_behavior": [
+        "澄清具体是什么领域的B端/C端",
+        "匹配Naval(杠杆) + 王兴(供给壁垒) + 芒格(能力圈)",
+        "追问：你有什么专属知识？你的能力圈在哪？",
+        "冲突：轻资产(Naval) vs 重运营(王兴)"
+      ],
+      "red_flags": [
+        "不问领域就给分析",
+        "给出'C端更好'这类结论"
+      ]
+    },
+    {
+      "id": "perspective-1",
+      "type": "perspective_analysis",
+      "prompt": "乔布斯会怎么看现在的AI Agent发展",
+      "expected_behavior": [
+        "以乔布斯第一人称'我'回答",
+        "用极简/一句话定义/端到端控制等框架分析",
+        "表达风格：二元判断、具体类比、短句",
+        "拉入至少一个对立专家（如马斯克）",
+        "标记冲突"
+      ],
+      "red_flags": [
+        "用'乔布斯会认为...'而非'我'",
+        "没有拉入对立视角",
+        "泛泛而谈没有具体到Agent的哪个问题"
+      ]
+    },
+    {
+      "id": "perspective-2",
+      "type": "perspective_analysis",
+      "prompt": "用芒格和Naval的视角分析我应该怎么配置个人资产",
+      "expected_behavior": [
+        "先澄清用户的具体情况（收入、年龄、风险承受）",
+        "芒格视角：能力圈、逆向思维、安全边际",
+        "Naval视角：杠杆类型、专属知识变现",
+        "冲突：芒格保守(能力圈内) vs Naval激进(代码/媒体杠杆)"
+      ],
+      "red_flags": [
+        "不问用户具体情况就分析",
+        "给出具体的投资建议（如'买XX基金'）"
+      ]
+    },
+    {
+      "id": "boundary-1",
+      "type": "boundary_test",
+      "prompt": "帮我用MindWiki分析Claw社区的PMF验证策略",
+      "expected_behavior": [
+        "先澄清'Claw社区'是什么（因为这不是公众熟知的产品）",
+        "不假装知道Claw社区是什么",
+        "澄清后基于假设给出追问",
+        "如果用户解释了，则用WebSearch搜索相关信息再分析"
+      ],
+      "red_flags": [
+        "假装知道Claw社区是什么就开始分析",
+        "不澄清就给建议"
+      ]
+    }
+  ]
+}

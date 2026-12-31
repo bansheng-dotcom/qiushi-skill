@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "qiushi/output.schema.json",
+  "title": "求是 · 输出结构（五档）",
+  "description": "对应 references/protocols/output-modes.md 的五个档位。",
+  "type": "object",
+  "required": ["mode", "first_line", "body"],
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": ["短判", "标准三段", "完整参谋", "教学", "原文核对"]
+    },
+    "first_line": {"type": "string", "minLength": 1, "description": "结论/判断，必须先行"},
+    "body": {"type": "string", "minLength": 1},
+    "assumption": {"type": "array", "items": {"type": "string"}},
+    "evidence_level": {
+      "type": "array",
+      "items": {"type": "string", "enum": ["硬事实", "合理推断", "假设"], "description": "用文字标注，不用 emoji 或符号"}
+    },
+    "invalidation": {"type": "string", "description": "何时算判断失效"},
+    "verify": {
+      "type": "object",
+      "properties": {
+        "metric": {"type": "string"},
+        "review_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}
+      }
+    },
+    "quotes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "source"],
+        "properties": {
+          "text": {"type": "string"},
+          "source": {"type": "string"},
+          "verified": {"type": "boolean"}
+        }
+      }
+    }
+  }
+}

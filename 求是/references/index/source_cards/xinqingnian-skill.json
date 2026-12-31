@@ -1,0 +1,181 @@
+{
+ "name": "xinqingnian-skill",
+ "positioning": "毛选式现实问题拆局与阶段判断",
+ "entry": "SKILL.md",
+ "skill_count": 1,
+ "triggers": {
+  "auto": [
+   "用户点名毛选/教员/新青年方法",
+   "要求主要矛盾/阶段判断等术语分析",
+   "显式调用 $xinqingnian 技能"
+  ],
+  "explicit": [
+   "毛选",
+   "教员",
+   "新青年",
+   "主要矛盾",
+   "调查研究",
+   "统一战线",
+   "阶段判断",
+   "实践检验"
+  ],
+  "negative": [
+   "仅因工作/关系/学习问题复杂",
+   "用户未点名任何毛选方法",
+   "纯执行细节或纯技术问题",
+   "只想摘录毛选原文"
+  ]
+ },
+ "dims": {
+  "D1": 5,
+  "D2": 4,
+  "D5": 5,
+  "D6": 5
+ },
+ "dim_evidence": {
+  "D1": "SKILL.md:3 frontmatter 写明 Use only when 用户显式点名，Do not trigger merely because 问题复杂，为可判的不触发边界",
+  "D2": "8 个原子中 1 个 L4（quick_validate 实跑脚本）、4 个 L3、3 个 L2，7 条 exclusive=3",
+  "D5": "scenarios 覆盖工作执行/团队治理/关系边界/自我管理/学习成长/生活决策六格且各有追问包与三段交付",
+  "D6": "SKILL.md:69-76 硬边界六条+references/risks/ 18 张风险卡+misuse-boundaries 七类误用+safety-escalation 旁路"
+ },
+ "atoms": [
+  {
+   "key": "A01",
+   "question": "现在该直接分析还是追问",
+   "input": "用户原始叙述与已知事实",
+   "deliverable": "足够/基本足够/不足/紧急四路判定",
+   "criterion": "按四类判定并执行对应动作：足够直析、单缺口仅补1问、严重不足≤2问",
+   "level": "L3",
+   "exclusive": 2,
+   "priority": "P0",
+   "src": "SKILL.md:25-36"
+  },
+  {
+   "key": "A02",
+   "question": "这问题该怎么组织回答",
+   "input": "任意非安全类问题",
+   "deliverable": "摆清情况/抓住主导/确定行动三段",
+   "criterion": "每轮回复含摆情况、抓主导、定行动三段，顶层不出现第四段（样例D01）",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "SKILL.md:50-67"
+  },
+  {
+   "key": "A03",
+   "question": "信息不足时先问哪几个问题",
+   "input": "模糊的推进/学习/关系等叙述",
+   "deliverable": "1-2 道带其他选项的追问",
+   "criterion": "按目标→最近事件→关键人物→资源→已尝试→约束顺序出题，不整包问完",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "references/clarification/question-packs-by-domain.md:47-58"
+  },
+  {
+   "key": "A04",
+   "question": "该先调哪张方法卡",
+   "input": "已成形的问题与缺口",
+   "deliverable": "1-2 张方法卡及调用先后",
+   "criterion": "按最早缺失层选卡（对象→调查、主导→主要矛盾…），一卡出判断再接下一张",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "references/methods/method-index.md:15-49"
+  },
+  {
+   "key": "A05",
+   "question": "这个方法有没有被用坏",
+   "input": "拟调用的方法与场景",
+   "deliverable": "七类误用命中与否的判定",
+   "criterion": "逐条对照七类误用，命中即退回前置卡或补最小止损",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "references/risks/misuse-boundaries.md:11-57"
+  },
+  {
+   "key": "A06",
+   "question": "有安全风险还先分析吗",
+   "input": "含自伤/暴力/重大法律财务信号",
+   "deliverable": "安全旁路处置与专业转介",
+   "criterion": "先确认立即危险给安全动作与转介，不用主要矛盾等术语，不先开问卷",
+   "level": "L3",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "references/risks/safety-escalation.md:5-27"
+  },
+  {
+   "key": "A07",
+   "question": "怎么输出可分享的 HTML 报告",
+   "input": "已稳定的分析+用户HTML要求",
+   "deliverable": "四区块单文件 HTML 报告",
+   "criterion": "复制模板生成，含标题/核心判断/建议路线/下一步四区块且无占位残留",
+   "level": "L2",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "references/html-output/visual-report-spec.md:63-121"
+  },
+  {
+   "key": "A08",
+   "question": "生成的报告怎么校验",
+   "input": "生成的 HTML 报告路径",
+   "deliverable": "校验通过或错误清单",
+   "criterion": "quick_validate.py --html 校验通过且无占位残留",
+   "level": "L4",
+   "exclusive": 3,
+   "priority": "P0",
+   "src": "scripts/quick_validate.py:141-165"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "方法卡正文未在本卡抽样核读，仅见索引行",
+   "severity": "中",
+   "evidence": "references/methods/method-index.md:51-108 仅导航摘要"
+  },
+  {
+   "gap": "三段骨架与毛选气口对弱模型易退化成话术",
+   "severity": "中",
+   "evidence": "examples/验收样例集.md:160-165 直接失败项"
+  },
+  {
+   "gap": "验收样例靠人工在新对话逐个跑，未自动化",
+   "severity": "低",
+   "evidence": "examples/验收样例集.md:1-3 用新对话逐个测试"
+  },
+  {
+   "gap": "HTML 模块取舍与去重靠人工判断，无自动检查",
+   "severity": "中",
+   "evidence": "references/html-output/visual-report-spec.md:436-464 模块去重规则"
+  }
+ ],
+ "code": "XQ",
+ "measured": {
+  "files": 102,
+  "kb": 17105.9,
+  "entry_skill_lines": 90,
+  "entry_skill_kb": 3.4,
+  "entry_depth": 1,
+  "nested_skill_count": 1,
+  "script_files": 1,
+  "test_files": 2,
+  "cov": {
+   "route": 0.024,
+   "knowledge": 0.7547,
+   "full": 0.7865,
+   "assets": 0.2504,
+   "any": 0.998,
+   "any_with_corpus": 0.998,
+   "sk_in_route": 0.1897,
+   "sk_in_routeknow": 0.9891
+  },
+  "sk_in_route": 0.1897,
+  "sk_in_routeknow": 0.9891,
+  "any_with_corpus": 0.998,
+  "main_route_hits": [
+   "references/routing/求同存异表.md",
+   "references/routing/源技能对标矩阵.md"
+  ]
+ }
+}

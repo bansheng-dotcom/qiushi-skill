@@ -1,0 +1,93 @@
+{
+ "src": "D:\\求是\\伟人",
+ "items": [
+  {
+   "repo": "maoxuan-product-agent",
+   "sub": "docs/cases",
+   "desc": "产品决策 13 个 HTML 案例（报告级产出样例）",
+   "files": 13,
+   "kb": 146.2
+  },
+  {
+   "repo": "maoxuan-product-agent",
+   "sub": "evaluation",
+   "desc": "产品决策评测样例与设计说明（含正/反例输出）",
+   "files": 19,
+   "kb": 30.0
+  },
+  {
+   "repo": "maoxuan-product-agent",
+   "sub": "product-decision-agent",
+   "desc": "产品决策质检脚本与平台配置（Markdown 正文已在 full/）",
+   "files": 3,
+   "kb": 9.4
+  },
+  {
+   "repo": "mao-chiang-wisdom-skills",
+   "sub": "debate_arena",
+   "desc": "毛蒋辩论场编排器：角色提示词 / schema / 样例",
+   "files": 30,
+   "kb": 58.4
+  },
+  {
+   "repo": "mao-skill",
+   "sub": "tools",
+   "desc": "六层认知架构工具集（概念词典、检索器、方法执行器）",
+   "files": 12,
+   "kb": 212.6
+  },
+  {
+   "repo": "redbook",
+   "sub": "redbook-cli",
+   "desc": "刷题助手 CLI（含解题提示词模板）",
+   "files": 5,
+   "kb": 14.2
+  },
+  {
+   "repo": "cross-disciplinary-models",
+   "sub": "bin",
+   "desc": "跨学科模型 CLI 与检核器（catalog / engine / review / check-output）",
+   "files": 11,
+   "kb": 80.8
+  },
+  {
+   "repo": "mao-situation-coach",
+   "sub": "skill/mao-situation-coach/scripts",
+   "desc": "局面教练内容校验脚本",
+   "files": 1,
+   "kb": 6.4
+  },
+  {
+   "repo": "mao-situation-coach",
+   "sub": "skill/mao-situation-coach/agents",
+   "desc": "局面教练平台配置",
+   "files": 1,
+   "kb": 0.3
+  },
+  {
+   "repo": "xinqingnian-skill",
+   "sub": "references/html-output",
+   "desc": "HTML 报告模板（可视化报告规范配套模板）",
+   "files": 1,
+   "kb": 63.5
+  },
+  {
+   "repo": "xinqingnian-skill",
+   "sub": "examples",
+   "desc": "HTML 报告样例（组织分叉案例报告）",
+   "files": 1,
+   "kb": 76.0
+  },
+  {
+   "repo": "xinqingnian-skill",
+   "sub": "scripts",
+   "desc": "HTML 报告校验脚本（quick_validate.py）",
+   "files": 1,
+   "kb": 7.2
+  }
+ ],
+ "total": {
+  "files": 98,
+  "kb": 705.0
+ }
+}
